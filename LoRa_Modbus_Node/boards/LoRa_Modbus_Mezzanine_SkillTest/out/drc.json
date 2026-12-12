@@ -1,0 +1,1371 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T14:59:27+0800",
+    "kicad_version": "9.0.4",
+    "schematic_parity": [],
+    "source": "LoRa_Modbus_Mezzanine_SkillTest.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'PWR' on F.Silkscreen",
+                    "pos": {
+                        "x": 107.019999,
+                        "y": 93.65
+                    },
+                    "uuid": "2a0ec19d-09b3-4afa-8ad3-826a273a66c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text '5V' on F.Silkscreen",
+                    "pos": {
+                        "x": 106.23,
+                        "y": 69.21
+                    },
+                    "uuid": "2d9be532-b26d-4683-8be9-f2a39d8e5c57"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'RX' on F.Silkscreen",
+                    "pos": {
+                        "x": 111.31,
+                        "y": 69.21
+                    },
+                    "uuid": "311f50a6-02ed-4748-9c62-7031abbdfcbd"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'FTDI' on F.Silkscreen",
+                    "pos": {
+                        "x": 110.6,
+                        "y": 67.0
+                    },
+                    "uuid": "3547ff13-d9cf-4b91-baa7-4b363d10e655"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 103.24,
+                        "y": 70.009999
+                    },
+                    "uuid": "38fd9bd3-e6f9-45b8-aeb7-33a69cd654ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'LORA' on F.Silkscreen",
+                    "pos": {
+                        "x": 107.019999,
+                        "y": 96.7
+                    },
+                    "uuid": "57fe3e87-67d1-4791-8278-28fece30251a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'B2B' on F.Silkscreen",
+                    "pos": {
+                        "x": 138.459999,
+                        "y": 110.4
+                    },
+                    "uuid": "6366a10e-3367-4e80-a18c-aa433af19aeb"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'TX' on F.Silkscreen",
+                    "pos": {
+                        "x": 108.77,
+                        "y": 69.21
+                    },
+                    "uuid": "823f4ee5-b88b-47ab-adc7-71a56d7c08c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text '485' on F.Silkscreen",
+                    "pos": {
+                        "x": 107.019999,
+                        "y": 101.25
+                    },
+                    "uuid": "8f45cb0d-2c96-4c2a-b3ac-44567011c098"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'LoRa Modbus Mezz v2' on F.Silkscreen",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 113.8
+                    },
+                    "uuid": "a12040f2-f4f7-4da8-a4ff-86005074d778"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'BOOT0' on F.Silkscreen",
+                    "pos": {
+                        "x": 110.8,
+                        "y": 83.789999
+                    },
+                    "uuid": "ae08426d-d478-492d-a210-af320b39039c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'RF ANT KEEPOUT' on F.Silkscreen",
+                    "pos": {
+                        "x": 129.8,
+                        "y": 65.2
+                    },
+                    "uuid": "b2a7b246-d449-4658-8a8b-3b3bae39020e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'SWD' on F.Silkscreen",
+                    "pos": {
+                        "x": 110.602499,
+                        "y": 93.285
+                    },
+                    "uuid": "be06201f-0d1d-4d2b-92f4-36d9abe5891a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'WDT' on F.Silkscreen",
+                    "pos": {
+                        "x": 109.3,
+                        "y": 78.69
+                    },
+                    "uuid": "c60f22ce-ce46-4378-a3df-8abb8a0facc6"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'FLT' on F.Silkscreen",
+                    "pos": {
+                        "x": 107.019999,
+                        "y": 105.8
+                    },
+                    "uuid": "cae92082-c23d-4aac-99a1-7bdd8976101e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text '5V' on F.Silkscreen",
+                    "pos": {
+                        "x": 106.9,
+                        "y": 83.9
+                    },
+                    "uuid": "ce3b3819-54ba-491b-8ced-4a5dffe92dc8"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'USER' on F.Silkscreen",
+                    "pos": {
+                        "x": 119.6,
+                        "y": 72.945
+                    },
+                    "uuid": "e69f4bce-37d5-4dc8-9a70-e6652f023fce"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.9000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'RST' on F.Silkscreen",
+                    "pos": {
+                        "x": 129.399999,
+                        "y": 72.945
+                    },
+                    "uuid": "e9e7349b-884f-4247-a14b-4aa577efe720"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP2",
+                    "pos": {
+                        "x": 114.76,
+                        "y": 77.5
+                    },
+                    "uuid": "70def46e-956f-43e1-9d42-bcaa734a62f5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 136.85,
+                        "y": 73.125
+                    },
+                    "uuid": "a1fac686-9036-442e-8481-b4721c8fa729"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 138.6,
+                        "y": 73.125
+                    },
+                    "uuid": "a770155f-481b-477b-8b2e-7ff5afbfd0e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R7",
+                    "pos": {
+                        "x": 136.32,
+                        "y": 92.325
+                    },
+                    "uuid": "95b09af3-3d84-4c9a-a800-735edd89d04f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C8",
+                    "pos": {
+                        "x": 133.375,
+                        "y": 99.8
+                    },
+                    "uuid": "34ac7fa3-cdcf-4b02-9893-399e9385053b"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C11",
+                    "pos": {
+                        "x": 123.3,
+                        "y": 90.425
+                    },
+                    "uuid": "ab71b69f-65dc-4bfa-959c-27bc208e3db5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C24",
+                    "pos": {
+                        "x": 133.375,
+                        "y": 97.949999
+                    },
+                    "uuid": "6440cc50-eaa6-4d78-bc6e-2ba906a34dec"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP1",
+                    "pos": {
+                        "x": 107.14,
+                        "y": 79.6
+                    },
+                    "uuid": "7ef21f9c-a19d-4055-94a3-22d3126556c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R9",
+                    "pos": {
+                        "x": 121.5,
+                        "y": 90.425
+                    },
+                    "uuid": "c8ade9c8-d141-4e47-a0cb-54dd7fd6f09b"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R14",
+                    "pos": {
+                        "x": 111.325,
+                        "y": 99.7
+                    },
+                    "uuid": "b0566ecc-32dc-4924-af81-da412c356c8a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C9",
+                    "pos": {
+                        "x": 139.76,
+                        "y": 92.325
+                    },
+                    "uuid": "932eab52-9fd9-436d-bffa-3134029e3a4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D2",
+                    "pos": {
+                        "x": 104.039999,
+                        "y": 78.11
+                    },
+                    "uuid": "9269f871-aa35-4066-b25b-e2a6de5f76c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R8",
+                    "pos": {
+                        "x": 119.7,
+                        "y": 90.425
+                    },
+                    "uuid": "a3d8e7fa-72a1-4c5a-b143-93997267875b"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Y1",
+                    "pos": {
+                        "x": 115.245,
+                        "y": 97.0
+                    },
+                    "uuid": "03dbeec2-b682-4918-a3fe-71727b8507b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C7",
+                    "pos": {
+                        "x": 117.8,
+                        "y": 91.524999
+                    },
+                    "uuid": "b180eb18-a438-4056-8e3a-ebf01d8a6ee5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R10",
+                    "pos": {
+                        "x": 134.5,
+                        "y": 84.725
+                    },
+                    "uuid": "53382592-0955-44f4-b45d-893c5dd03fc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R2",
+                    "pos": {
+                        "x": 131.975,
+                        "y": 85.95
+                    },
+                    "uuid": "b8ac23c7-40a0-4fcc-b7fc-f850ebac1dad"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C6",
+                    "pos": {
+                        "x": 116.05,
+                        "y": 91.524999
+                    },
+                    "uuid": "6f223bd3-bf1f-4d66-bb2c-e071728324d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J3",
+                    "pos": {
+                        "x": 115.44,
+                        "y": 88.6
+                    },
+                    "uuid": "1361f4ae-f00d-459a-9aa6-4c9d89f6b03c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C15",
+                    "pos": {
+                        "x": 143.2,
+                        "y": 92.325
+                    },
+                    "uuid": "99481fe2-c15e-46b8-8d2a-0700fd20ad18"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 140.35,
+                        "y": 73.125
+                    },
+                    "uuid": "81fa87f0-ebe7-44a8-8dc6-f2f881cc721e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U5",
+                    "pos": {
+                        "x": 138.91,
+                        "y": 83.25
+                    },
+                    "uuid": "af569d45-1907-4af9-a389-f963a1f9a6f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C22",
+                    "pos": {
+                        "x": 141.35,
+                        "y": 84.225
+                    },
+                    "uuid": "22c813af-84f1-4903-b033-b00bee32b480"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C10",
+                    "pos": {
+                        "x": 138.04,
+                        "y": 92.325
+                    },
+                    "uuid": "1ecf5d6b-47fe-4e94-bcaf-b61a9f3381b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R11",
+                    "pos": {
+                        "x": 111.325,
+                        "y": 95.9
+                    },
+                    "uuid": "22d60fa6-cc4a-41db-b4af-a1b76bfbe81b"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U3",
+                    "pos": {
+                        "x": 137.6,
+                        "y": 102.299999
+                    },
+                    "uuid": "8ce8287f-1727-4db1-8b70-6eac24fef82a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C27",
+                    "pos": {
+                        "x": 118.449999,
+                        "y": 84.475
+                    },
+                    "uuid": "2c5efc63-48a2-4843-a7a9-acb38d856dfe"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C19",
+                    "pos": {
+                        "x": 128.699999,
+                        "y": 90.425
+                    },
+                    "uuid": "822b30db-2849-4efc-a8aa-7083f6e61bf5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 124.399999,
+                        "y": 81.095
+                    },
+                    "uuid": "c96468c3-f756-42df-99bd-32c0b0b86645"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of L1",
+                    "pos": {
+                        "x": 141.6,
+                        "y": 102.85
+                    },
+                    "uuid": "88268e01-4804-40ee-b3e4-b0c67a4c578c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 131.975,
+                        "y": 84.1
+                    },
+                    "uuid": "71661be9-6a1c-49e0-8954-3daffc2911ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R17",
+                    "pos": {
+                        "x": 111.325,
+                        "y": 105.4
+                    },
+                    "uuid": "b352c952-3d7e-4d7e-8d01-5ed085f54068"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C12",
+                    "pos": {
+                        "x": 117.5,
+                        "y": 109.75
+                    },
+                    "uuid": "b781888f-6041-46c4-b903-a3961dea07f5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R5",
+                    "pos": {
+                        "x": 134.6,
+                        "y": 92.325
+                    },
+                    "uuid": "ac091b37-b8b6-43f1-9772-b2ecd132122d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Y2",
+                    "pos": {
+                        "x": 116.975,
+                        "y": 105.215
+                    },
+                    "uuid": "887d1974-a54b-41a5-ac06-a0c93a425c31"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C14",
+                    "pos": {
+                        "x": 141.48,
+                        "y": 92.325
+                    },
+                    "uuid": "6ecebfe3-2317-4e11-a1da-97585e34c34e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R19",
+                    "pos": {
+                        "x": 116.7,
+                        "y": 84.475
+                    },
+                    "uuid": "9442c12a-d2a3-40ed-9dae-3287756c32da"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R4",
+                    "pos": {
+                        "x": 111.325,
+                        "y": 97.8
+                    },
+                    "uuid": "28e32f19-c463-4e8f-ab16-2f18d3c692cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C20",
+                    "pos": {
+                        "x": 136.25,
+                        "y": 84.725
+                    },
+                    "uuid": "41f4d407-e6b3-4f0e-a748-3bc8f9d36eda"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 138.6,
+                        "y": 81.244999
+                    },
+                    "uuid": "f0f8651c-4b62-416e-9425-45a29a4f1909"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R6",
+                    "pos": {
+                        "x": 125.1,
+                        "y": 90.425
+                    },
+                    "uuid": "4482f4c6-480b-40c6-a33f-c0920614c504"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C18",
+                    "pos": {
+                        "x": 133.375,
+                        "y": 101.65
+                    },
+                    "uuid": "34c7f06d-f95c-4f4f-9b1d-9072a6c137ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U4",
+                    "pos": {
+                        "x": 124.199999,
+                        "y": 106.05
+                    },
+                    "uuid": "42e38cf4-717e-4754-85d4-0cd804b43ef9"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C5",
+                    "pos": {
+                        "x": 119.65,
+                        "y": 109.75
+                    },
+                    "uuid": "16c532d1-26a2-4cb9-8fcf-1e4805268666"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C23",
+                    "pos": {
+                        "x": 143.1,
+                        "y": 84.225
+                    },
+                    "uuid": "dfcf185a-d511-4676-ba07-b7eb8772396f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R16",
+                    "pos": {
+                        "x": 111.325,
+                        "y": 103.5
+                    },
+                    "uuid": "4b8d8beb-82a4-4135-8f39-93bc87a63a2d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C13",
+                    "pos": {
+                        "x": 126.9,
+                        "y": 90.425
+                    },
+                    "uuid": "5ca9f649-52d9-4d8a-b656-d69f3be425db"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R15",
+                    "pos": {
+                        "x": 111.325,
+                        "y": 101.6
+                    },
+                    "uuid": "fb06f105-9b07-4fc4-8333-f16ce4358cc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C25",
+                    "pos": {
+                        "x": 139.35,
+                        "y": 110.82
+                    },
+                    "uuid": "45a9a36c-73e4-4f88-bf62-b098ae411a21"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP13",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 109.74
+                    },
+                    "uuid": "85423d62-a94c-4f31-97fa-ad106a42578d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP24",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 109.74
+                    },
+                    "uuid": "7a944022-f674-41bb-949a-341905224bad"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C26",
+                    "pos": {
+                        "x": 142.5,
+                        "y": 110.82
+                    },
+                    "uuid": "d1630115-14b7-40e8-8a72-066eb60d5dc3"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U7",
+                    "pos": {
+                        "x": 129.8007,
+                        "y": 105.5989
+                    },
+                    "uuid": "7a69dad5-935d-47ae-a535-f16da7105975"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP8",
+                    "pos": {
+                        "x": 114.0,
+                        "y": 109.74
+                    },
+                    "uuid": "b3c9d6f5-259e-4128-b54c-72364e3557a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C16",
+                    "pos": {
+                        "x": 139.35,
+                        "y": 109.07
+                    },
+                    "uuid": "25ee2338-340d-402f-9906-eaf7de04cb47"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C17",
+                    "pos": {
+                        "x": 142.5,
+                        "y": 109.07
+                    },
+                    "uuid": "fc364e90-0146-47aa-a936-e8678db0beb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP12",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 109.74
+                    },
+                    "uuid": "e12b4eb3-9086-4156-8e9e-f4d29a0a9f67"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 1.0000 mm; actual 0.8000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP2",
+                    "pos": {
+                        "x": 117.5,
+                        "y": 109.74
+                    },
+                    "uuid": "aa857dcf-b76d-4254-ac1d-37ed3427977f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of Y1 on F.Silkscreen",
+                    "pos": {
+                        "x": 118.4,
+                        "y": 98.6
+                    },
+                    "uuid": "9eccb977-b543-473b-814f-618796acb5f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of Y2 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.85,
+                        "y": 100.0
+                    },
+                    "uuid": "e81c325e-fc9a-423f-bba1-84f3d97f3c4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U7 on B.Silkscreen",
+                    "pos": {
+                        "x": 116.6,
+                        "y": 61.39
+                    },
+                    "uuid": "4b8c413a-de00-450f-9a22-056f57b945c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U7 on B.Silkscreen",
+                    "pos": {
+                        "x": 142.0014,
+                        "y": 103.3489
+                    },
+                    "uuid": "eea9e30b-9200-4854-bc52-3008f58be07c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U7 on B.Silkscreen",
+                    "pos": {
+                        "x": 143.0014,
+                        "y": 102.3489
+                    },
+                    "uuid": "748d1849-0fda-43cc-b35f-abf178ce9888"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of U7 on B.Silkscreen",
+                    "pos": {
+                        "x": 117.6,
+                        "y": 102.3489
+                    },
+                    "uuid": "5be31f51-c172-44e0-849d-804834b634ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of U7 on B.Silkscreen",
+                    "pos": {
+                        "x": 142.001401,
+                        "y": 102.348901
+                    },
+                    "uuid": "04ec8c33-b2e0-47b2-8b4c-d19c3bd5f823"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1300 mm)",
+            "items": [
+                {
+                    "description": "Segment of Y2 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.42,
+                        "y": 99.31
+                    },
+                    "uuid": "03365274-1dc3-4414-963d-3c4ce2c943b2"
+                },
+                {
+                    "description": "Segment of Y1 on F.Silkscreen",
+                    "pos": {
+                        "x": 116.57,
+                        "y": 99.03
+                    },
+                    "uuid": "f4dbef26-28bd-4b83-b01b-3319a44f6def"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1300 mm)",
+            "items": [
+                {
+                    "description": "Segment of Y2 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.42,
+                        "y": 99.31
+                    },
+                    "uuid": "03365274-1dc3-4414-963d-3c4ce2c943b2"
+                },
+                {
+                    "description": "Segment of Y1 on F.Silkscreen",
+                    "pos": {
+                        "x": 118.73,
+                        "y": 94.97
+                    },
+                    "uuid": "f5e11bd6-2d77-449b-9ed5-1d7778b11d89"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1307 mm)",
+            "items": [
+                {
+                    "description": "Segment of Y2 on F.Silkscreen",
+                    "pos": {
+                        "x": 118.75,
+                        "y": 99.31
+                    },
+                    "uuid": "a7836d93-0f50-4c7c-943e-cd4a2326da0c"
+                },
+                {
+                    "description": "Segment of Y1 on F.Silkscreen",
+                    "pos": {
+                        "x": 118.73,
+                        "y": 94.97
+                    },
+                    "uuid": "f5e11bd6-2d77-449b-9ed5-1d7778b11d89"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1300 mm)",
+            "items": [
+                {
+                    "description": "Segment of Y2 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.42,
+                        "y": 99.31
+                    },
+                    "uuid": "03365274-1dc3-4414-963d-3c4ce2c943b2"
+                },
+                {
+                    "description": "Segment of Y1 on F.Silkscreen",
+                    "pos": {
+                        "x": 118.73,
+                        "y": 99.03
+                    },
+                    "uuid": "d30dd7f9-3230-438c-a2c8-ca6a5e604b2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1307 mm)",
+            "items": [
+                {
+                    "description": "Segment of Y2 on F.Silkscreen",
+                    "pos": {
+                        "x": 118.75,
+                        "y": 99.31
+                    },
+                    "uuid": "a7836d93-0f50-4c7c-943e-cd4a2326da0c"
+                },
+                {
+                    "description": "Segment of Y1 on F.Silkscreen",
+                    "pos": {
+                        "x": 118.73,
+                        "y": 99.03
+                    },
+                    "uuid": "d30dd7f9-3230-438c-a2c8-ca6a5e604b2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

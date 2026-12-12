@@ -1,0 +1,1936 @@
+{
+  "components": [
+    {
+      "ref": "C100",
+      "value": "10uF 25V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C101",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C200",
+      "value": "10uF 25V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C201",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C202",
+      "value": "22uF 10V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C203",
+      "value": "22uF 10V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C250",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C251",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C252",
+      "value": "1nF 50V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C300",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C301",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C302",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C303",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C304",
+      "value": "10uF 25V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C305",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C306",
+      "value": "10uF 25V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C307",
+      "value": "6.8pF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C308",
+      "value": "6.8pF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C309",
+      "value": "12pF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C310",
+      "value": "12pF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C311",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C400",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C500",
+      "value": "10uF 25V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C501",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C600",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C700",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "C800",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "D100",
+      "value": "RED +5V",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "role": "indicator",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "D400",
+      "value": "PSM712",
+      "footprint": "LoRa_Modbus_Node:SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR",
+      "role": "protection",
+      "w": 1.7,
+      "h": 3.0,
+      "body_w": 3.237,
+      "body_h": 2.432,
+      "mount": "smd",
+      "pin1": "br",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "D700",
+      "value": "RED PWR",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "role": "indicator",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "D701",
+      "value": "RED LORA TX",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "role": "rf_module",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "D702",
+      "value": "RED RS-485",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "role": "indicator",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "D703",
+      "value": "RED FAULT",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "role": "indicator",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "F100",
+      "value": "T1A 250VAC",
+      "footprint": "Fuse:Fuse_Littelfuse_372_D8.50mm",
+      "role": "protection",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "J100",
+      "value": "AC IN L/N/PE",
+      "footprint": "LoRa_Modbus_Node:CONN-TH_3P-P5.08_1729131",
+      "role": "connector",
+      "w": 15.24,
+      "h": 8.1,
+      "body_w": 12.36,
+      "body_h": 2.2,
+      "mount": "tht",
+      "pin1": "tl",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "J300",
+      "value": "SWD + UART + BOOT0",
+      "footprint": "LoRa_Modbus_Node:HDR-SMD_FTSH-105-01-F-DV-K",
+      "role": "connector",
+      "w": 6.32,
+      "h": 7.37,
+      "body_w": 5.82,
+      "body_h": 6.87,
+      "mount": "tht",
+      "pin1": "bl",
+      "size_source": "pads+0.5mm"
+    },
+    {
+      "ref": "J400",
+      "value": "RS-485 A/B/COM/SHLD",
+      "footprint": "LoRa_Modbus_Node:CONN-TH_4P-P5.08_1715747",
+      "role": "connector",
+      "w": 20.32,
+      "h": 9.8,
+      "body_w": 17.04,
+      "body_h": 1.8,
+      "mount": "tht",
+      "pin1": "bl",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "JP250",
+      "value": "WDT",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "role": "connector",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "JP400",
+      "value": "TERM 120R",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "role": "connector",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "L200",
+      "value": "2.2uH 2.95A",
+      "footprint": "LoRa_Modbus_Node:IND-SMD_L4.0-W4.0",
+      "role": "rf_module",
+      "w": 4.0,
+      "h": 4.0,
+      "body_w": 4.8,
+      "body_h": 3.5,
+      "mount": "smd",
+      "pin1": "tl",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "PS100",
+      "value": "IRM-05-5",
+      "footprint": "LoRa_Modbus_Node:PWRM-TH_IRM-05-5",
+      "role": "connector",
+      "w": 45.7,
+      "h": 25.4,
+      "body_w": 39.02,
+      "body_h": 11.28,
+      "mount": "tht",
+      "pin1": "bl",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "R100",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R200",
+      "value": "453k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R201",
+      "value": "100k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R250",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R300",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R301",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R400",
+      "value": "680",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R401",
+      "value": "680",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R402",
+      "value": "120",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R600",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R700",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R701",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R702",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R703",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R704",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R800",
+      "value": "22k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "R801",
+      "value": "100k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "role": "passive",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "RV100",
+      "value": "MOV-14D471KTR",
+      "footprint": "LoRa_Modbus_Node:RES-TH_L16.5-W5.4-P7.50-D0.8-S2.80",
+      "role": "protection",
+      "w": 16.5,
+      "h": 5.4,
+      "body_w": 7.9,
+      "body_h": 2.8,
+      "mount": "tht",
+      "pin1": "tl",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "SW700",
+      "value": "USER",
+      "footprint": "LoRa_Modbus_Node:KEY-SMD_4P-L6.2-W6.2-P4.00-LS6.8",
+      "role": "rf_module",
+      "w": 6.2,
+      "h": 6.2,
+      "body_w": 8.6,
+      "body_h": 5.0,
+      "mount": "smd",
+      "pin1": "bl",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "SW701",
+      "value": "RESET",
+      "footprint": "LoRa_Modbus_Node:KEY-SMD_4P-L6.2-W6.2-P4.00-LS6.8",
+      "role": "rf_module",
+      "w": 6.2,
+      "h": 6.2,
+      "body_w": 8.6,
+      "body_h": 5.0,
+      "mount": "smd",
+      "pin1": "bl",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "TP100",
+      "value": "+5V",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP101",
+      "value": "GND",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP102",
+      "value": "PE",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP200",
+      "value": "+3V3_AO",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP250",
+      "value": "+3V3_SW",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP251",
+      "value": "WDT_ON",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP252",
+      "value": "WDT_RSTN",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP300",
+      "value": "NRST",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP301",
+      "value": "BOOT0",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP302",
+      "value": "SWDIO",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP303",
+      "value": "SWCLK",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP304",
+      "value": "UART1_TX",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP305",
+      "value": "UART1_RX",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP306",
+      "value": "+3V3_SW",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP400",
+      "value": "RS485_TX",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP401",
+      "value": "RS485_DE",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP402",
+      "value": "RS485_RX",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP403",
+      "value": "RS485_A",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP404",
+      "value": "RS485_B",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP500",
+      "value": "LORA_ANT_SW",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP501",
+      "value": "LORA_DIO1",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP502",
+      "value": "LORA_BUSY",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP503",
+      "value": "LORA_NRST",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP504",
+      "value": "LORA_MISO",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP505",
+      "value": "LORA_MOSI",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP506",
+      "value": "LORA_NSS",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP507",
+      "value": "LORA_SCK",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP600",
+      "value": "FLASH_CS",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP601",
+      "value": "FLASH_MISO",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP602",
+      "value": "FLASH_SCK",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP603",
+      "value": "FLASH_MOSI",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP700",
+      "value": "LED_LORA",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP701",
+      "value": "LED_RS485",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP702",
+      "value": "LED_FAULT",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP703",
+      "value": "BTN_USER",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP704",
+      "value": "WDT_MRST",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP800",
+      "value": "WDT_DONE",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP801",
+      "value": "WDT_MRST",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "TP802",
+      "value": "+3V3_AO",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "role": "testpoint",
+      "w": null,
+      "h": null,
+      "body_w": null,
+      "body_h": null,
+      "mount": "smd",
+      "pin1": null,
+      "size_source": "missing"
+    },
+    {
+      "ref": "U200",
+      "value": "TLV62569DBVR",
+      "footprint": "LoRa_Modbus_Node:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+      "role": "rf_module",
+      "w": 1.6,
+      "h": 2.9,
+      "body_w": 3.7,
+      "body_h": 2.5,
+      "mount": "smd",
+      "pin1": "br",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "U250",
+      "value": "TPS22918DBVR",
+      "footprint": "LoRa_Modbus_Node:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+      "role": "rf_module",
+      "w": 1.6,
+      "h": 2.9,
+      "body_w": 3.8,
+      "body_h": 2.5,
+      "mount": "smd",
+      "pin1": "br",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "U300",
+      "value": "STM32F103CBT6",
+      "footprint": "LoRa_Modbus_Node:LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+      "role": "rf_module",
+      "w": 7.0,
+      "h": 7.0,
+      "body_w": 10.0,
+      "body_h": 10.0,
+      "mount": "smd",
+      "pin1": "bl",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "U400",
+      "value": "SN65HVD72DR",
+      "footprint": "LoRa_Modbus_Node:SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+      "role": "rf_module",
+      "w": 5.0,
+      "h": 4.0,
+      "body_w": 4.368,
+      "body_h": 7.37,
+      "mount": "smd",
+      "pin1": "bl",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "U500",
+      "value": "SX1262 module (Innov)",
+      "footprint": "LoRa_Modbus_Node:SX12XX",
+      "role": "rf_module",
+      "w": 28.901,
+      "h": 31.259,
+      "body_w": 28.401,
+      "body_h": 30.759,
+      "mount": "smd",
+      "pin1": "bl",
+      "size_source": "pads+0.5mm"
+    },
+    {
+      "ref": "U600",
+      "value": "W25Q32JVSNIQ",
+      "footprint": "LoRa_Modbus_Node:SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+      "role": "rf_module",
+      "w": 4.9,
+      "h": 3.9,
+      "body_w": 4.44,
+      "body_h": 7.225,
+      "mount": "smd",
+      "pin1": "bl",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "U800",
+      "value": "TPL5010DDCR",
+      "footprint": "LoRa_Modbus_Node:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+      "role": "rf_module",
+      "w": 1.6,
+      "h": 2.9,
+      "body_w": 3.8,
+      "body_h": 2.5,
+      "mount": "smd",
+      "pin1": "br",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "Y300",
+      "value": "8MHz 10pF",
+      "footprint": "LoRa_Modbus_Node:CRYSTAL-SMD_4P-L3.2-W2.5-BL-2",
+      "role": "crystal",
+      "w": 3.2,
+      "h": 2.5,
+      "body_w": 3.6,
+      "body_h": 2.75,
+      "mount": "smd",
+      "pin1": "bl",
+      "size_source": "courtyard"
+    },
+    {
+      "ref": "Y301",
+      "value": "32.768kHz 7pF",
+      "footprint": "LoRa_Modbus_Node:OSC-SMD_L3.2-W1.5",
+      "role": "crystal",
+      "w": 3.2,
+      "h": 1.5,
+      "body_w": 3.15,
+      "body_h": 1.7,
+      "mount": "smd",
+      "pin1": "tl",
+      "size_source": "courtyard"
+    }
+  ],
+  "nets": [
+    {
+      "name": "+3V3_AO",
+      "pins": [
+        "C202",
+        "C203",
+        "C250",
+        "C800",
+        "L200",
+        "R200",
+        "R250",
+        "SW701",
+        "TP200",
+        "TP802",
+        "U250",
+        "U800"
+      ]
+    },
+    {
+      "name": "+3V3_SW",
+      "pins": [
+        "C251",
+        "C300",
+        "C301",
+        "C302",
+        "C303",
+        "C304",
+        "C305",
+        "C306",
+        "C400",
+        "C500",
+        "C501",
+        "C600",
+        "J300",
+        "R400",
+        "R600",
+        "R700",
+        "R704",
+        "TP250",
+        "TP306",
+        "U250",
+        "U300",
+        "U400",
+        "U500",
+        "U600"
+      ]
+    },
+    {
+      "name": "+5V",
+      "pins": [
+        "C100",
+        "C101",
+        "C200",
+        "C201",
+        "PS100",
+        "R100",
+        "TP100",
+        "U200"
+      ]
+    },
+    {
+      "name": "/AC_L",
+      "pins": [
+        "F100",
+        "PS100",
+        "RV100"
+      ]
+    },
+    {
+      "name": "/AC_N",
+      "pins": [
+        "J100",
+        "PS100",
+        "RV100"
+      ]
+    },
+    {
+      "name": "/BOOT0",
+      "pins": [
+        "J300",
+        "R300",
+        "TP301",
+        "U300"
+      ]
+    },
+    {
+      "name": "/BOOT1",
+      "pins": [
+        "R301",
+        "U300"
+      ]
+    },
+    {
+      "name": "/BUCK_FB",
+      "pins": [
+        "R200",
+        "R201",
+        "U200"
+      ]
+    },
+    {
+      "name": "/BUCK_SW",
+      "pins": [
+        "L200",
+        "U200"
+      ]
+    },
+    {
+      "name": "/HSE_IN",
+      "pins": [
+        "C309",
+        "U300",
+        "Y300"
+      ]
+    },
+    {
+      "name": "/HSE_OUT",
+      "pins": [
+        "C310",
+        "U300",
+        "Y300"
+      ]
+    },
+    {
+      "name": "/LSE_IN",
+      "pins": [
+        "C308",
+        "U300",
+        "Y301"
+      ]
+    },
+    {
+      "name": "/LSE_OUT",
+      "pins": [
+        "C307",
+        "U300",
+        "Y301"
+      ]
+    },
+    {
+      "name": "/LSW_CT",
+      "pins": [
+        "C252",
+        "U250"
+      ]
+    },
+    {
+      "name": "/NRST",
+      "pins": [
+        "C311",
+        "J300",
+        "TP300",
+        "U300"
+      ]
+    },
+    {
+      "name": "/RS485_A",
+      "pins": [
+        "D400",
+        "J400",
+        "R400",
+        "R402",
+        "TP403",
+        "U400"
+      ]
+    },
+    {
+      "name": "/RS485_B",
+      "pins": [
+        "D400",
+        "J400",
+        "JP400",
+        "R401",
+        "TP404",
+        "U400"
+      ]
+    },
+    {
+      "name": "/SWCLK",
+      "pins": [
+        "J300",
+        "TP303",
+        "U300"
+      ]
+    },
+    {
+      "name": "/SWDIO",
+      "pins": [
+        "J300",
+        "TP302",
+        "U300"
+      ]
+    },
+    {
+      "name": "/UART1_RX",
+      "pins": [
+        "J300",
+        "TP305",
+        "U300"
+      ]
+    },
+    {
+      "name": "/UART1_TX",
+      "pins": [
+        "J300",
+        "TP304",
+        "U300"
+      ]
+    },
+    {
+      "name": "/WDT_ON",
+      "pins": [
+        "JP250",
+        "R250",
+        "TP251",
+        "U250"
+      ]
+    },
+    {
+      "name": "BTN_USER",
+      "pins": [
+        "C700",
+        "R704",
+        "SW700",
+        "TP703",
+        "U300"
+      ]
+    },
+    {
+      "name": "FLASH_CS",
+      "pins": [
+        "R600",
+        "TP600",
+        "U300",
+        "U600"
+      ]
+    },
+    {
+      "name": "FLASH_MISO",
+      "pins": [
+        "TP601",
+        "U300",
+        "U600"
+      ]
+    },
+    {
+      "name": "FLASH_MOSI",
+      "pins": [
+        "TP603",
+        "U300",
+        "U600"
+      ]
+    },
+    {
+      "name": "FLASH_SCK",
+      "pins": [
+        "TP602",
+        "U300",
+        "U600"
+      ]
+    },
+    {
+      "name": "GND",
+      "pins": [
+        "C100",
+        "C101",
+        "C200",
+        "C201",
+        "C202",
+        "C203",
+        "C250",
+        "C251",
+        "C252",
+        "C300",
+        "C301",
+        "C302",
+        "C303",
+        "C304",
+        "C305",
+        "C306",
+        "C307",
+        "C308",
+        "C309",
+        "C310",
+        "C311",
+        "C400",
+        "C500",
+        "C501",
+        "C600",
+        "C700",
+        "C800",
+        "D100",
+        "D400",
+        "D700",
+        "D701",
+        "D702",
+        "D703",
+        "J300",
+        "J400",
+        "PS100",
+        "R201",
+        "R300",
+        "R301",
+        "R401",
+        "R800",
+        "R801",
+        "SW700",
+        "TP101",
+        "U200",
+        "U250",
+        "U300",
+        "U400",
+        "U500",
+        "U600",
+        "U800",
+        "Y300"
+      ]
+    },
+    {
+      "name": "LED_FAULT",
+      "pins": [
+        "R703",
+        "TP702",
+        "U300"
+      ]
+    },
+    {
+      "name": "LED_LORA",
+      "pins": [
+        "R701",
+        "TP700",
+        "U300"
+      ]
+    },
+    {
+      "name": "LED_RS485",
+      "pins": [
+        "R702",
+        "TP701",
+        "U300"
+      ]
+    },
+    {
+      "name": "LORA_ANT_SW",
+      "pins": [
+        "TP500",
+        "U300",
+        "U500"
+      ]
+    },
+    {
+      "name": "LORA_BUSY",
+      "pins": [
+        "TP502",
+        "U300",
+        "U500"
+      ]
+    },
+    {
+      "name": "LORA_DIO1",
+      "pins": [
+        "TP501",
+        "U300",
+        "U500"
+      ]
+    },
+    {
+      "name": "LORA_MISO",
+      "pins": [
+        "TP504",
+        "U300",
+        "U500"
+      ]
+    },
+    {
+      "name": "LORA_MOSI",
+      "pins": [
+        "TP505",
+        "U300",
+        "U500"
+      ]
+    },
+    {
+      "name": "LORA_NRST",
+      "pins": [
+        "TP503",
+        "U300",
+        "U500"
+      ]
+    },
+    {
+      "name": "LORA_NSS",
+      "pins": [
+        "TP506",
+        "U300",
+        "U500"
+      ]
+    },
+    {
+      "name": "LORA_SCK",
+      "pins": [
+        "TP507",
+        "U300",
+        "U500"
+      ]
+    },
+    {
+      "name": "Net-(D100-A)",
+      "pins": [
+        "D100",
+        "R100"
+      ]
+    },
+    {
+      "name": "Net-(D700-A)",
+      "pins": [
+        "D700",
+        "R700"
+      ]
+    },
+    {
+      "name": "Net-(D701-A)",
+      "pins": [
+        "D701",
+        "R701"
+      ]
+    },
+    {
+      "name": "Net-(D702-A)",
+      "pins": [
+        "D702",
+        "R702"
+      ]
+    },
+    {
+      "name": "Net-(D703-A)",
+      "pins": [
+        "D703",
+        "R703"
+      ]
+    },
+    {
+      "name": "Net-(F100-Pad1)",
+      "pins": [
+        "F100",
+        "J100"
+      ]
+    },
+    {
+      "name": "Net-(JP400-Pin_1)",
+      "pins": [
+        "JP400",
+        "R402"
+      ]
+    },
+    {
+      "name": "PE",
+      "pins": [
+        "J100",
+        "J400",
+        "TP102"
+      ]
+    },
+    {
+      "name": "RS485_DE",
+      "pins": [
+        "TP401",
+        "U300",
+        "U400"
+      ]
+    },
+    {
+      "name": "RS485_RX",
+      "pins": [
+        "TP402",
+        "U300",
+        "U400"
+      ]
+    },
+    {
+      "name": "RS485_TX",
+      "pins": [
+        "TP400",
+        "U300",
+        "U400"
+      ]
+    },
+    {
+      "name": "WDT_DONE",
+      "pins": [
+        "R801",
+        "TP800",
+        "U300",
+        "U800"
+      ]
+    },
+    {
+      "name": "WDT_MRST",
+      "pins": [
+        "R800",
+        "SW701",
+        "TP704",
+        "TP801",
+        "U800"
+      ]
+    },
+    {
+      "name": "WDT_RSTN",
+      "pins": [
+        "JP250",
+        "TP252",
+        "U800"
+      ]
+    }
+  ]
+}

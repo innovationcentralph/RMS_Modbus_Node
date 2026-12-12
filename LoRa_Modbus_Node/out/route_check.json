@@ -1,0 +1,80 @@
+{
+  "stats": {
+    "layers": 4,
+    "oz": 1.0,
+    "jlc_min_track_mm": 0.127,
+    "segments": 1063,
+    "total_length_mm": 2685.9,
+    "vias": 173,
+    "gnd_vias": 77,
+    "min_via_drill_mm": 0.3,
+    "min_via_pad_mm": 0.6,
+    "gnd_zones": 3,
+    "gnd_zones_filled": 3,
+    "errors": 0,
+    "warnings": 12,
+    "verdict": "WARN"
+  },
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "DFM-001",
+      "message": "5 segment(s) >= 0.50 mm are off 0/45/90-deg angle (GND(F.Cu, 21deg), GND(F.Cu, 21deg), /LSE_IN(F.Cu, 7deg), /HSE_IN(F.Cu, 7deg), /BUCK_SW(F.Cu, 9deg)) \u2014 straighten to clean 45-deg miters"
+    },
+    {
+      "severity": "WARN",
+      "rule": "DFM-001",
+      "message": "Jagged micro-segment staircase(s) detected on /LSE_IN(F.Cu:4 segs), /RS485_B(F.Cu:7 segs), /RS485_A(B.Cu:8 segs), Net-(F100-Pad1)(F.Cu:4 segs) \u2014 run 45-deg trace polish"
+    },
+    {
+      "severity": "WARN",
+      "rule": "PWR-001",
+      "message": "Power net 'GND' has 2 segment(s) (8.0 mm total) narrower than 0.35 mm (min 0.30 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/LSE_OUT' within 0.30 mm of '/LSE_IN' on F.Cu (aim >= 0.45 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/LSE_OUT' within 0.30 mm of '/HSE_IN' on F.Cu (aim >= 0.45 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/LSE_OUT' within 0.44 mm of '/NRST' on B.Cu (aim >= 0.45 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/LSE_IN' within 0.30 mm of '/LSE_OUT' on F.Cu (aim >= 0.45 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/HSE_IN' within 0.30 mm of '/LSE_OUT' on F.Cu (aim >= 0.45 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/HSE_IN' within 0.30 mm of '/HSE_OUT' on F.Cu (aim >= 0.45 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/HSE_OUT' within 0.30 mm of '/HSE_IN' on F.Cu (aim >= 0.45 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/HSE_OUT' within 0.31 mm of '/NRST' on F.Cu (aim >= 0.45 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/BUCK_FB' within 0.45 mm of '+3V3_AO' on F.Cu (aim >= 0.45 mm)"
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "pcb": "C:\\rms\\LoRa_Modbus_Node\\boards\\LoRa_Modbus_Mezzanine_SkillTest\\LoRa_Modbus_Mezzanine_SkillTest.kicad_pcb",
+  "placement": "C:\\rms\\LoRa_Modbus_Node\\boards\\LoRa_Modbus_Mezzanine_SkillTest\\lora-modbus-mezzanine-skilltest-placement.json",
+  "verdict": "FAIL (BLOCKERS)",
+  "counts": {
+    "BLOCKER": 3,
+    "WARNING": 0,
+    "INFO": 0,
+    "SKIPPED": 0
+  },
+  "telemetry": {
+    "layers": 4,
+    "copper_layers": [
+      "F.Cu",
+      "In1.Cu",
+      "In2.Cu",
+      "B.Cu"
+    ],
+    "oz": 1.0,
+    "jlc_min_track_mm": 0.127,
+    "min_track_w_mm": 0.16,
+    "board_mm": [
+      45.0,
+      57.2
+    ],
+    "edge_cuts_origin_mm": [
+      100.0,
+      60.0
+    ],
+    "segments": 469,
+    "total_length_mm": 849.6,
+    "vias": 118,
+    "gnd_vias": 84,
+    "min_via_drill_mm": 0.3,
+    "min_via_pad_mm": 0.55,
+    "gnd_zones_total": 3,
+    "gnd_zones_filled": 3,
+    "gnd_zone_layers": [
+      "B.Cu",
+      "F.Cu",
+      "In1.Cu"
+    ],
+    "bends_90": 0,
+    "bends_acute": 0,
+    "non_45_segments": 0,
+    "staircase_nets": 0
+  },
+  "drc": {
+    "status": "OK",
+    "path": "C:\\rms\\LoRa_Modbus_Node\\boards\\LoRa_Modbus_Mezzanine_SkillTest\\out\\drc_commbus.json",
+    "kicad_version": "9.0.4",
+    "errors": 3,
+    "unconnected": 32,
+    "warnings": 88,
+    "warning_types": {
+      "silk_over_copper": 7,
+      "silk_overlap": 5,
+      "text_height": 76
+    },
+    "stale": false
+  },
+  "emc": {
+    "status": "OK",
+    "path": "C:\\rms\\LoRa_Modbus_Node\\boards\\LoRa_Modbus_Mezzanine_SkillTest\\out\\emc_analysis.json",
+    "emc_risk_score": 29.5,
+    "counts": {
+      "error": 5,
+      "warning": 27,
+      "info": 14
+    },
+    "top_findings": [
+      {
+        "rule_id": "GP-001",
+        "severity": "error",
+        "nets": [
+          "/LED2_A"
+        ],
+        "summary": "Signal has significant reference plane gap"
+      },
+      {
+        "rule_id": "GP-001",
+        "severity": "error",
+        "nets": [
+          "/LED3_A"
+        ],
+        "summary": "Signal has significant reference plane gap"
+      },
+      {
+        "rule_id": "GP-001",
+        "severity": "warning",
+        "nets": [
+          "/LED1_A"
+        ],
+        "summary": "Signal has partial reference plane gap"
+      },
+      {
+        "rule_id": "GP-001",
+        "severity": "warning",
+        "nets": [
+          "/FTDI_5V"
+        ],
+        "summary": "Signal has partial reference plane gap"
+      },
+      {
+        "rule_id": "GP-001",
+        "severity": "warning",
+        "nets": [
+          "/LED0_A"
+        ],
+        "summary": "Signal has partial reference plane gap"
+      },
+      {
+        "rule_id": "GP-001",
+        "severity": "warning",
+        "nets": [
+          "/LED_5V_A"
+        ],
+        "summary": "Signal has partial reference plane gap"
+      },
+      {
+        "rule_id": "GP-001",
+        "severity": "warning",
+        "nets": [
+          "RS485_RX"
+        ],
+        "summary": "Signal has partial reference plane gap"
+      },
+      {
+        "rule_id": "GP-001",
+        "severity": "warning",
+        "nets": [
+          "/FTDI_TX"
+        ],
+        "summary": "Signal has partial reference plane gap"
+      },
+      {
+        "rule_id": "GP-001",
+        "severity": "warning",
+        "nets": [
+          "RS485_DE"
+        ],
+        "summary": "Signal has partial reference plane gap"
+      },
+      {
+        "rule_id": "GP-004",
+        "severity": "warning",
+        "nets": [
+          "GND"
+        ],
+        "summary": "Low ground plane fill ratio"
+      },
+      {
+        "rule_id": "CK-001",
+        "severity": "warning",
+        "nets": [
+          "/HSE_IN"
+        ],
+        "summary": "Clock /HSE_IN on outer layer"
+      },
+      {
+        "rule_id": "CK-001",
+        "severity": "warning",
+        "nets": [
+          "/HSE_OUT"
+        ],
+        "summary": "Clock /HSE_OUT on outer layer"
+      },
+      {
+        "rule_id": "CK-001",
+        "severity": "warning",
+        "nets": [
+          "/LSE_IN"
+        ],
+        "summary": "Clock /LSE_IN on outer layer"
+      },
+      {
+        "rule_id": "CK-001",
+        "severity": "warning",
+        "nets": [
+          "/LSE_OUT"
+        ],
+        "summary": "Clock /LSE_OUT on outer layer"
+      },
+      {
+        "rule_id": "CK-001",
+        "severity": "warning",
+        "nets": [
+          "LORA_SCK"
+        ],
+        "summary": "Clock LORA_SCK on outer layer"
+      },
+      {
+        "rule_id": "CK-003",
+        "severity": "warning",
+        "nets": [
+          "/SWCLK"
+        ],
+        "summary": "Clock /SWCLK routed near connector J3"
+      },
+      {
+        "rule_id": "CK-003",
+        "severity": "warning",
+        "nets": [
+          "FLASH_SCK"
+        ],
+        "summary": "Clock FLASH_SCK routed near connector J_B2B_B"
+      },
+      {
+        "rule_id": "CK-003",
+        "severity": "warning",
+        "nets": [
+          "/LSE_IN"
+        ],
+        "summary": "Clock /LSE_IN routed near connector J3"
+      },
+      {
+        "rule_id": "CK-003",
+        "severity": "warning",
+        "nets": [
+          "/LSE_OUT"
+        ],
+        "summary": "Clock /LSE_OUT routed near connector J3"
+      },
+      {
+        "rule_id": "RP-001",
+        "severity": "error",
+        "nets": [
+          "LORA_SCK"
+        ],
+        "summary": "Missing stitching via at layer transition: LORA_SCK"
+      }
+    ]
+  },
+  "buses": [
+    {
+      "group": "SPI:FLASH",
+      "kind": "spi",
+      "nets": [
+        "FLASH_CS",
+        "FLASH_MISO",
+        "FLASH_MOSI",
+        "FLASH_SCK"
+      ],
+      "lengths_mm": {
+        "FLASH_CS": 27.06,
+        "FLASH_MISO": 22.72,
+        "FLASH_MOSI": 24.41,
+        "FLASH_SCK": 23.2
+      },
+      "layers_by_net": {
+        "FLASH_CS": {
+          "B.Cu": 73.0,
+          "F.Cu": 27.0
+        },
+        "FLASH_MISO": {
+          "B.Cu": 85.0,
+          "F.Cu": 15.0
+        },
+        "FLASH_MOSI": {
+          "B.Cu": 75.0,
+          "F.Cu": 25.0
+        },
+        "FLASH_SCK": {
+          "B.Cu": 83.0,
+          "F.Cu": 17.0
+        }
+      },
+      "median_dist_mm": 1.19,
+      "p90_dist_mm": 3.66,
+      "worst_pair": "FLASH_CS<->FLASH_MOSI",
+      "worst_pair_med_mm": 2.3,
+      "worst_pair_p90_mm": 4.93,
+      "avg_same_layer_pct": 70.6,
+      "min_same_layer_pct": 47.6,
+      "worst_same_layer_pair": "FLASH_CS<->FLASH_MOSI",
+      "far_pct": 2.3,
+      "status": "PASS"
+    },
+    {
+      "group": "SPI:LORA",
+      "kind": "spi",
+      "nets": [
+        "LORA_MISO",
+        "LORA_MOSI",
+        "LORA_NSS",
+        "LORA_SCK"
+      ],
+      "lengths_mm": {
+        "LORA_MISO": 8.85,
+        "LORA_MOSI": 4.95,
+        "LORA_NSS": 10.44,
+        "LORA_SCK": 15.02
+      },
+      "layers_by_net": {
+        "LORA_MISO": {
+          "B.Cu": 61.0,
+          "F.Cu": 39.0
+        },
+        "LORA_MOSI": {
+          "B.Cu": 49.0,
+          "F.Cu": 51.0
+        },
+        "LORA_NSS": {
+          "B.Cu": 49.0,
+          "F.Cu": 51.0
+        },
+        "LORA_SCK": {
+          "B.Cu": 71.0,
+          "F.Cu": 29.0
+        }
+      },
+      "median_dist_mm": 1.15,
+      "p90_dist_mm": 2.97,
+      "worst_pair": "LORA_MOSI<->LORA_SCK",
+      "worst_pair_med_mm": 2.44,
+      "worst_pair_p90_mm": 3.33,
+      "avg_same_layer_pct": 73.7,
+      "min_same_layer_pct": 58.9,
+      "worst_same_layer_pair": "LORA_MOSI<->LORA_SCK",
+      "far_pct": 0.0,
+      "status": "PASS"
+    },
+    {
+      "group": "SWD:SWD",
+      "kind": "swd",
+      "nets": [
+        "/SWCLK",
+        "/SWDIO"
+      ],
+      "lengths_mm": {
+        "/SWCLK": 26.11,
+        "/SWDIO": 33.09
+      },
+      "layers_by_net": {
+        "/SWCLK": {
+          "F.Cu": 16.0,
+          "In2.Cu": 84.0
+        },
+        "/SWDIO": {
+          "F.Cu": 21.0,
+          "In2.Cu": 79.0
+        }
+      },
+      "median_dist_mm": 1.24,
+      "p90_dist_mm": 1.46,
+      "worst_pair": "/SWCLK<->/SWDIO",
+      "worst_pair_med_mm": 1.24,
+      "worst_pair_p90_mm": 1.46,
+      "avg_same_layer_pct": 97.1,
+      "min_same_layer_pct": 97.1,
+      "worst_same_layer_pair": "/SWCLK<->/SWDIO",
+      "far_pct": 0.0,
+      "status": "PASS"
+    },
+    {
+      "group": "UART:FTDI",
+      "kind": "uart",
+      "nets": [
+        "/FTDI_RX",
+        "/FTDI_TX"
+      ],
+      "lengths_mm": {
+        "/FTDI_RX": 25.99,
+        "/FTDI_TX": 27.83
+      },
+      "layers_by_net": {
+        "/FTDI_RX": {
+          "B.Cu": 89.0,
+          "F.Cu": 11.0
+        },
+        "/FTDI_TX": {
+          "B.Cu": 92.0,
+          "F.Cu": 8.0
+        }
+      },
+      "median_dist_mm": 1.43,
+      "p90_dist_mm": 2.54,
+      "worst_pair": "/FTDI_RX<->/FTDI_TX",
+      "worst_pair_med_mm": 1.43,
+      "worst_pair_p90_mm": 2.54,
+      "avg_same_layer_pct": 86.1,
+      "min_same_layer_pct": 86.1,
+      "worst_same_layer_pair": "/FTDI_RX<->/FTDI_TX",
+      "far_pct": 0.0,
+      "status": "PASS"
+    },
+    {
+      "group": "UART:RS485",
+      "kind": "uart",
+      "nets": [
+        "RS485_DE",
+        "RS485_RX",
+        "RS485_TX"
+      ],
+      "lengths_mm": {
+        "RS485_DE": 25.2,
+        "RS485_RX": 16.82,
+        "RS485_TX": 25.21
+      },
+      "layers_by_net": {
+        "RS485_DE": {
+          "F.Cu": 100.0
+        },
+        "RS485_RX": {
+          "F.Cu": 100.0
+        },
+        "RS485_TX": {
+          "F.Cu": 100.0
+        }
+      },
+      "median_dist_mm": 0.74,
+      "p90_dist_mm": 1.83,
+      "worst_pair": "RS485_DE<->RS485_RX",
+      "worst_pair_med_mm": 0.74,
+      "worst_pair_p90_mm": 2.56,
+      "avg_same_layer_pct": 94.7,
+      "min_same_layer_pct": 88.2,
+      "worst_same_layer_pair": "RS485_DE<->RS485_RX",
+      "far_pct": 0.0,
+      "status": "PASS"
+    },
+    {
+      "group": "UART:UART1",
+      "kind": "uart",
+      "nets": [
+        "/UART1_RX",
+        "/UART1_TX"
+      ],
+      "lengths_mm": {
+        "/UART1_RX": 27.5,
+        "/UART1_TX": 26.47
+      },
+      "layers_by_net": {
+        "/UART1_RX": {
+          "F.Cu": 21.0,
+          "In2.Cu": 79.0
+        },
+        "/UART1_TX": {
+          "F.Cu": 24.0,
+          "In2.Cu": 76.0
+        }
+      },
+      "median_dist_mm": 1.18,
+      "p90_dist_mm": 2.47,
+      "worst_pair": "/UART1_RX<->/UART1_TX",
+      "worst_pair_med_mm": 1.18,
+      "worst_pair_p90_mm": 2.47,
+      "avg_same_layer_pct": 90.0,
+      "min_same_layer_pct": 90.0,
+      "worst_same_layer_pair": "/UART1_RX<->/UART1_TX",
+      "far_pct": 0.0,
+      "status": "PASS"
+    },
+    {
+      "group": "XTAL:HSE",
+      "kind": "xtal",
+      "nets": [
+        "/HSE_IN",
+        "/HSE_OUT"
+      ],
+      "lengths_mm": {
+        "/HSE_IN": 11.85,
+        "/HSE_OUT": 9.25
+      },
+      "layers_by_net": {
+        "/HSE_IN": {
+          "F.Cu": 100.0
+        },
+        "/HSE_OUT": {
+          "F.Cu": 100.0
+        }
+      },
+      "median_dist_mm": 1.99,
+      "p90_dist_mm": 2.55,
+      "worst_pair": "/HSE_IN<->/HSE_OUT",
+      "worst_pair_med_mm": 1.99,
+      "worst_pair_p90_mm": 2.55,
+      "avg_same_layer_pct": 75.9,
+      "min_same_layer_pct": 75.9,
+      "worst_same_layer_pair": "/HSE_IN<->/HSE_OUT",
+      "far_pct": 0.0,
+      "status": "PASS"
+    },
+    {
+      "group": "XTAL:LSE",
+      "kind": "xtal",
+      "nets": [
+        "/LSE_IN",
+        "/LSE_OUT"
+      ],
+      "lengths_mm": {
+        "/LSE_IN": 6.09,
+        "/LSE_OUT": 8.01
+      },
+      "layers_by_net": {
+        "/LSE_IN": {
+          "F.Cu": 100.0
+        },
+        "/LSE_OUT": {
+          "F.Cu": 100.0
+        }
+      },
+      "median_dist_mm": 1.75,
+      "p90_dist_mm": 2.44,
+      "worst_pair": "/LSE_IN<->/LSE_OUT",
+      "worst_pair_med_mm": 1.75,
+      "worst_pair_p90_mm": 2.44,
+      "avg_same_layer_pct": 100.0,
+      "min_same_layer_pct": 100.0,
+      "worst_same_layer_pair": "/LSE_IN<->/LSE_OUT",
+      "far_pct": 0.0,
+      "status": "PASS"
+    }
+  ],
+  "gnd_coverage": {
+    "gnd_vias": 84,
+    "selv_cells_total": 78,
+    "selv_cells_uncovered_pct": 0.0,
+    "worst_pocket_mm": 7.6,
+    "worst_pocket_xy": [
+      2.5,
+      27.5
+    ],
+    "decap_checked": 15,
+    "decap_missing_via": [],
+    "hs_vias_checked": 22,
+    "hs_vias_no_return": []
+  },
+  "dft": {
+    "planned_tps": 5,
+    "pcb_tps": 5,
+    "tp_side_target": "B",
+    "min_pitch_mm": 3.5,
+    "min_edge_mm": 5.2,
+    "missing": [],
+    "wrong_side": [],
+    "unconnected": [
+      "TP13(WDT_RSTN)"
+    ],
+    "pitch_violations": [],
+    "edge_violations": [],
+    "long_stubs": []
+  },
+  "zones": [
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "filled": true,
+      "connect_mode": "thermal",
+      "thermal_spoke": 0.22,
+      "thermal_gap": 0.25,
+      "island_removal_mode": 0
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "B.Cu"
+      ],
+      "filled": true,
+      "connect_mode": "thermal",
+      "thermal_spoke": 0.22,
+      "thermal_gap": 0.25,
+      "island_removal_mode": 0
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "In1.Cu"
+      ],
+      "filled": true,
+      "connect_mode": "thermal",
+      "thermal_spoke": 0.3,
+      "thermal_gap": 0.25,
+      "island_removal_mode": 0
+    }
+  ],
+  "bends_90_detail": [],
+  "bends_acute_detail": [],
+  "noise_proximity_detail": [],
+  "findings": [
+    {
+      "severity": "BLOCKER",
+      "rule": "DFT-001",
+      "category": "DFT",
+      "target": "TP13(WDT_RSTN)",
+      "message": "1 test point(s) appear unconnected on copper (TP13(WDT_RSTN))",
+      "fix": "Route short via/trace drops to every TP* pad and refill zones"
+    },
+    {
+      "severity": "BLOCKER",
+      "rule": "STD-004",
+      "category": "Standards",
+      "target": "KiCad DRC",
+      "message": "KiCad 9 DRC reports 32 unconnected item(s)",
+      "fix": "Route all unrouted ratsnest connections and refill copper zones"
+    },
+    {
+      "severity": "BLOCKER",
+      "rule": "STD-004",
+      "category": "Standards",
+      "target": "KiCad DRC",
+      "message": "KiCad 9 DRC reports 3 error(s) (clearance)",
+      "fix": "Resolve all KiCad DRC errors before Gerber export"
+    }
+  ],
+  "skipped": []
+}

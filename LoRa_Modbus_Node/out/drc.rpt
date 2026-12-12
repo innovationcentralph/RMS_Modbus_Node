@@ -1,0 +1,448 @@
+** Drc report for LoRa_Modbus_Node.kicad_pcb **
+** Created on 2026-12-10T14:13:17+0800 **
+
+** Found 114 DRC violations **
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(206.0000 mm, 120.5951 mm): Track [+3V3_SW] on F.Cu, length 0.0008 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(177.8105 mm, 118.5333 mm): Track [/UART1_RX] on In2.Cu, length 0.0001 mm
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0540 mm)
+    Rule: board setup constraints silk; warning
+    @(249.9000 mm, 62.4000 mm): Segment on Edge.Cuts
+    @(249.9790 mm, 76.6986 mm): Segment of U500 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(249.9000 mm, 62.4000 mm): Segment on Edge.Cuts
+    @(248.9790 mm, 76.6986 mm): Arc of U500 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(249.9000 mm, 62.4000 mm): Segment on Edge.Cuts
+    @(248.9790 mm, 101.1000 mm): Arc of U500 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(140.9000 mm, 70.9000 mm): Segment on Edge.Cuts
+    @(170.7500 mm, 94.6100 mm): Segment of PS100 on F.Silkscreen
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2535 mm; actual 0.2000 mm)
+    Rule: board setup constraints; warning
+    @(217.1000 mm, 101.1000 mm): Via [GND] on F.Cu - B.Cu
+    @(216.6000 mm, 101.1000 mm): Via [GND] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2535 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(146.6000 mm, 109.3500 mm): Via [GND] on F.Cu - B.Cu
+    @(146.3500 mm, 109.3500 mm): Via [GND] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2535 mm; actual 0.2000 mm)
+    Rule: board setup constraints; warning
+    @(229.8500 mm, 101.1000 mm): Via [GND] on F.Cu - B.Cu
+    @(229.3500 mm, 101.1000 mm): Via [GND] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2535 mm; actual 0.0536 mm)
+    Rule: board setup constraints; warning
+    @(190.3500 mm, 85.8500 mm): Via [GND] on F.Cu - B.Cu
+    @(190.6000 mm, 86.1000 mm): Via [GND] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2535 mm; actual 0.0536 mm)
+    Rule: board setup constraints; warning
+    @(187.3500 mm, 110.6000 mm): Via [GND] on F.Cu - B.Cu
+    @(187.6000 mm, 110.8500 mm): Via [GND] on F.Cu - B.Cu
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1000 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(253.6990 mm, 89.3500 mm): Reference field of U500
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207.0201 mm, 76.6986 mm): Segment of U500 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(208.0201 mm, 75.6986 mm): Segment of U500 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(248.9790 mm, 102.1000 mm): Segment of U500 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(208.0201 mm, 76.6986 mm): Arc of U500 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(208.0201 mm, 101.1000 mm): Arc of U500 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(174.4000 mm, 135.4000 mm): Reference field of Y301
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(176.0000 mm, 130.6500 mm): Circle of Y301 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(180.4000 mm, 127.1000 mm): Reference field of Y300
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(178.8000 mm, 133.1500 mm): Circle of Y300 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(177.9000 mm, 113.6500 mm): Reference field of U300
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(182.0700 mm, 74.9000 mm): Reference field of C201
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(161.8600 mm, 92.2700 mm): Footprint text of PS100 (-V)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(161.8600 mm, 84.2700 mm): Footprint text of PS100 (+V)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(186.7000 mm, 69.9500 mm): Reference field of U200
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(191.9000 mm, 70.9000 mm): Reference field of L200
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1052 mm)
+    Rule: board setup constraints silk; warning
+    @(172.3650 mm, 87.4000 mm): Segment of D100 on F.Silkscreen
+    @(171.6700 mm, 88.2000 mm): Reference field of D100
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1074 mm)
+    Rule: board setup constraints silk; warning
+    @(171.6700 mm, 88.2000 mm): Reference field of D100
+    @(172.3650 mm, 89.6850 mm): Segment of D100 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1052 mm)
+    Rule: board setup constraints silk; warning
+    @(113.9000 mm, 120.4700 mm): Reference field of D700
+    @(114.7000 mm, 121.1650 mm): Segment of D700 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(102.4000 mm, 81.9000 mm): Reference field of J100
+    @(102.3500 mm, 89.5200 mm): Segment of J100 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1403 mm)
+    Rule: board setup constraints silk; warning
+    @(117.4000 mm, 74.4000 mm): Circle of F100 on F.Silkscreen
+    @(117.4000 mm, 69.4000 mm): Reference field of F100
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1358 mm)
+    Rule: board setup constraints silk; warning
+    @(186.7000 mm, 69.9500 mm): Reference field of U200
+    @(186.4000 mm, 68.6700 mm): Reference field of R200
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1209 mm)
+    Rule: board setup constraints silk; warning
+    @(186.1627 mm, 69.5775 mm): Segment of R200 on F.Silkscreen
+    @(186.7000 mm, 69.9500 mm): Reference field of U200
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0827 mm)
+    Rule: board setup constraints silk; warning
+    @(186.7000 mm, 69.9500 mm): Reference field of U200
+    @(186.1627 mm, 70.6225 mm): Segment of R200 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(190.1627 mm, 70.6225 mm): Segment of R201 on F.Silkscreen
+    @(191.9000 mm, 70.9000 mm): Reference field of L200
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1367 mm)
+    Rule: board setup constraints silk; warning
+    @(180.4700 mm, 87.4000 mm): Reference field of C250
+    @(181.9000 mm, 89.9700 mm): Reference field of R250
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(182.0100 mm, 75.0406 mm): Segment of C200 on F.Silkscreen
+    @(182.0700 mm, 74.9000 mm): Reference field of C201
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0252 mm)
+    Rule: board setup constraints silk; warning
+    @(189.7000 mm, 77.4700 mm): Reference field of C202
+    @(189.8300 mm, 76.7900 mm): Segment of L200 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1486 mm)
+    Rule: board setup constraints silk; warning
+    @(189.7000 mm, 77.4700 mm): Reference field of C202
+    @(189.9000 mm, 76.9000 mm): Circle of L200 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(189.8300 mm, 77.0000 mm): Segment of L200 on F.Silkscreen
+    @(189.7000 mm, 77.4700 mm): Reference field of C202
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0035 mm)
+    Rule: board setup constraints silk; warning
+    @(177.9000 mm, 113.6500 mm): Reference field of U300
+    @(178.4000 mm, 113.0700 mm): Reference field of C301
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0547 mm)
+    Rule: board setup constraints silk; warning
+    @(177.9000 mm, 113.6500 mm): Reference field of U300
+    @(174.4000 mm, 113.0700 mm): Reference field of C300
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0329 mm)
+    Rule: board setup constraints silk; warning
+    @(176.4300 mm, 132.4800 mm): Segment of Y301 on F.Silkscreen
+    @(174.4000 mm, 132.9700 mm): Reference field of C308
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(178.2594 mm, 113.9900 mm): Segment of C301 on F.Silkscreen
+    @(177.9000 mm, 113.6500 mm): Reference field of U300
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0035 mm)
+    Rule: board setup constraints silk; warning
+    @(180.4000 mm, 134.2700 mm): Reference field of C309
+    @(182.6900 mm, 133.5500 mm): Segment of Y300 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(174.2594 mm, 134.9100 mm): Segment of C308 on F.Silkscreen
+    @(174.4000 mm, 135.4000 mm): Reference field of Y301
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0129 mm)
+    Rule: board setup constraints silk; warning
+    @(180.4000 mm, 134.2700 mm): Reference field of C309
+    @(177.8600 mm, 133.8000 mm): Segment of Y300 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1052 mm)
+    Rule: board setup constraints silk; warning
+    @(119.9000 mm, 120.4700 mm): Reference field of D701
+    @(120.7000 mm, 121.1650 mm): Segment of D701 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1052 mm)
+    Rule: board setup constraints silk; warning
+    @(126.7000 mm, 121.1650 mm): Segment of D702 on F.Silkscreen
+    @(125.9000 mm, 120.4700 mm): Reference field of D702
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1074 mm)
+    Rule: board setup constraints silk; warning
+    @(124.4150 mm, 121.1650 mm): Segment of D702 on F.Silkscreen
+    @(125.9000 mm, 120.4700 mm): Reference field of D702
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1074 mm)
+    Rule: board setup constraints silk; warning
+    @(119.9000 mm, 120.4700 mm): Reference field of D701
+    @(118.4150 mm, 121.1650 mm): Segment of D701 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1074 mm)
+    Rule: board setup constraints silk; warning
+    @(113.9000 mm, 120.4700 mm): Reference field of D700
+    @(112.4150 mm, 121.1650 mm): Segment of D700 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1052 mm)
+    Rule: board setup constraints silk; warning
+    @(131.9000 mm, 120.4700 mm): Reference field of D703
+    @(132.7000 mm, 121.1650 mm): Segment of D703 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1074 mm)
+    Rule: board setup constraints silk; warning
+    @(130.4150 mm, 121.1650 mm): Segment of D703 on F.Silkscreen
+    @(131.9000 mm, 120.4700 mm): Reference field of D703
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0167 mm)
+    Rule: board setup constraints silk; warning
+    @(122.9000 mm, 131.5480 mm): Reference field of TP702
+    @(127.4000 mm, 131.5480 mm): Reference field of TP703
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(122.9000 mm, 131.5480 mm): Reference field of TP702
+    @(122.9000 mm, 129.9000 mm): Circle of TP702 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1162 mm)
+    Rule: board setup constraints silk; warning
+    @(122.9000 mm, 131.5480 mm): Reference field of TP702
+    @(118.4000 mm, 131.5480 mm): Reference field of TP701
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0801 mm)
+    Rule: board setup constraints silk; warning
+    @(111.9000 mm, 103.5480 mm): Reference field of TP102
+    @(111.9000 mm, 101.9000 mm): Circle of TP102 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(118.4000 mm, 131.5480 mm): Reference field of TP701
+    @(118.4000 mm, 129.9000 mm): Circle of TP701 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(113.9000 mm, 131.5480 mm): Reference field of TP700
+    @(113.9000 mm, 129.9000 mm): Circle of TP700 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(181.9000 mm, 142.5480 mm): Reference field of TP306
+    @(177.9000 mm, 142.5480 mm): Reference field of TP305
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(177.9000 mm, 140.9000 mm): Circle of TP305 on B.Silkscreen
+    @(177.9000 mm, 142.5480 mm): Reference field of TP305
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(181.9000 mm, 142.5480 mm): Reference field of TP306
+    @(181.9000 mm, 140.9000 mm): Circle of TP306 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(173.9000 mm, 142.5480 mm): Reference field of TP304
+    @(177.9000 mm, 142.5480 mm): Reference field of TP305
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(155.9000 mm, 113.5480 mm): Reference field of TP600
+    @(159.9000 mm, 113.5480 mm): Reference field of TP601
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1374 mm)
+    Rule: board setup constraints silk; warning
+    @(155.9000 mm, 113.5480 mm): Reference field of TP600
+    @(155.9000 mm, 111.9000 mm): Circle of TP600 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0903 mm)
+    Rule: board setup constraints silk; warning
+    @(143.9000 mm, 113.9000 mm): Circle of TP802 on B.Silkscreen
+    @(143.9000 mm, 115.5480 mm): Reference field of TP802
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(127.4000 mm, 129.9000 mm): Circle of TP703 on B.Silkscreen
+    @(127.4000 mm, 131.5480 mm): Reference field of TP703
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(135.9000 mm, 129.9000 mm): Circle of TP704 on B.Silkscreen
+    @(135.9000 mm, 131.5480 mm): Reference field of TP704
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(161.9000 mm, 127.5480 mm): Reference field of TP300
+    @(161.9000 mm, 125.9000 mm): Circle of TP300 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(159.9000 mm, 113.5480 mm): Reference field of TP601
+    @(163.9000 mm, 113.5480 mm): Reference field of TP602
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1374 mm)
+    Rule: board setup constraints silk; warning
+    @(159.9000 mm, 111.9000 mm): Circle of TP601 on B.Silkscreen
+    @(159.9000 mm, 113.5480 mm): Reference field of TP601
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0903 mm)
+    Rule: board setup constraints silk; warning
+    @(143.9000 mm, 111.5480 mm): Reference field of TP801
+    @(143.9000 mm, 109.9000 mm): Circle of TP801 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0903 mm)
+    Rule: board setup constraints silk; warning
+    @(143.9000 mm, 107.5480 mm): Reference field of TP800
+    @(143.9000 mm, 105.9000 mm): Circle of TP800 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(165.9000 mm, 140.9000 mm): Circle of TP302 on B.Silkscreen
+    @(165.9000 mm, 142.5480 mm): Reference field of TP302
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(165.9000 mm, 142.5480 mm): Reference field of TP302
+    @(169.9000 mm, 142.5480 mm): Reference field of TP303
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(161.9000 mm, 129.9000 mm): Circle of TP301 on B.Silkscreen
+    @(161.9000 mm, 131.5480 mm): Reference field of TP301
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(173.9000 mm, 140.9000 mm): Circle of TP304 on B.Silkscreen
+    @(173.9000 mm, 142.5480 mm): Reference field of TP304
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(169.9000 mm, 142.5480 mm): Reference field of TP303
+    @(173.9000 mm, 142.5480 mm): Reference field of TP304
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(169.9000 mm, 140.9000 mm): Circle of TP303 on B.Silkscreen
+    @(169.9000 mm, 142.5480 mm): Reference field of TP303
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(167.9000 mm, 113.5480 mm): Reference field of TP603
+    @(163.9000 mm, 113.5480 mm): Reference field of TP602
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1374 mm)
+    Rule: board setup constraints silk; warning
+    @(163.9000 mm, 111.9000 mm): Circle of TP602 on B.Silkscreen
+    @(163.9000 mm, 113.5480 mm): Reference field of TP602
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1374 mm)
+    Rule: board setup constraints silk; warning
+    @(167.9000 mm, 113.5480 mm): Reference field of TP603
+    @(167.9000 mm, 111.9000 mm): Circle of TP603 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0801 mm)
+    Rule: board setup constraints silk; warning
+    @(177.9000 mm, 100.0480 mm): Reference field of TP101
+    @(177.9000 mm, 98.4000 mm): Circle of TP101 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(177.9000 mm, 100.0480 mm): Reference field of TP101
+    @(173.9000 mm, 100.0480 mm): Reference field of TP100
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0801 mm)
+    Rule: board setup constraints silk; warning
+    @(173.9000 mm, 98.4000 mm): Circle of TP100 on B.Silkscreen
+    @(173.9000 mm, 100.0480 mm): Reference field of TP100
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0984 mm)
+    Rule: board setup constraints silk; warning
+    @(189.9000 mm, 82.4000 mm): Circle of TP200 on B.Silkscreen
+    @(189.9000 mm, 84.0480 mm): Reference field of TP200
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0984 mm)
+    Rule: board setup constraints silk; warning
+    @(189.9000 mm, 96.4000 mm): Circle of TP251 on B.Silkscreen
+    @(189.9000 mm, 98.0480 mm): Reference field of TP251
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0984 mm)
+    Rule: board setup constraints silk; warning
+    @(185.9000 mm, 96.4000 mm): Circle of TP250 on B.Silkscreen
+    @(185.9000 mm, 98.0480 mm): Reference field of TP250
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1204 mm)
+    Rule: board setup constraints silk; warning
+    @(205.9000 mm, 107.9000 mm): Circle of TP504 on B.Silkscreen
+    @(205.9000 mm, 109.5480 mm): Reference field of TP504
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(209.9000 mm, 109.5480 mm): Reference field of TP505
+    @(205.9000 mm, 109.5480 mm): Reference field of TP504
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(205.9000 mm, 105.5480 mm): Reference field of TP500
+    @(205.9000 mm, 103.9000 mm): Circle of TP500 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(205.9000 mm, 105.5480 mm): Reference field of TP500
+    @(209.9000 mm, 105.5480 mm): Reference field of TP501
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(185.9000 mm, 98.0480 mm): Reference field of TP250
+    @(189.9000 mm, 98.0480 mm): Reference field of TP251
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(189.9000 mm, 98.0480 mm): Reference field of TP251
+    @(193.9000 mm, 98.0480 mm): Reference field of TP252
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0984 mm)
+    Rule: board setup constraints silk; warning
+    @(193.9000 mm, 96.4000 mm): Circle of TP252 on B.Silkscreen
+    @(193.9000 mm, 98.0480 mm): Reference field of TP252
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1204 mm)
+    Rule: board setup constraints silk; warning
+    @(217.9000 mm, 103.9000 mm): Circle of TP503 on B.Silkscreen
+    @(217.9000 mm, 105.5480 mm): Reference field of TP503
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(213.9000 mm, 105.5480 mm): Reference field of TP502
+    @(217.9000 mm, 105.5480 mm): Reference field of TP503
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1204 mm)
+    Rule: board setup constraints silk; warning
+    @(217.9000 mm, 107.9000 mm): Circle of TP507 on B.Silkscreen
+    @(217.9000 mm, 109.5480 mm): Reference field of TP507
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(213.9000 mm, 109.5480 mm): Reference field of TP506
+    @(217.9000 mm, 109.5480 mm): Reference field of TP507
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(213.9000 mm, 105.5480 mm): Reference field of TP502
+    @(213.9000 mm, 103.9000 mm): Circle of TP502 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0463 mm)
+    Rule: board setup constraints silk; warning
+    @(213.9000 mm, 105.5480 mm): Reference field of TP502
+    @(209.9000 mm, 105.5480 mm): Reference field of TP501
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(213.9000 mm, 107.9000 mm): Circle of TP506 on B.Silkscreen
+    @(213.9000 mm, 109.5480 mm): Reference field of TP506
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(209.9000 mm, 109.5480 mm): Reference field of TP505
+    @(213.9000 mm, 109.5480 mm): Reference field of TP506
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0369 mm)
+    Rule: board setup constraints silk; warning
+    @(229.9000 mm, 133.9000 mm): Circle of TP404 on B.Silkscreen
+    @(229.9000 mm, 135.5480 mm): Reference field of TP404
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0369 mm)
+    Rule: board setup constraints silk; warning
+    @(217.9000 mm, 133.9000 mm): Circle of TP403 on B.Silkscreen
+    @(217.9000 mm, 135.5480 mm): Reference field of TP403
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(209.9000 mm, 103.9000 mm): Circle of TP501 on B.Silkscreen
+    @(209.9000 mm, 105.5480 mm): Reference field of TP501
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)
+    Rule: board setup constraints silk; warning
+    @(209.9000 mm, 109.5480 mm): Reference field of TP505
+    @(209.9000 mm, 107.9000 mm): Circle of TP505 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0369 mm)
+    Rule: board setup constraints silk; warning
+    @(211.9000 mm, 130.5480 mm): Reference field of TP402
+    @(211.9000 mm, 128.9000 mm): Circle of TP402 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0463 mm)
+    Rule: board setup constraints silk; warning
+    @(207.9000 mm, 130.5480 mm): Reference field of TP401
+    @(211.9000 mm, 130.5480 mm): Reference field of TP402
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0369 mm)
+    Rule: board setup constraints silk; warning
+    @(207.9000 mm, 128.9000 mm): Circle of TP401 on B.Silkscreen
+    @(207.9000 mm, 130.5480 mm): Reference field of TP401
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(207.9000 mm, 130.5480 mm): Reference field of TP401
+    @(203.9000 mm, 130.5480 mm): Reference field of TP400
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0369 mm)
+    Rule: board setup constraints silk; warning
+    @(203.9000 mm, 128.9000 mm): Circle of TP400 on B.Silkscreen
+    @(203.9000 mm, 130.5480 mm): Reference field of TP400
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

@@ -1,0 +1,550 @@
+(session LoRa_Modbus_Mezzanine_SkillTest
+  (base_design LoRa_Modbus_Mezzanine_SkillTest)
+  (placement
+    (resolution um 10)
+    (component PinHeader_1x02_P2.54mm_Vertical
+      (place JP2 1095300 -760000 front 90)
+      (place JP1 1095300 -811000 front 90)
+    )
+    (component R_0603_1608Metric
+      (place R3 1368500 -748000 front 90)
+      (place R1 1386000 -748000 front 90)
+      (place R9 1215000 -921000 front 90)
+      (place R8 1197000 -921000 front 90)
+      (place R5 1346000 -940000 front 90)
+      (place R19 1167000 -828000 front 90)
+      (place R6 1251000 -921000 front 90)
+    )
+    (component "KEY-SMD_4P-L6.2-W6.2-P4.00-LS6.8"
+      (place SW1 1196000 -775000 front 0)
+      (place SW2 1294000 -775000 front 0)
+    )
+    (component R_0603_1608Metric::1
+      (place R7 1363200 -940000 front 270)
+      (place R10 1345000 -864000 front 270)
+    )
+    (component C_0603_1608Metric
+      (place C8 1317000 -998000 front 0)
+      (place C24 1317000 -979500 front 0)
+      (place C2 1303000 -841000 front 0)
+      (place C18 1317000 -1016500 front 0)
+    )
+    (component C_0603_1608Metric::1
+      (place C11 1233000 -921000 front 90)
+      (place C9 1397600 -940000 front 90)
+      (place C7 1178000 -932000 front 90)
+      (place C6 1160500 -932000 front 90)
+      (place C15 1432000 -940000 front 90)
+      (place C1 1403500 -748000 front 90)
+      (place C22 1413500 -864000 front 90)
+      (place C10 1380400 -940000 front 90)
+      (place C27 1184500 -828000 front 90)
+      (place C19 1287000 -921000 front 90)
+      (place C14 1414800 -940000 front 90)
+      (place C23 1431000 -864000 front 90)
+      (place C13 1269000 -921000 front 90)
+    )
+    (component Fiducial_1mm_Mask2mm
+      (place FID3 1412000 -1070000 front 0)
+      (place FID2 1040000 -1135000 front 0)
+      (place FID1 1110000 -622000 front 0)
+    )
+    (component LED_D3.0mm
+      (place D5 1023300 -1012500 front 0)
+      (place D1 1023300 -876000 front 0)
+      (place D3 1023300 -921500 front 0)
+      (place D6 1023300 -1058000 front 0)
+      (place D4 1023300 -967000 front 0)
+    )
+    (component PinHeader_1x04_P2.54mm_Vertical
+      (place J2 1036900 -721000 front 90)
+    )
+    (component R_0603_1608Metric::2
+      (place R14 1096500 -997000 front 180)
+      (place R11 1096500 -959000 front 180)
+      (place R17 1096500 -1054000 front 180)
+      (place R4 1096500 -978000 front 180)
+      (place R16 1096500 -1035000 front 180)
+      (place R15 1096500 -1016000 front 180)
+    )
+    (component "D_SOD-123"
+      (place D2 1042000 -758000 front 0)
+    )
+    (component "OSC-SMD_L3.2-W1.5"
+      (place Y1 1176500 -970000 front 90)
+    )
+    (component MountingHole_3.2mm_M3
+      (place H1 1040000 -641000 front 0)
+      (place H2 1040000 -818000 front 0)
+      (place H3 1414000 -1136000 front 0)
+    )
+    (component R_0603_1608Metric::3
+      (place R2 1303000 -859500 front 0)
+    )
+    (component "HDR-SMD_FTSH-105-01-F-DV-K"
+      (place J3 1108300 -886000 front 0)
+    )
+    (component "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+      (place U5 1388000 -864000 front 90)
+    )
+    (component "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
+      (place U3 1376000 -992000 front 270)
+    )
+    (component "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL"
+      (place U2 1244000 -850000 front 90)
+    )
+    (component "IND-SMD_L4.0-W4.0"
+      (place L1 1416000 -992000 front 90)
+    )
+    (component C_0603_1608Metric::2
+      (place C12 1177000 -1076000 front 270)
+      (place C20 1362500 -864000 front 270)
+      (place C5 1194500 -1076000 front 270)
+    )
+    (component "CRYSTAL-SMD_4P-L3.2-W2.5-BL-2"
+      (place Y2 1171000 -1016000 front 270)
+    )
+    (component "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR::1"
+      (place U1 1386000 -784000 front 0)
+    )
+    (component "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL"
+      (place U4 1242000 -998000 front 270)
+    )
+    (component PinHeader_2x04_P2.54mm_Vertical
+      (place J_B2B_B 1332300 -1065900 front 0)
+    )
+    (component C_0603_1608Metric::3
+      (place C25 1393500 -1073500 back 180)
+      (place C26 1425000 -1073500 back 180)
+      (place C16 1393500 -1056000 back 180)
+      (place C17 1425000 -1056000 back 180)
+    )
+    (component TestPoint_Pad_D1.5mm
+      (place TP13 1280000 -1120000 back 180)
+      (place TP24 1245000 -1120000 back 180)
+      (place TP8 1140000 -1120000 back 180)
+      (place TP12 1210000 -1120000 back 180)
+      (place TP2 1175000 -1120000 back 180)
+    )
+    (component SX12XX
+      (place U7 1293500 -571700 back 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version 9.0.4)
+    )
+    (library_out 
+      (padstack "Via[0-3]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle In1.Cu 6000 0 0)
+        )
+        (shape
+          (circle In2.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-3]_700:350_um"
+        (shape
+          (circle F.Cu 7000 0 0)
+        )
+        (shape
+          (circle In1.Cu 7000 0 0)
+        )
+        (shape
+          (circle In2.Cu 7000 0 0)
+        )
+        (shape
+          (circle B.Cu 7000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-3]_550:300_um"
+        (shape
+          (circle F.Cu 5500 0 0)
+        )
+        (shape
+          (circle In1.Cu 5500 0 0)
+        )
+        (shape
+          (circle In2.Cu 5500 0 0)
+        )
+        (shape
+          (circle B.Cu 5500 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-3]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle In1.Cu 6000 0 0)
+        )
+        (shape
+          (circle In2.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-3]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle In1.Cu 6000 0 0)
+        )
+        (shape
+          (circle In2.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-3]_700:350_um"
+        (shape
+          (circle F.Cu 7000 0 0)
+        )
+        (shape
+          (circle In1.Cu 7000 0 0)
+        )
+        (shape
+          (circle In2.Cu 7000 0 0)
+        )
+        (shape
+          (circle B.Cu 7000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-3]_700:350_um"
+        (shape
+          (circle F.Cu 7000 0 0)
+        )
+        (shape
+          (circle In1.Cu 7000 0 0)
+        )
+        (shape
+          (circle In2.Cu 7000 0 0)
+        )
+        (shape
+          (circle B.Cu 7000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-3]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle In1.Cu 6000 0 0)
+        )
+        (shape
+          (circle In2.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-3]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle In1.Cu 6000 0 0)
+        )
+        (shape
+          (circle In2.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net +3V3_SW
+        (wire
+          (path B.Cu 5000
+            1411978 -1033488
+            1411978 -1033489
+          )
+        )
+      )
+      (net LORA_ANT_SW
+        (wire
+          (path In2.Cu 1800
+            1271262 -1065902
+            1288755 -1048409
+            1376979 -1048409
+          )
+        )
+        (wire
+          (path B.Cu 1800
+            1386578 -1046206
+            1379182 -1046206
+            1376979 -1048409
+          )
+        )
+        (wire
+          (path B.Cu 1800
+            1386578 -1033489
+            1386578 -1046206
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1271262 -1065902
+            1269186 -1065902
+            1258552 -1055268
+            1258552 -1050364
+            1259500 -1049416
+            1259500 -1040500
+          )
+        )
+        (via "Via[0-3]_600:300_um" 1271262 -1065902
+        )
+        (via "Via[0-3]_600:300_um" 1376979 -1048409
+        )
+      )
+      (net LORA_NRST
+        (wire
+          (path B.Cu 1800
+            1310378 -1033489
+            1299161 -1033489
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1254500 -1040500
+            1254500 -1050717
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1274948 -1079163
+            1254826 -1059041
+            1254826 -1051043
+            1254500 -1050717
+          )
+        )
+        (via "Via[0-3]_600:300_um" 1274948 -1079163
+        )
+        (wire
+          (path B.Cu 1800
+            1299161 -1033489
+            1299161 -1042313
+            1284286 -1057188
+            1281893 -1057188
+            1277093 -1061988
+            1277093 -1077018
+            1274948 -1079163
+          )
+        )
+      )
+      (net LORA_MISO
+        (wire
+          (path B.Cu 1800
+            1284980 -1036110
+            1284978 -1036108
+            1284978 -1033489
+          )
+        )
+      )
+      (net LORA_MOSI
+        (wire
+          (path B.Cu 1800
+            1259600 -1038200
+            1259578 -1038178
+            1259578 -1033489
+          )
+        )
+      )
+      (net LORA_NSS
+        (wire
+          (path B.Cu 1800
+            1234200 -1041550
+            1234178 -1041528
+            1234178 -1033489
+          )
+        )
+      )
+      (net LORA_SCK
+        (wire
+          (path B.Cu 1800
+            1208800 -1051900
+            1208778 -1051878
+            1208778 -1033489
+          )
+        )
+      )
+      (net WDT_MRST
+        (wire
+          (path F.Cu 1800
+            1383200 -785950
+            1383160 -785990
+            1383160 -795679
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1388000 -758200
+            1387950 -758200
+            1386000 -756250
+          )
+        )
+      )
+      (net WDT_DONE
+        (wire
+          (path F.Cu 1800
+            1364010 -774500
+            1364012 -774500
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1364010 -774500
+            1364012 -774500
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1364010 -774500
+            1364012 -774500
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1364010 -774500
+            1364012 -774500
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1364010 -774500
+            1364012 -774500
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1364010 -774500
+            1364012 -774500
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1364010 -774500
+            1364012 -774500
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1364010 -774500
+            1364012 -774500
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1364010 -774500
+            1364012 -774500
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1367500 -774500
+            1368500 -773500
+            1368500 -756250
+          )
+        )
+      )
+      (net /NRST
+        (wire
+          (path F.Cu 1800
+            1309250 -1016500
+            1296161 -1029589
+            1238835 -1029589
+            1227746 -1018500
+          )
+        )
+        (wire
+          (path In2.Cu 1800
+            1212000 -992500
+            1212000 -993792
+            1227746 -1009538
+            1227746 -1018500
+          )
+        )
+        (via "Via[0-3]_600:300_um" 1227746 -1018500
+        )
+        (wire
+          (path F.Cu 1800
+            1204500 -1000500
+            1199500 -1000500
+          )
+        )
+      )
+      (net FLASH_CS
+        (wire
+          (path F.Cu 1800
+            1311250 -859550
+            1311250 -859500
+          )
+        )
+      )
+      (net LED_LORA
+        (wire
+          (path F.Cu 1800
+            1104750 -1016000
+            1105561 -1016811
+            1113848 -1016811
+          )
+        )
+        (wire
+          (path In2.Cu 1800
+            1238059 -1005634
+            1229233 -1005634
+            1221844 -998245
+            1221844 -993856
+            1215013 -987025
+            1143634 -987025
+            1113848 -1016811
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1249500 -955500
+            1249500 -965717
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            1249500 -965717
+            1259525 -975742
+            1259525 -984384
+            1250126 -993783
+            1240814 -993783
+            1238059 -996538
+            1238059 -1005634
+          )
+        )
+        (via "Via[0-3]_600:300_um" 1113848 -1016811
+        )
+        (via "Via[0-3]_600:300_um" 1238059 -1005634
+        )
+      )
+    )
+  )
+)

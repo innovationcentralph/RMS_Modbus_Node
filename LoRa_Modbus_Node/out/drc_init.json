@@ -1,0 +1,10 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T20:46:33+0800",
+    "kicad_version": "9.0.4",
+    "schematic_parity": [],
+    "source": "LoRa_Modbus_Node.kicad_pcb",
+    "unconnected_items": [],
+    "violations": []
+}

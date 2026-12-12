@@ -1,0 +1,356 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T00:17:22+0800",
+    "kicad_version": "9.0.4",
+    "schematic_parity": [],
+    "source": "LoRa_Modbus_Base.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0150 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 142.0
+                    },
+                    "uuid": "7b7b102c-88ac-418a-97c1-bffc66029d8e"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 100.14,
+                        "y": 132.9
+                    },
+                    "uuid": "9af8298b-8113-4464-99a4-9e7fe71b3846"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0150 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 142.0
+                    },
+                    "uuid": "7b7b102c-88ac-418a-97c1-bffc66029d8e"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 100.14,
+                        "y": 135.56
+                    },
+                    "uuid": "a61fde16-80a7-4614-b67e-faa6a49dcbb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 142.0
+                    },
+                    "uuid": "db2d3b99-c699-4c9d-a2ba-33eb2d534385"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 100.14,
+                        "y": 142.7
+                    },
+                    "uuid": "12160d55-7c7d-408d-9ad7-61728c1b47d5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0150 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 142.0
+                    },
+                    "uuid": "7b7b102c-88ac-418a-97c1-bffc66029d8e"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 120.46,
+                        "y": 132.9
+                    },
+                    "uuid": "889978eb-c7cc-4b8e-86bc-4a34b730f123"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 120.5,
+                        "y": 117.0
+                    },
+                    "uuid": "b4e290e1-df6b-4a7c-bebf-c5fd83fe5ec7"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 120.46,
+                        "y": 142.7
+                    },
+                    "uuid": "88b1a8f1-a67d-455e-9b9b-2e8fa630bed9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0489 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 142.0
+                    },
+                    "uuid": "db2d3b99-c699-4c9d-a2ba-33eb2d534385"
+                },
+                {
+                    "description": "Circle of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 100.14,
+                        "y": 142.7
+                    },
+                    "uuid": "c7699e71-9a5b-4115-9e12-00c29a6cf8de"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 122.5,
+                        "y": 136.5
+                    },
+                    "uuid": "087e6bd2-7299-4dfb-b2e1-24ebf736ccfa"
+                },
+                {
+                    "description": "Segment of PS1 on F.Silkscreen",
+                    "pos": {
+                        "x": 144.6,
+                        "y": 117.45
+                    },
+                    "uuid": "ccf32a00-48fc-41b0-bfd5-0f15bd392087"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0150 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 61.0
+                    },
+                    "uuid": "e5783fe2-a443-4481-b668-d0a92098ee52"
+                },
+                {
+                    "description": "Segment of J4 on F.Silkscreen",
+                    "pos": {
+                        "x": 125.54,
+                        "y": 135.56
+                    },
+                    "uuid": "1ad41d3f-61e4-4fd9-9542-f4c105e5a0cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 142.0
+                    },
+                    "uuid": "9d8fc39a-b0b4-41be-9cbc-1320437394b6"
+                },
+                {
+                    "description": "Segment of J4 on F.Silkscreen",
+                    "pos": {
+                        "x": 125.54,
+                        "y": 142.7
+                    },
+                    "uuid": "6fc58fc6-a492-4934-ae49-071e5e006148"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0150 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 61.0
+                    },
+                    "uuid": "e5783fe2-a443-4481-b668-d0a92098ee52"
+                },
+                {
+                    "description": "Segment of J4 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.86,
+                        "y": 132.9
+                    },
+                    "uuid": "ecfbbc2e-0f18-4744-a83f-e7b291f8c14c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0150 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 61.0
+                    },
+                    "uuid": "e5783fe2-a443-4481-b668-d0a92098ee52"
+                },
+                {
+                    "description": "Segment of J4 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.86,
+                        "y": 142.7
+                    },
+                    "uuid": "5bbc3622-6a66-423d-a641-27fcd0f449a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0200 mm)",
+            "items": [
+                {
+                    "description": "Segment of D7 on F.Silkscreen",
+                    "pos": {
+                        "x": 128.99,
+                        "y": 132.68
+                    },
+                    "uuid": "dedd00f0-6ade-4424-b2bb-741a8040c431"
+                },
+                {
+                    "description": "Segment of J4 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.86,
+                        "y": 132.9
+                    },
+                    "uuid": "ecfbbc2e-0f18-4744-a83f-e7b291f8c14c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1125 mm)",
+            "items": [
+                {
+                    "description": "Segment of R12 on F.Silkscreen",
+                    "pos": {
+                        "x": 129.612742,
+                        "y": 129.3725
+                    },
+                    "uuid": "3c8bab21-7949-4b70-8e5e-1cab5aa65fab"
+                },
+                {
+                    "description": "Segment of D7 on F.Silkscreen",
+                    "pos": {
+                        "x": 130.71,
+                        "y": 129.62
+                    },
+                    "uuid": "eacecac7-0883-4aed-9938-6a7908f7017c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0200 mm)",
+            "items": [
+                {
+                    "description": "Segment of D7 on F.Silkscreen",
+                    "pos": {
+                        "x": 130.71,
+                        "y": 132.68
+                    },
+                    "uuid": "19b3b465-9c1d-4ce7-979a-39e958d0f273"
+                },
+                {
+                    "description": "Segment of J4 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.86,
+                        "y": 132.9
+                    },
+                    "uuid": "ecfbbc2e-0f18-4744-a83f-e7b291f8c14c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0950 mm)",
+            "items": [
+                {
+                    "description": "Circle of D7 on F.Silkscreen",
+                    "pos": {
+                        "x": 131.27,
+                        "y": 132.65
+                    },
+                    "uuid": "06267b4c-ccb2-46e4-aa20-231f89167b66"
+                },
+                {
+                    "description": "Segment of J4 on F.Silkscreen",
+                    "pos": {
+                        "x": 145.86,
+                        "y": 132.9
+                    },
+                    "uuid": "ecfbbc2e-0f18-4744-a83f-e7b291f8c14c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

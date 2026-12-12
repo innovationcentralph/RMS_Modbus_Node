@@ -1,0 +1,14 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-11T22:46:46+0800",
+    "kicad_version": "9.0.4",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/835ffbbf-6e8a-4663-88f1-85465ae960ad",
+            "violations": []
+        }
+    ],
+    "source": "LoRa_Modbus_Base.kicad_sch"
+}

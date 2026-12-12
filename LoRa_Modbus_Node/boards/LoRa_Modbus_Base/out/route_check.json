@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "layers": 2,
+    "oz": 1.0,
+    "jlc_min_track_mm": 0.15,
+    "segments": 105,
+    "total_length_mm": 352.9,
+    "vias": 20,
+    "gnd_vias": 13,
+    "min_via_drill_mm": 0.3,
+    "min_via_pad_mm": 0.6,
+    "gnd_zones": 2,
+    "gnd_zones_filled": 2,
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS"
+  },
+  "findings": []
+}

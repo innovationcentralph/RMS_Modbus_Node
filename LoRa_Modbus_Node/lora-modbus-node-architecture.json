@@ -1,0 +1,448 @@
+{
+  "project": "LoRa Modbus End Node (AK-DR-103 2-Board Stack, CBT6)",
+  "revision": "C-AKDR103-2board",
+  "summary": "Outdoor 230 VAC DIN-rail node inside AK-DR-103 (3-module enclosure) using a 2-board SELV-stacked architecture: Board A Base (46.0 × 83.0 mm, 2L, top-only SMT: 230 VAC mains, PS1 IRM-05-5, non-isolated RS-485) + Board B Mezzanine (45.0 × 57.2 mm, 4L, z=+28 mm on 3× M3 Nylon standoffs: top hot-plate MCU/Buck/WDT/Flash/UI + bottom hand-soldered SX1262 LoRa module). Connected via 100% SELV 2×4 2.54 mm stack header (J_B2B_A ↔ J_B2B_B).",
+  "environment": {
+    "ambient_max_C": 60,
+    "ambient_min_C": -10,
+    "enclosure_rise_C": 10
+  },
+  "mechanical": {
+    "fit_mode": "enclosure",
+    "enclosure": "AK-DR-103 (53.2 × 90.2 × 58.0 mm 3-module DIN-rail + 3D-printed base with 4× M3 heat-set inserts)",
+    "boards": [
+      {
+        "id": "base",
+        "name": "LoRa_Modbus_Base (Board A)",
+        "width_mm": 46.0,
+        "height_mm": 83.0,
+        "layers": 2,
+        "smt_sides": "top",
+        "tp_side": "B",
+        "mounting": "4× M3 (H1–H4, Ø3.2 mm) into 3D-printed base brass heat-set inserts"
+      },
+      {
+        "id": "mezzanine",
+        "name": "LoRa_Modbus_Mezzanine (Board B)",
+        "width_mm": 45.0,
+        "height_mm": 57.2,
+        "layers": 4,
+        "smt_sides": "both (47 SMDs top hot-plate; U7 LoRa + 4× 0603 bypass caps bottom hand-solder)",
+        "tp_side": "B",
+        "stack_z_mm": 28.0,
+        "mounting": "3× M3×28 mm Nylon standoffs (H1–H3) giving 3.0 mm air gap below U7 above PS1"
+      }
+    ],
+    "width_mm": 46.0,
+    "height_mm": 83.0,
+    "layers": 4,
+    "smt_sides": "both",
+    "tp_side": "B"
+  },
+  "build": {
+    "boards": 200,
+    "channel": "JLCPCB assembly",
+    "stage": "production"
+  },
+  "decisions": [
+    {
+      "decision": "2-board stacked architecture inside AK-DR-103 (Base 46×83 mm 2L + Mezzanine 45×57.2 mm 4L @ z=+28 mm)",
+      "why": "Single-PCB fit was geometrically impossible (PS1 25.4×45.7 + U7 28.9×44.3 + J1/J4 exceed 46×83.3 mm cavity); splitting keeps all 230 VAC mains isolated on the cheap 2L Base and all RF/MCU/buck on the 4L Mezzanine via a 100% SELV 2×4 stack header (J_B2B)"
+    },
+    {
+      "decision": "U7 (SX1262 LoRa) on Mezzanine bottom (B.Cu, hand-soldered) with 28 mm M3 Nylon standoffs",
+      "why": "Frees the entire Mezzanine top (F.Cu) for single-pass hot-plate reflow of all 47 SMDs (U4 STM32 dead-center over U7 SPI1 pads, SW1/SW2 on top, clean vertical power rail) while 28 mm standoffs leave 3.0 mm solid air gap between U7 (3.5 mm) and PS1 (21.5 mm)"
+    },
+    {
+      "decision": "Mean Well IRM-05-5 AC-DC (PS1, C48603696) + Phoenix 1715747 4P ×2 (J1 AC, J4 RS-485, C5443561)",
+      "why": "Tier-1 pre-certified 5 V 1 A isolated AC-DC (500 mA @ 70 °C -> 58 % margin with buck); J1 (Slots 1–4, Pin 3 NC) + empty Slot 5 + 2 mm milled slot + J4 (Slots 6–9) align directly to AK-DR-103 bottom terminal row with ≥ 18.5 mm live-to-SELV creepage"
+    },
+    {
+      "decision": "TI TLV62569DBVR 2 A buck (+3V3_AO) + TPL5010DDCR hang timer + TPS22918DBVR load switch (+3V3_SW)",
+      "why": "Eliminates LDO thermal fail (~75 °C avg), cuts +5V worst-case draw to ~213 mA, and provides true 320 ms power-cycle recovery on hang or latched-up peripheral (JP2 disables WDT for debug)"
+    },
+    {
+      "decision": "5× 3 mm THT status LEDs (D1, D3–D6, LED_D3.0mm on 10 mm nylon spacers) + 4× M3 heat-set base mounts",
+      "why": "Straight drill-ready vertical line (4.55 mm pitch, Ø3.2 mm cover holes) pokes cleanly through AK-DR-103's 46.9×40.0 mm topmost flat cover; H1–H4 (Ø3.2 mm M3) bolt Base into 3D-printed base brass heat-set inserts"
+    },
+    {
+      "decision": "Non-isolated RS-485 on Base (TI SN65HVD72DR U6 C48125 + Bourns/ProTek PSM712 D7 C32677)",
+      "why": "Keeps all field surge/ESD protection (D7, R18, JP3 120 Ω, 680 Ω fail-safe bias) right behind J4 on the Base board; only clean 3.3 V logic UART signals (TX/RX/DE) and +3V3_SW cross J_B2B to Mezzanine"
+    }
+  ],
+  "risks": [
+    "THIN stock (2026-12-10): Bourns MOV-14D471KTR (RV1, C2655516, 760 / 3.5×) and Phoenix 1715747 (J1+J4, C5443561, 2×/board = 425 req vs 1,340 / 3.15×). Reserve now or approve second sources.",
+    "New split-board parts need sourcing confirmation: 2×4 2.54 mm elevated 28 mm stack header pair (J_B2B_A/J_B2B_B) and 5× 3 mm THT LEDs (D1, D3–D6) + 10 mm nylon LED spacers + M3×28 mm Nylon standoffs.",
+    "Fuse holder & inductor kitting: F1 (XFCN PTF-77, C717030) needs a Tier-1 5×20 mm T1A 250 VAC slow-blow fuse (e.g. Littelfuse 0218001.MXP) + BS232 snap-on safety cover; verify L1 (C279948) live JLCPCB stock.",
+    "Passive 32 MHz crystal on reused SX1262 module (U7): frequency drift at −10 / +60 °C at narrow-band SF11/SF12; also bench-check PS1 back-feed current when powered via J2 FTDI 5 V (D2) with AC unplugged."
+  ],
+  "assumptions": [
+    "230 VAC nominal (IRM-05-5 accepts 85–305 VAC); IEC 61000-4-5 ~2 kV surge handled by T1A slow-blow fuse (F1) + 300 VAC MOV (RV1), no GDT; 2.0 mm milled slot at x=21.5 mm on Base PCB separates mains from SELV",
+    "Outdoor shaded IP65/DIN enclosure, −10 to +60 °C ambient (+10 °C enclosure rise -> 70 °C board ambient); IRM-05-5 mounted horizontally per derating curve",
+    "Board-to-board stack header J_B2B_A (Base) ↔ J_B2B_B (Mezzanine) is 2×4 2.54 mm, 28 mm stack height, 100% SELV: Pin 1–2 +5V, Pin 3–4 GND, Pin 5 +3V3_SW, Pin 6 RS485_TX, Pin 7 RS485_RX, Pin 8 RS485_DE",
+    "Indicators (5× 3 mm THT LED_D3.0mm on 10 mm nylon spacers, 1 kΩ R4/R14–R17): D1 on +5V, D3 on +3V3_SW PWR, D4 LoRa TX, D5 RS-485, D6 Fault; USER (SW1) + RESET (SW2) buttons on Mezzanine top",
+    "Reused SX1262 module (U7) mounted on Mezzanine bottom (B.Cu, rot=180, u.FL exiting top SMA bulkhead) with 3.0 mm air gap above Base PS1; 10-pin interface verified against SX1262_LoRa_Module.kicad_sch",
+    "Non-isolated RS-485 on Base: short run (< 10 m) sharing GND with slave; shield (J4.4) bonds to PE only; 680 Ω bias (R12/R13) + switchable 120 Ω termination (R18 + JP3)",
+    "Time-averaged currents assume one LoRa TX (~1 s, +22 dBm ≈ 118–120 mA) and one Modbus poll per 60 s; buck efficiency 85 % conservative (datasheet up to 95 %)",
+    "Firmware toggles WDT_DONE (PA0) once per 60 s window from main loop; STM32 IWDG (~2 s) handles fast soft resets; R3 (100 kΩ) prevents +3V3_AO back-powering MCU while +3V3_SW is off",
+    "39 bed-of-nails test points (D1.5 mm, bottom side B.Cu, ≥ 2.54 mm pitch, in_bom=no): 4 on Base (TP2, TP7, TP32, TP33) + 35 on Mezzanine (all remaining SELV rails, SWD, UART1, BOOT0, NRST, RS-485 logic, LoRa, Flash, WDT, LEDs, buttons)"
+  ],
+  "open_questions": [
+    {
+      "q": "Pick exact LCSC / vendor part numbers for the 28 mm elevated 2×4 2.54 mm B2B stack header pair (J_B2B_A/B) and 5× 3 mm THT LEDs (D1, D3–D6, red or multi-color)?",
+      "guess": "Use long-pin 2×4 2.54 mm stacking header + 2×4 female socket (28 mm total mated height) and standard 3 mm diffused THT LEDs (green/blue/amber/red) on 10 mm nylon spacers"
+    },
+    {
+      "q": "Reserve THIN MOV-14D471KTR (3.5×) and Phoenix 1715747 (3.15× combined) now, or qualify second sources?",
+      "guess": "Reserve 215 MOVs + 425 Phoenix 4P terminals now"
+    },
+    {
+      "q": "Verify L1 (SWPA4030S2R2NT, C279948) live JLCPCB stock and include 5×20 mm T1A slow-blow cartridge + BS232 cover in kitting BOM for F1 (PTF-77)?",
+      "guess": "Confirm C279948 on JLCPCB; kit Littelfuse 0218001.MXP + BS232 cover"
+    },
+    {
+      "q": "Log power cycles and resets in W25Q32 flash and report over LoRa?",
+      "guess": "Yes — store reset counter in flash and report reset-cause flags at boot"
+    }
+  ],
+  "sourcing": [
+    {"part": "STM32F103CBT6 (Mezz U4)", "lcsc": "C8304", "status": "OK", "cover": 18, "tier": 1, "checked": "2026-12-10", "note": "3,828 in stock · extended"},
+    {"part": "TI TLV62569DBVR (Mezz U3)", "lcsc": "C141836", "status": "OK", "cover": 1426, "tier": 1, "checked": "2026-12-10", "note": "306,564 in stock · extended"},
+    {"part": "TI TPS22918DBVR (Mezz U5)", "lcsc": "C131941", "status": "OK", "cover": 173, "tier": 1, "checked": "2026-12-10", "note": "37,189 in stock · extended"},
+    {"part": "TI TPL5010DDCR (Mezz U1)", "lcsc": "C473912", "status": "OK", "cover": 509, "tier": 1, "checked": "2026-12-10", "note": "109,515 in stock · extended"},
+    {"part": "TI SN65HVD72DR (Base U6)", "lcsc": "C48125", "status": "OK", "cover": 83, "tier": 1, "checked": "2026-12-10", "note": "17,782 in stock · extended"},
+    {"part": "Winbond W25Q32JVSNIQ (Mezz U2)", "lcsc": "C5355146", "status": "OK", "cover": 51, "tier": 1, "checked": "2026-12-10", "note": "10,954 in stock · extended"},
+    {"part": "Mean Well IRM-05-5 (Base PS1)", "lcsc": "C48603696", "status": "OK", "cover": 13, "tier": 1, "checked": "2026-12-10", "note": "2,884 in stock · extended"},
+    {"part": "ProTek PSM712-LF-T7 (Base D7)", "lcsc": "C32677", "status": "OK", "cover": 433, "tier": 1, "checked": "2026-12-10", "note": "93,015 in stock · basic"},
+    {"part": "Samtec FTSH-105-01-L-DV-K (Mezz J3)", "lcsc": "C5155080", "status": "OK", "cover": 26, "tier": 1, "checked": "2026-12-10", "note": "5,627 in stock"},
+    {"part": "FOJAN FRC0603F4533TS 453k (Mezz R7)", "lcsc": "C3013202", "status": "OK", "cover": 1586, "tier": 2, "checked": "2026-12-10", "note": "340,900 in stock"},
+    {"part": "Bourns MOV-14D471KTR (Base RV1)", "lcsc": "C2655516", "status": "THIN", "cover": 3.5, "tier": 1, "checked": "2026-12-10", "note": "760 in stock · reserve 215 now"},
+    {"part": "Phoenix 1715747 4P ×2 (Base J1,J4)", "lcsc": "C5443561", "status": "THIN", "cover": 3.2, "tier": 1, "checked": "2026-12-10", "note": "1,340 vs 425 req (2/board) · reserve"},
+    {"part": "XFCN PTF-77 5×20mm holder (Base F1)", "lcsc": "C717030", "status": "OK", "cover": 479, "tier": 2, "checked": "2026-12-10", "note": "102,908 in stock · kit T1A fuse + BS232 cover"},
+    {"part": "Sunlord SWPA4030S2R2NT (Mezz L1)", "lcsc": "C279948", "status": "?", "cover": null, "tier": 2, "checked": "2026-12-10", "note": "stock null in API · verify on JLC"},
+    {"part": "HD 7B008000I01 8 MHz (Mezz Y2)", "lcsc": "C648985", "status": "OK", "cover": 6.4, "tier": 2, "checked": "2026-12-10", "note": "1,380 in stock · near 5× line"},
+    {"part": "Epson 32.768 kHz (Mezz Y1)", "lcsc": "C94674", "status": "OK", "cover": 20, "tier": 1, "checked": "2026-12-10", "note": "4,270 in stock"},
+    {"part": "3 mm THT LED ×5 (Mezz D1,D3–D6)", "lcsc": "", "status": "?", "cover": null, "tier": 2, "checked": "2026-12-11", "note": "LED_D3.0mm + 10 mm nylon spacers (hand-solder)"},
+    {"part": "2×4 2.54mm 28mm B2B header pair (J_B2B)", "lcsc": "", "status": "?", "cover": null, "tier": 2, "checked": "2026-12-11", "note": "elevated 28 mm stack pin header + female socket"},
+    {"part": "JSCJ B5819W SL (Mezz D2)", "lcsc": "C8598", "status": "OK", "cover": 5287, "tier": 2, "checked": "2026-12-10", "note": "basic · FTDI 5 V OR diode"},
+    {"part": "UNI-ROYAL 22k 1% / 10k / 100k / 1k", "lcsc": "C31850", "status": "OK", "cover": 1738, "tier": 2, "checked": "2026-12-10", "note": "all JLC basic (C31850/C25804/C25803/C21190)"},
+    {"part": "Yageo 100nF ×14 / Samsung 10uF ×6", "lcsc": "C14663", "status": "OK", "cover": 582, "tier": 1, "checked": "2026-12-10", "note": "all JLC basic (C14663 / C96446)"},
+    {"part": "SX1262 module (Innov, Mezz Bot U7)", "lcsc": "", "status": "?", "cover": null, "tier": 1, "checked": "2026-12-10", "note": "in-house module · hand-soldered on Mezz B.Cu"}
+  ],
+  "domains": [
+    {"id": "mains",   "label": "Board A (Base · 2L): Mains 230 VAC (HAZARD)", "hazard": true},
+    {"id": "base_lv", "label": "Board A (Base · 2L): SELV RS-485 & B2B Stack Header"},
+    {"id": "lv",      "label": "Board B (Mezzanine · 4L · z=+28mm): Buck, MCU, UI & Bottom LoRa"}
+  ],
+  "blocks": [
+    {
+      "id": "j_ac",
+      "name": "AC input terminal (J1)",
+      "category": "field",
+      "zone": "edge_in",
+      "domain": "mains",
+      "part": "Phoenix 1715747 (4P 5.08)",
+      "specs": ["L / N / NC(gap) / PE · C5443561", "AK-DR-103 Slots 1–4 · ⚠ THIN 3.2×"],
+      "field": true,
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": "ac_prot",
+      "name": "Mains protection (F1, RV1)",
+      "category": "field",
+      "zone": "protection",
+      "domain": "mains",
+      "part": "XFCN PTF-77 (5×20) + Bourns MOV-14D471KTR",
+      "specs": ["PTF-77 (C717030) + T1A 250 VAC + BS232", "MOV L–N 300 VAC · ⚠ THIN 3.5×"],
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "acdc",
+      "name": "Isolated AC-DC 5 V (PS1)",
+      "category": "power",
+      "zone": "conversion",
+      "domain": "mains",
+      "part": "Mean Well IRM-05-5",
+      "specs": ["5 V 1 A (0.5 A @ 70 °C), 85–305 VAC", "Tier 1 · C48603696 · C3/C4 bypass"],
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": "b2b",
+      "name": "B2B stack header (J_B2B)",
+      "category": "comms",
+      "zone": "conversion",
+      "domain": "base_lv",
+      "part": "2×4 2.54 mm elevated (28 mm)",
+      "specs": ["J_B2B_A (Base) ↔ J_B2B_B (Mezz) · SELV", "1-2:+5V · 3-4:GND · 5:+3V3_SW · 6-8:485", "3× M3×28mm Nylon standoffs (H1–H3)"],
+      "io_v": 3.3,
+      "passive": true,
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "j_485",
+      "name": "RS-485 terminal (J4)",
+      "category": "field",
+      "zone": "edge_in",
+      "domain": "base_lv",
+      "part": "Phoenix 1715747 (4P 5.08)",
+      "specs": ["A / B / GND / PE · C5443561", "AK-DR-103 Slots 6–9 · ⚠ THIN 3.2×"],
+      "field": true,
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "p_485",
+      "name": "RS-485 protection (D7, JP3)",
+      "category": "field",
+      "zone": "protection",
+      "domain": "base_lv",
+      "part": "ProTek PSM712-LF-T7 (basic)",
+      "specs": ["120 Ω R18 + JP3 jumper (C22787)", "Fail-safe bias 680 Ω R12/R13 (C23228)"],
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "xcvr",
+      "name": "RS-485 transceiver (U6)",
+      "category": "comms",
+      "zone": "conversion",
+      "domain": "base_lv",
+      "part": "TI SN65HVD72DR",
+      "specs": ["3.3 V half-duplex · C48125 · C21 100nF", "Internal DE pull-down & fail-safe"],
+      "io_v": 3.3,
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "buck",
+      "name": "3.3 V buck (+3V3_AO · U3)",
+      "category": "power",
+      "zone": "conversion",
+      "domain": "lv",
+      "part": "TI TLV62569DBVR",
+      "alt": "TI TPS62A02",
+      "specs": ["2 A sync buck, 2.5–5.5 V in · C141836", "L1 SWPA4030S2R2NT (2.2 µH) + 2×22 µF", "R7 453k (C3013202) / R5 100k = 3.32 V"],
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": "lsw",
+      "name": "3.3 V load switch (+3V3_SW · U5)",
+      "category": "power",
+      "zone": "core",
+      "domain": "lv",
+      "part": "TI TPS22918DBVR",
+      "alt": "TI TPS22917",
+      "specs": ["2 A, 52 mΩ · C131941 · C23 1 nF CT", "ON ← TPL5010 RSTn (R10 10 kΩ PU)", "QOD → +3V3_SW · JP2 WDT disable"],
+      "col": 4,
+      "row": 0
+    },
+    {
+      "id": "tpl",
+      "name": "Hang timer WDT (U1)",
+      "category": "processing",
+      "zone": "conversion",
+      "domain": "lv",
+      "part": "TI TPL5010DDCR",
+      "specs": ["60 s window · R1 22.0 kΩ 1% (C31850)", "No DONE → RSTn low 320 ms → rail off", "On +3V3_AO · R3 100k DONE PD · JP2"],
+      "io_v": 3.3,
+      "col": 3,
+      "row": 1
+    },
+    {
+      "id": "mcu",
+      "name": "MCU (U4)",
+      "category": "processing",
+      "zone": "core",
+      "domain": "lv",
+      "part": "STM32F103CBT6",
+      "alt": "STM32F103C8T6",
+      "specs": ["72 MHz M3, 128 KB / 20 KB, LQFP48", "Tier 1 · C8304 · R11/R6 10 kΩ PD", "Top dead-center over bottom U7 SPI1"],
+      "io_v": 3.3,
+      "resources": {"USART": 3, "SPI": 2, "I2C": 2, "GPIO": 37},
+      "col": 4,
+      "row": 2
+    },
+    {
+      "id": "lora",
+      "name": "LoRa module (U7 · Bottom)",
+      "category": "comms",
+      "zone": "peripheral",
+      "domain": "lv",
+      "part": "SX1262 module (Innov)",
+      "specs": ["AS923, +22 dBm · Mezz B.Cu hand-solder", "3.0 mm air gap over Base PS1 · 4× caps"],
+      "io_v": 3.3,
+      "reused": "SX1262_LoRa_Module.kicad_sch",
+      "col": 5,
+      "row": 2
+    },
+    {
+      "id": "ant",
+      "name": "Antenna path (Top SMA)",
+      "category": "comms",
+      "zone": "edge_out",
+      "domain": "lv",
+      "part": "u.FL → SMA bulkhead pigtail",
+      "specs": ["Exits AK-DR-103 top wall (clear of J1/J4)", "13 mm RF keepout on all 4 Mezz layers"],
+      "col": 6,
+      "row": 2
+    },
+    {
+      "id": "clocks",
+      "name": "Clocks (Y1, Y2)",
+      "category": "processing",
+      "zone": "core",
+      "domain": "lv",
+      "part": "HD 7B008000I01 (8 MHz) + Epson 32.768 kHz",
+      "specs": ["C648985 (6.4×) + C94674 (20×)", "C5/C12 12 pF (HSE) · C6/C7 6.8 pF (LSE)"],
+      "passive": true,
+      "col": 3,
+      "row": 3
+    },
+    {
+      "id": "flash",
+      "name": "Data buffer flash (U2)",
+      "category": "processing",
+      "zone": "peripheral",
+      "domain": "lv",
+      "part": "Winbond W25Q32JVSNIQ",
+      "specs": ["4 MB SPI NOR · C5355146", "R2 10 kΩ CS PU · C2 100nF · Std SPI"],
+      "io_v": 3.3,
+      "col": 4,
+      "row": 3
+    },
+    {
+      "id": "svc",
+      "name": "Service, SWD & FTDI (J2, J3)",
+      "category": "processing",
+      "zone": "core",
+      "domain": "lv",
+      "part": "J3 (FTSH-105-01-L-DV-K) + J2 (4P FTDI)",
+      "specs": ["SWD, USART1 (R8/R9 1k), JP1 BOOT0", "D2 B5819W FTDI 5 V OR · 35 Mezz + 4 Base TPs", "J3 C5155080 (OK 26×) · J2 C492403"],
+      "io_v": 3.3,
+      "passive": true,
+      "col": 3,
+      "row": 4
+    },
+    {
+      "id": "leds",
+      "name": "Status LEDs (3 mm THT ×5)",
+      "category": "user",
+      "zone": "peripheral",
+      "domain": "lv",
+      "part": "3 mm THT LED (LED_D3.0mm) ×5",
+      "specs": ["D1:+5V · D3:PWR · D4:LoRa · D5:485 · D6:FLT", "10 mm nylon spacers · 4.55 mm cover drill row", "1 kΩ R4, R14–R17 (C21190)"],
+      "io_v": 3.3,
+      "col": 4,
+      "row": 4
+    },
+    {
+      "id": "button",
+      "name": "Buttons (SW1, SW2 · Top)",
+      "category": "user",
+      "zone": "peripheral",
+      "domain": "lv",
+      "part": "C&K KSC221JLFS ×2",
+      "specs": ["SW1 USER (PA8, R19/C27) + SW2 RESET", "C221726 · RESET → TPL5010 M_RST"],
+      "io_v": 3.3,
+      "passive": true,
+      "col": 4,
+      "row": 5
+    }
+  ],
+  "connections": [
+    {"from": "j_ac",    "to": "ac_prot", "kind": "power",  "protocol": "AC",     "label": "L / N · 230 VAC"},
+    {"from": "ac_prot", "to": "acdc",    "kind": "power",  "protocol": "AC",     "label": "Fused, clamped AC"},
+    {"from": "acdc",    "to": "b2b",     "kind": "power",  "protocol": "DC",     "label": "+5V / GND (Pins 1–4)"},
+    {"from": "b2b",     "to": "buck",    "kind": "power",  "protocol": "DC",     "label": "+5V → Buck VIN"},
+    {"from": "svc",     "to": "buck",    "kind": "power",  "protocol": "DC",     "label": "FTDI 5 V via D2 → +5V"},
+    {"from": "buck",    "to": "lsw",     "kind": "power",  "protocol": "DC",     "label": "+3V3_AO"},
+    {"from": "buck",    "to": "tpl",     "kind": "power",  "protocol": "DC",     "label": "+3V3_AO (always on)"},
+    {"from": "lsw",     "to": "mcu",     "kind": "power",  "protocol": "DC",     "label": "+3V3_SW"},
+    {"from": "lsw",     "to": "lora",    "kind": "power",  "protocol": "DC",     "label": "+3V3_SW → VDD_RADIO"},
+    {"from": "lsw",     "to": "b2b",     "kind": "power",  "protocol": "DC",     "label": "+3V3_SW (Pin 5 → Base)"},
+    {"from": "b2b",     "to": "xcvr",    "kind": "power",  "protocol": "DC",     "label": "+3V3_SW"},
+    {"from": "j_485",   "to": "p_485",   "kind": "data",   "protocol": "RS-485", "dir": "both", "label": "A / B / GND / PE"},
+    {"from": "p_485",   "to": "xcvr",    "kind": "data",   "protocol": "RS-485", "dir": "both", "label": "A / B clamped"},
+    {"from": "mcu",     "to": "b2b",     "kind": "data",   "protocol": "UART",   "peripheral": "USART2", "signals": "TX/RX/DE", "voltage": 3.3, "dir": "both", "pins": 3, "label": "USART2 · 3.3 V · Pins 6–8"},
+    {"from": "b2b",     "to": "xcvr",    "kind": "data",   "protocol": "UART",   "signals": "TX/RX/DE", "voltage": 3.3, "dir": "both", "label": "3.3 V · TX/RX/DE"},
+    {"from": "mcu",     "to": "lora",    "kind": "data",   "protocol": "SPI",    "peripheral": "SPI1", "signals": "NSS/SCK/MISO/MOSI", "voltage": 3.3, "dir": "both", "pins": 8, "label": "SPI1 + BUSY/DIO1/NRST/ANT_SW"},
+    {"from": "lora",    "to": "ant",     "kind": "rf",     "protocol": "RF",     "dir": "both", "label": "50 Ω · u.FL → Top SMA"},
+    {"from": "mcu",     "to": "flash",   "kind": "data",   "protocol": "SPI",    "peripheral": "SPI2", "signals": "CS/SCK/MOSI/MISO", "voltage": 3.3, "dir": "both", "pins": 4, "label": "SPI2 · 3.3 V · CS/SCK/MOSI/MISO"},
+    {"from": "mcu",     "to": "clocks",  "kind": "analog", "protocol": "XTAL",   "dir": "none", "pins": 4, "label": "HSE (8 MHz) + LSE (32.768 kHz)"},
+    {"from": "mcu",     "to": "svc",     "kind": "data",   "protocol": "SWD",    "peripheral": "USART1", "voltage": 3.3, "dir": "both", "pins": 6, "label": "SWD + USART1 (J2/J3) + JP1 BOOT0"},
+    {"from": "mcu",     "to": "leds",    "kind": "gpio",   "protocol": "GPIO",   "voltage": 3.3, "dir": "to", "pins": 3, "label": "3 × GPIO (PB5/6/7)"},
+    {"from": "button",  "to": "mcu",     "kind": "gpio",   "protocol": "GPIO",   "voltage": 3.3, "dir": "to", "pins": 1, "label": "SW1 USER → PA8"},
+    {"from": "mcu",     "to": "tpl",     "kind": "gpio",   "protocol": "GPIO",   "voltage": 3.3, "dir": "to", "pins": 1, "label": "WDT_DONE (PA0) · 1/60 s"},
+    {"from": "tpl",     "to": "lsw",     "kind": "gpio",   "protocol": "GPIO",   "voltage": 3.3, "dir": "to", "label": "RSTn → JP2 → ON (320 ms low)"},
+    {"from": "button",  "to": "tpl",     "kind": "gpio",   "protocol": "GPIO",   "voltage": 3.3, "dir": "to", "label": "SW2 RESET → M_RST (power cycle)"}
+  ],
+  "rails": [
+    {
+      "id": "5v",
+      "name": "+5V",
+      "source": "acdc",
+      "parent": null,
+      "type": "isolated",
+      "vin": 230,
+      "vout": 5.0,
+      "rating_mA": 1000,
+      "efficiency": 0.71,
+      "part": "Mean Well IRM-05-5",
+      "vin_range": [85, 305],
+      "vin_min": 198,
+      "vin_max": 242,
+      "vout_tol": 0.025,
+      "derating": [[50, 100], [60, 75], [70, 50], [80, 20], [85, 5]],
+      "derating_vin": [[85, 80], [100, 100]],
+      "datasheet": "Mean Well IRM-05 datasheet: 5 V 0–1 A ±2.5 %, 71 % eff; horizontal derating 100 % to 50 °C, 75 % at 60 °C, 50 % at 70 °C, 20 % at 80 °C, 5 % at 85 °C; input derating 80 % at 85 VAC, 100 % 100–305 VAC",
+      "loads": [
+        {"block": "leds", "typ_mA": 3, "max_mA": 3, "avg_mA": 3, "basis": "datasheet", "note": "D1 +5V 3mm LED via R4 1 kΩ (on Mezzanine via J_B2B)"}
+      ]
+    },
+    {
+      "id": "3v3_ao",
+      "name": "+3V3_AO",
+      "source": "buck",
+      "parent": "5v",
+      "type": "buck",
+      "vin": 5.0,
+      "vout": 3.32,
+      "rating_mA": 2000,
+      "efficiency": 0.85,
+      "part": "TLV62569DBVR",
+      "vin_range": [2.5, 5.5],
+      "vout_tol": 0.03,
+      "theta_ja": 188.2,
+      "tj_max": 125,
+      "datasheet": "TI TLV62569 datasheet SLVSDG1C: VIN 2.5–5.5 V, IOUT 0–2 A, Vref 0.6 V, TJ −40…125 °C, RθJA 188.2 °C/W (DBV SOT-23-5); efficiency 85 % conservative (up to 95 %)",
+      "loads": [
+        {"block": "tpl", "typ_mA": 0.00004, "max_mA": 0.4, "avg_mA": 0.00004, "basis": "datasheet", "note": "35 nA steady; 200–400 µA for ~0.1 s reading REXT at POR"}
+      ]
+    },
+    {
+      "id": "3v3_sw",
+      "name": "+3V3_SW",
+      "source": "lsw",
+      "parent": "3v3_ao",
+      "type": "switch",
+      "vin": 3.32,
+      "vout": 3.3,
+      "rating_mA": 2000,
+      "part": "TPS22918DBVR",
+      "vin_range": [1.0, 5.5],
+      "datasheet": "TI TPS22918 datasheet SLVSCY3: VIN 1–5.5 V, 2 A continuous, RON 52 mΩ typ (~14 mV drop, ~4 mW at 270 mA), QOD ~25 Ω",
+      "loads": [
+        {"block": "mcu",   "typ_mA": 30, "max_mA": 50,  "avg_mA": 30, "basis": "datasheet", "note": "STM32F103CBT6 @ 72 MHz (Mezzanine)"},
+        {"block": "lora",  "typ_mA": 5,  "max_mA": 120, "avg_mA": 7,  "basis": "datasheet", "note": "SX1262 TX +22 dBm burst (~1 s / 60 s, Mezzanine bottom)"},
+        {"block": "flash", "typ_mA": 1,  "max_mA": 25,  "avg_mA": 1,  "basis": "datasheet", "note": "W25Q32JV program/erase peak (Mezzanine)"},
+        {"block": "xcvr",  "typ_mA": 1,  "max_mA": 60,  "avg_mA": 2,  "basis": "estimate",  "note": "SN65HVD72 driving 120 Ω bus (Base, fed via J_B2B.5)"},
+        {"block": "leds",  "typ_mA": 6,  "max_mA": 12,  "avg_mA": 4,  "basis": "estimate",  "note": "D3–D6 (4× 3mm THT LED, 1 kΩ @ 3.3 V ≈ 1.3 mA each + margin)"}
+      ]
+    }
+  ]
+}

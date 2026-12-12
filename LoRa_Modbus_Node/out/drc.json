@@ -1,0 +1,2489 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-10T14:13:15+0800",
+    "kicad_version": "9.0.4",
+    "schematic_parity": [],
+    "source": "LoRa_Modbus_Node.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+3V3_SW] on F.Cu, length 0.0008 mm",
+                    "pos": {
+                        "x": 206.0,
+                        "y": 120.5951
+                    },
+                    "uuid": "f84d3b7f-f1df-40bf-b00f-ab16218acd81"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/UART1_RX] on In2.Cu, length 0.0001 mm",
+                    "pos": {
+                        "x": 177.8105,
+                        "y": 118.5333
+                    },
+                    "uuid": "e41ad7ec-f794-46a9-9d61-26521b3a44df"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 249.9,
+                        "y": 62.4
+                    },
+                    "uuid": "5115a799-1f8b-4a71-869a-eef8cb1ec4a7"
+                },
+                {
+                    "description": "Segment of U500 on F.Silkscreen",
+                    "pos": {
+                        "x": 249.979,
+                        "y": 76.6986
+                    },
+                    "uuid": "f6788c57-3e7d-42e2-855a-65a0d7a33568"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 249.9,
+                        "y": 62.4
+                    },
+                    "uuid": "5115a799-1f8b-4a71-869a-eef8cb1ec4a7"
+                },
+                {
+                    "description": "Arc of U500 on F.Silkscreen",
+                    "pos": {
+                        "x": 248.979001,
+                        "y": 76.698599
+                    },
+                    "uuid": "5225b1fa-7ec6-48aa-9b89-b8cdd52ce300"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 249.9,
+                        "y": 62.4
+                    },
+                    "uuid": "5115a799-1f8b-4a71-869a-eef8cb1ec4a7"
+                },
+                {
+                    "description": "Arc of U500 on F.Silkscreen",
+                    "pos": {
+                        "x": 248.979,
+                        "y": 101.1
+                    },
+                    "uuid": "38868850-c242-4faf-a60a-1b35bf19465e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 140.9,
+                        "y": 70.9
+                    },
+                    "uuid": "08c218e9-840f-4fdc-9c04-5cb17d82d1e5"
+                },
+                {
+                    "description": "Segment of PS100 on F.Silkscreen",
+                    "pos": {
+                        "x": 170.75,
+                        "y": 94.61
+                    },
+                    "uuid": "8a8ec43b-8e91-4622-8e33-e359db528249"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2535 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.1,
+                        "y": 101.1
+                    },
+                    "uuid": "22f30d44-b2eb-463d-a6c8-451e39437366"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 216.6,
+                        "y": 101.1
+                    },
+                    "uuid": "2d7ef992-ac97-4d14-9e71-722d4f0c3260"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2535 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 146.6,
+                        "y": 109.35
+                    },
+                    "uuid": "4344217a-45db-4af7-ba26-fc349b5e1109"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 146.35,
+                        "y": 109.35
+                    },
+                    "uuid": "d095a01a-ae24-4dad-a0b9-7bdcadd40fc8"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2535 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 229.85,
+                        "y": 101.1
+                    },
+                    "uuid": "65162e1b-7770-4a11-9044-5987079dd018"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 229.35,
+                        "y": 101.1
+                    },
+                    "uuid": "a78c1f21-4070-47af-9271-792e5ee60b10"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2535 mm; actual 0.0536 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 190.35,
+                        "y": 85.85
+                    },
+                    "uuid": "a243e66a-1381-423a-a36f-8e662b51b3a7"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 190.6,
+                        "y": 86.1
+                    },
+                    "uuid": "b18e8939-e087-4cc5-a41f-82b0ccb37153"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2535 mm; actual 0.0536 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 187.35,
+                        "y": 110.6
+                    },
+                    "uuid": "adb4791c-6c04-4383-bfd4-8449e72b3510"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 187.6,
+                        "y": 110.85
+                    },
+                    "uuid": "b0944124-99b4-498d-8a32-8b4fed1cf103"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U500",
+                    "pos": {
+                        "x": 253.699,
+                        "y": 89.35
+                    },
+                    "uuid": "dc254c44-2d56-4299-9cd2-4a345f64dfef"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U500 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0201,
+                        "y": 76.6986
+                    },
+                    "uuid": "f5954c41-78b9-472b-b035-d2ed21cf16f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U500 on F.Silkscreen",
+                    "pos": {
+                        "x": 208.0201,
+                        "y": 75.6986
+                    },
+                    "uuid": "7590fa29-dddb-4d93-8685-d8788fd7e7c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U500 on F.Silkscreen",
+                    "pos": {
+                        "x": 248.979,
+                        "y": 102.1
+                    },
+                    "uuid": "cd9cf793-aaf1-4462-ae98-51a2eea72573"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of U500 on F.Silkscreen",
+                    "pos": {
+                        "x": 208.020099,
+                        "y": 76.698599
+                    },
+                    "uuid": "58f3ff35-97e2-4097-b398-6e711a9e74a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of U500 on F.Silkscreen",
+                    "pos": {
+                        "x": 208.0201,
+                        "y": 101.1
+                    },
+                    "uuid": "9dddb790-340c-4754-9b81-c9569a7d30bc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Y301",
+                    "pos": {
+                        "x": 174.4,
+                        "y": 135.4
+                    },
+                    "uuid": "f3f3c8aa-4820-4729-a3d1-9fca5fdce954"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of Y301 on F.Silkscreen",
+                    "pos": {
+                        "x": 176.0,
+                        "y": 130.65
+                    },
+                    "uuid": "d625bc87-34b1-4011-9c2a-800bb9fcdd5e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Y300",
+                    "pos": {
+                        "x": 180.4,
+                        "y": 127.1
+                    },
+                    "uuid": "caba482e-818b-4e77-9884-29c82563bf80"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of Y300 on F.Silkscreen",
+                    "pos": {
+                        "x": 178.8,
+                        "y": 133.15
+                    },
+                    "uuid": "accace93-50bb-41de-bafc-ec982f0fe013"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U300",
+                    "pos": {
+                        "x": 177.9,
+                        "y": 113.65
+                    },
+                    "uuid": "66f9ac75-152c-43d9-a5f0-b131c88ea4da"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C201",
+                    "pos": {
+                        "x": 182.07,
+                        "y": 74.9
+                    },
+                    "uuid": "a757fd4d-b4bd-4191-a84e-f9aa97d7e50f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of PS100 (-V)",
+                    "pos": {
+                        "x": 161.86,
+                        "y": 92.27
+                    },
+                    "uuid": "088d96f8-a167-4d90-8daf-568764fa782a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of PS100 (+V)",
+                    "pos": {
+                        "x": 161.86,
+                        "y": 84.27
+                    },
+                    "uuid": "f061a6c1-b02e-4de1-a533-479c3a31ce4f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U200",
+                    "pos": {
+                        "x": 186.7,
+                        "y": 69.95
+                    },
+                    "uuid": "56008270-47ed-4dfa-be47-4b8d180df66c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of L200",
+                    "pos": {
+                        "x": 191.9,
+                        "y": 70.9
+                    },
+                    "uuid": "586e9cda-601e-4068-b5d8-7cfb2eccb18b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1052 mm)",
+            "items": [
+                {
+                    "description": "Segment of D100 on F.Silkscreen",
+                    "pos": {
+                        "x": 172.365,
+                        "y": 87.4
+                    },
+                    "uuid": "021e2f93-e3b7-486b-bf78-913221432b46"
+                },
+                {
+                    "description": "Reference field of D100",
+                    "pos": {
+                        "x": 171.67,
+                        "y": 88.2
+                    },
+                    "uuid": "3534849f-b9e4-413d-a397-43db50794244"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1074 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D100",
+                    "pos": {
+                        "x": 171.67,
+                        "y": 88.2
+                    },
+                    "uuid": "3534849f-b9e4-413d-a397-43db50794244"
+                },
+                {
+                    "description": "Segment of D100 on F.Silkscreen",
+                    "pos": {
+                        "x": 172.365,
+                        "y": 89.685
+                    },
+                    "uuid": "c332af45-c1d3-4598-b1de-22325d277e4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1052 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D700",
+                    "pos": {
+                        "x": 113.9,
+                        "y": 120.47
+                    },
+                    "uuid": "e46c948d-8400-41e3-b39f-962c510448da"
+                },
+                {
+                    "description": "Segment of D700 on F.Silkscreen",
+                    "pos": {
+                        "x": 114.7,
+                        "y": 121.165
+                    },
+                    "uuid": "f47ebda6-eff3-4ee3-8ab5-6aa62ecdf966"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J100",
+                    "pos": {
+                        "x": 102.4,
+                        "y": 81.9
+                    },
+                    "uuid": "6f4199bc-d9c9-44d1-b53d-19c3d8899f61"
+                },
+                {
+                    "description": "Segment of J100 on F.Silkscreen",
+                    "pos": {
+                        "x": 102.35,
+                        "y": 89.52
+                    },
+                    "uuid": "9364e08a-5450-4e1a-a6c3-6858428e16ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1403 mm)",
+            "items": [
+                {
+                    "description": "Circle of F100 on F.Silkscreen",
+                    "pos": {
+                        "x": 117.4,
+                        "y": 74.4
+                    },
+                    "uuid": "50ff1673-8526-404a-9baa-e8d276924d10"
+                },
+                {
+                    "description": "Reference field of F100",
+                    "pos": {
+                        "x": 117.4,
+                        "y": 69.4
+                    },
+                    "uuid": "ba837d93-c27d-4576-b12a-780e28977c97"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1358 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U200",
+                    "pos": {
+                        "x": 186.7,
+                        "y": 69.95
+                    },
+                    "uuid": "56008270-47ed-4dfa-be47-4b8d180df66c"
+                },
+                {
+                    "description": "Reference field of R200",
+                    "pos": {
+                        "x": 186.4,
+                        "y": 68.67
+                    },
+                    "uuid": "fc1ec2f3-8c71-4572-aa42-04e33a5047d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1209 mm)",
+            "items": [
+                {
+                    "description": "Segment of R200 on F.Silkscreen",
+                    "pos": {
+                        "x": 186.162742,
+                        "y": 69.5775
+                    },
+                    "uuid": "3ffaa6ec-c2e1-4fec-ad9e-7f22b72a218f"
+                },
+                {
+                    "description": "Reference field of U200",
+                    "pos": {
+                        "x": 186.7,
+                        "y": 69.95
+                    },
+                    "uuid": "56008270-47ed-4dfa-be47-4b8d180df66c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0827 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U200",
+                    "pos": {
+                        "x": 186.7,
+                        "y": 69.95
+                    },
+                    "uuid": "56008270-47ed-4dfa-be47-4b8d180df66c"
+                },
+                {
+                    "description": "Segment of R200 on F.Silkscreen",
+                    "pos": {
+                        "x": 186.162742,
+                        "y": 70.6225
+                    },
+                    "uuid": "b57b6880-7fc8-4842-8cef-41d03360c4a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of R201 on F.Silkscreen",
+                    "pos": {
+                        "x": 190.162742,
+                        "y": 70.6225
+                    },
+                    "uuid": "2e4ccc58-d463-4e02-9122-aae78134b6d8"
+                },
+                {
+                    "description": "Reference field of L200",
+                    "pos": {
+                        "x": 191.9,
+                        "y": 70.9
+                    },
+                    "uuid": "586e9cda-601e-4068-b5d8-7cfb2eccb18b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1367 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C250",
+                    "pos": {
+                        "x": 180.47,
+                        "y": 87.4
+                    },
+                    "uuid": "5aa60df5-3605-4f84-b185-b7e89c2538ee"
+                },
+                {
+                    "description": "Reference field of R250",
+                    "pos": {
+                        "x": 181.9,
+                        "y": 89.97
+                    },
+                    "uuid": "768d6a7b-64fb-414a-aa57-11134c6e7a3e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of C200 on F.Silkscreen",
+                    "pos": {
+                        "x": 182.01,
+                        "y": 75.04058
+                    },
+                    "uuid": "8440eefb-17ea-44b2-a38d-01d43c2a8253"
+                },
+                {
+                    "description": "Reference field of C201",
+                    "pos": {
+                        "x": 182.07,
+                        "y": 74.9
+                    },
+                    "uuid": "a757fd4d-b4bd-4191-a84e-f9aa97d7e50f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0252 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C202",
+                    "pos": {
+                        "x": 189.7,
+                        "y": 77.47
+                    },
+                    "uuid": "67550fa6-3623-4dcc-983b-f305adac9bdf"
+                },
+                {
+                    "description": "Segment of L200 on F.Silkscreen",
+                    "pos": {
+                        "x": 189.83,
+                        "y": 76.79
+                    },
+                    "uuid": "daa118be-c686-444b-870a-b6a3468e906f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1486 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C202",
+                    "pos": {
+                        "x": 189.7,
+                        "y": 77.47
+                    },
+                    "uuid": "67550fa6-3623-4dcc-983b-f305adac9bdf"
+                },
+                {
+                    "description": "Circle of L200 on F.Silkscreen",
+                    "pos": {
+                        "x": 189.9,
+                        "y": 76.9
+                    },
+                    "uuid": "ca20f183-9ec9-4e8f-95be-02816d34e09b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of L200 on F.Silkscreen",
+                    "pos": {
+                        "x": 189.83,
+                        "y": 77.0
+                    },
+                    "uuid": "1bd104ed-65f0-497a-b30e-8256c2036351"
+                },
+                {
+                    "description": "Reference field of C202",
+                    "pos": {
+                        "x": 189.7,
+                        "y": 77.47
+                    },
+                    "uuid": "67550fa6-3623-4dcc-983b-f305adac9bdf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0035 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U300",
+                    "pos": {
+                        "x": 177.9,
+                        "y": 113.65
+                    },
+                    "uuid": "66f9ac75-152c-43d9-a5f0-b131c88ea4da"
+                },
+                {
+                    "description": "Reference field of C301",
+                    "pos": {
+                        "x": 178.4,
+                        "y": 113.07
+                    },
+                    "uuid": "f0e4bfc5-02a9-4f39-9a36-bea0c6bf10c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0547 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U300",
+                    "pos": {
+                        "x": 177.9,
+                        "y": 113.65
+                    },
+                    "uuid": "66f9ac75-152c-43d9-a5f0-b131c88ea4da"
+                },
+                {
+                    "description": "Reference field of C300",
+                    "pos": {
+                        "x": 174.4,
+                        "y": 113.07
+                    },
+                    "uuid": "ecb5383a-2e64-410d-8d16-9fffd02ebc39"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0329 mm)",
+            "items": [
+                {
+                    "description": "Segment of Y301 on F.Silkscreen",
+                    "pos": {
+                        "x": 176.43,
+                        "y": 132.48
+                    },
+                    "uuid": "815949fe-91f6-436f-ab31-c227041757c2"
+                },
+                {
+                    "description": "Reference field of C308",
+                    "pos": {
+                        "x": 174.4,
+                        "y": 132.97
+                    },
+                    "uuid": "ae5752c5-6ae4-4963-8737-8fb12325e05d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of C301 on F.Silkscreen",
+                    "pos": {
+                        "x": 178.25942,
+                        "y": 113.99
+                    },
+                    "uuid": "3c2be498-54a8-4a98-a9d8-db8f5d7b94b5"
+                },
+                {
+                    "description": "Reference field of U300",
+                    "pos": {
+                        "x": 177.9,
+                        "y": 113.65
+                    },
+                    "uuid": "66f9ac75-152c-43d9-a5f0-b131c88ea4da"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0035 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C309",
+                    "pos": {
+                        "x": 180.4,
+                        "y": 134.27
+                    },
+                    "uuid": "a6dffd30-cb86-4277-a25f-def58293c829"
+                },
+                {
+                    "description": "Segment of Y300 on F.Silkscreen",
+                    "pos": {
+                        "x": 182.69,
+                        "y": 133.55
+                    },
+                    "uuid": "d14c708b-8442-4e5a-85a4-f187e5caceb1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of C308 on F.Silkscreen",
+                    "pos": {
+                        "x": 174.25942,
+                        "y": 134.91
+                    },
+                    "uuid": "ee57591e-052e-4afa-9cbb-2b2995c096a8"
+                },
+                {
+                    "description": "Reference field of Y301",
+                    "pos": {
+                        "x": 174.4,
+                        "y": 135.4
+                    },
+                    "uuid": "f3f3c8aa-4820-4729-a3d1-9fca5fdce954"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0129 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C309",
+                    "pos": {
+                        "x": 180.4,
+                        "y": 134.27
+                    },
+                    "uuid": "a6dffd30-cb86-4277-a25f-def58293c829"
+                },
+                {
+                    "description": "Segment of Y300 on F.Silkscreen",
+                    "pos": {
+                        "x": 177.86,
+                        "y": 133.8
+                    },
+                    "uuid": "c9534124-9bd1-4bd6-9765-e226f159e78f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1052 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D701",
+                    "pos": {
+                        "x": 119.9,
+                        "y": 120.47
+                    },
+                    "uuid": "24a5aebe-f61b-47e7-984a-4e1c0335b1ac"
+                },
+                {
+                    "description": "Segment of D701 on F.Silkscreen",
+                    "pos": {
+                        "x": 120.7,
+                        "y": 121.165
+                    },
+                    "uuid": "7ec079a4-9179-4535-817f-a11c1a3c1f3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1052 mm)",
+            "items": [
+                {
+                    "description": "Segment of D702 on F.Silkscreen",
+                    "pos": {
+                        "x": 126.7,
+                        "y": 121.165
+                    },
+                    "uuid": "001d68c2-95a3-4da1-bc1d-0654cce6e3ea"
+                },
+                {
+                    "description": "Reference field of D702",
+                    "pos": {
+                        "x": 125.9,
+                        "y": 120.47
+                    },
+                    "uuid": "795045b2-6a46-40cb-a0a3-013f4c71fcae"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1074 mm)",
+            "items": [
+                {
+                    "description": "Segment of D702 on F.Silkscreen",
+                    "pos": {
+                        "x": 124.415,
+                        "y": 121.165
+                    },
+                    "uuid": "172afa99-238e-47b4-9661-e01f3ff5f0fb"
+                },
+                {
+                    "description": "Reference field of D702",
+                    "pos": {
+                        "x": 125.9,
+                        "y": 120.47
+                    },
+                    "uuid": "795045b2-6a46-40cb-a0a3-013f4c71fcae"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1074 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D701",
+                    "pos": {
+                        "x": 119.9,
+                        "y": 120.47
+                    },
+                    "uuid": "24a5aebe-f61b-47e7-984a-4e1c0335b1ac"
+                },
+                {
+                    "description": "Segment of D701 on F.Silkscreen",
+                    "pos": {
+                        "x": 118.415,
+                        "y": 121.165
+                    },
+                    "uuid": "477f96cb-7512-4348-80fc-a67a19fe0a6a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1074 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D700",
+                    "pos": {
+                        "x": 113.9,
+                        "y": 120.47
+                    },
+                    "uuid": "e46c948d-8400-41e3-b39f-962c510448da"
+                },
+                {
+                    "description": "Segment of D700 on F.Silkscreen",
+                    "pos": {
+                        "x": 112.415,
+                        "y": 121.165
+                    },
+                    "uuid": "e7a70822-b4c3-46fe-9955-43ec19e82667"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1052 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D703",
+                    "pos": {
+                        "x": 131.9,
+                        "y": 120.47
+                    },
+                    "uuid": "c357c128-832e-4b13-b5f3-091fa73ecd3a"
+                },
+                {
+                    "description": "Segment of D703 on F.Silkscreen",
+                    "pos": {
+                        "x": 132.7,
+                        "y": 121.165
+                    },
+                    "uuid": "fff3411d-33c8-4c4f-a281-ce3299c6eb0e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1074 mm)",
+            "items": [
+                {
+                    "description": "Segment of D703 on F.Silkscreen",
+                    "pos": {
+                        "x": 130.415,
+                        "y": 121.165
+                    },
+                    "uuid": "40aafaed-dd91-4f60-95e4-8e53dbf4cec5"
+                },
+                {
+                    "description": "Reference field of D703",
+                    "pos": {
+                        "x": 131.9,
+                        "y": 120.47
+                    },
+                    "uuid": "c357c128-832e-4b13-b5f3-091fa73ecd3a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0167 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP702",
+                    "pos": {
+                        "x": 122.9,
+                        "y": 131.548
+                    },
+                    "uuid": "279dbe92-f9dc-4559-94a5-a0a3fc8cdba0"
+                },
+                {
+                    "description": "Reference field of TP703",
+                    "pos": {
+                        "x": 127.4,
+                        "y": 131.548
+                    },
+                    "uuid": "3789aedb-9a87-469a-8852-c0022aa7e19a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP702",
+                    "pos": {
+                        "x": 122.9,
+                        "y": 131.548
+                    },
+                    "uuid": "279dbe92-f9dc-4559-94a5-a0a3fc8cdba0"
+                },
+                {
+                    "description": "Circle of TP702 on B.Silkscreen",
+                    "pos": {
+                        "x": 122.9,
+                        "y": 129.9
+                    },
+                    "uuid": "ef448ca2-b07a-4939-8560-b87071610281"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1162 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP702",
+                    "pos": {
+                        "x": 122.9,
+                        "y": 131.548
+                    },
+                    "uuid": "279dbe92-f9dc-4559-94a5-a0a3fc8cdba0"
+                },
+                {
+                    "description": "Reference field of TP701",
+                    "pos": {
+                        "x": 118.4,
+                        "y": 131.548
+                    },
+                    "uuid": "92352235-473e-4631-960c-61f923dc99ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0801 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP102",
+                    "pos": {
+                        "x": 111.9,
+                        "y": 103.548
+                    },
+                    "uuid": "aa7d470a-259c-4da6-b1a9-125f43fddf75"
+                },
+                {
+                    "description": "Circle of TP102 on B.Silkscreen",
+                    "pos": {
+                        "x": 111.9,
+                        "y": 101.9
+                    },
+                    "uuid": "cecc5b39-2573-4698-90bc-65445388aa62"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP701",
+                    "pos": {
+                        "x": 118.4,
+                        "y": 131.548
+                    },
+                    "uuid": "92352235-473e-4631-960c-61f923dc99ac"
+                },
+                {
+                    "description": "Circle of TP701 on B.Silkscreen",
+                    "pos": {
+                        "x": 118.4,
+                        "y": 129.9
+                    },
+                    "uuid": "e7b94437-6b8d-4c1c-a401-e76d0660a92c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP700",
+                    "pos": {
+                        "x": 113.9,
+                        "y": 131.548
+                    },
+                    "uuid": "1f65999b-45b2-4310-b377-087f6f39c398"
+                },
+                {
+                    "description": "Circle of TP700 on B.Silkscreen",
+                    "pos": {
+                        "x": 113.9,
+                        "y": 129.9
+                    },
+                    "uuid": "f286d13e-00c6-460b-97ad-2bd5c313b0bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP306",
+                    "pos": {
+                        "x": 181.9,
+                        "y": 142.548
+                    },
+                    "uuid": "2179e2a5-8263-41d4-831e-59d5f5da3463"
+                },
+                {
+                    "description": "Reference field of TP305",
+                    "pos": {
+                        "x": 177.9,
+                        "y": 142.548
+                    },
+                    "uuid": "fe87b183-20f9-446f-8355-afbd46d438ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP305 on B.Silkscreen",
+                    "pos": {
+                        "x": 177.9,
+                        "y": 140.9
+                    },
+                    "uuid": "b30f5f35-7969-4fd2-ac89-9904d64e20b4"
+                },
+                {
+                    "description": "Reference field of TP305",
+                    "pos": {
+                        "x": 177.9,
+                        "y": 142.548
+                    },
+                    "uuid": "fe87b183-20f9-446f-8355-afbd46d438ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP306",
+                    "pos": {
+                        "x": 181.9,
+                        "y": 142.548
+                    },
+                    "uuid": "2179e2a5-8263-41d4-831e-59d5f5da3463"
+                },
+                {
+                    "description": "Circle of TP306 on B.Silkscreen",
+                    "pos": {
+                        "x": 181.9,
+                        "y": 140.9
+                    },
+                    "uuid": "27edb4d0-cf39-4165-925d-6f476d9d085b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP304",
+                    "pos": {
+                        "x": 173.9,
+                        "y": 142.548
+                    },
+                    "uuid": "d97d0c2c-147b-401f-9502-2812ab975950"
+                },
+                {
+                    "description": "Reference field of TP305",
+                    "pos": {
+                        "x": 177.9,
+                        "y": 142.548
+                    },
+                    "uuid": "fe87b183-20f9-446f-8355-afbd46d438ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP600",
+                    "pos": {
+                        "x": 155.9,
+                        "y": 113.548
+                    },
+                    "uuid": "012ef59e-ab76-4edb-ba61-f8e5c397a1bd"
+                },
+                {
+                    "description": "Reference field of TP601",
+                    "pos": {
+                        "x": 159.9,
+                        "y": 113.548
+                    },
+                    "uuid": "511bb208-2d26-4d70-b757-bbca89d639d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1374 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP600",
+                    "pos": {
+                        "x": 155.9,
+                        "y": 113.548
+                    },
+                    "uuid": "012ef59e-ab76-4edb-ba61-f8e5c397a1bd"
+                },
+                {
+                    "description": "Circle of TP600 on B.Silkscreen",
+                    "pos": {
+                        "x": 155.9,
+                        "y": 111.9
+                    },
+                    "uuid": "7aecabdf-a219-4e47-968c-06968d9875dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0903 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP802 on B.Silkscreen",
+                    "pos": {
+                        "x": 143.9,
+                        "y": 113.9
+                    },
+                    "uuid": "1e2950de-9ac7-490a-925a-225640404038"
+                },
+                {
+                    "description": "Reference field of TP802",
+                    "pos": {
+                        "x": 143.9,
+                        "y": 115.548
+                    },
+                    "uuid": "5a9644dc-c85b-4246-b13d-5cd54273fc36"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP703 on B.Silkscreen",
+                    "pos": {
+                        "x": 127.4,
+                        "y": 129.9
+                    },
+                    "uuid": "1769e6a0-2095-482c-a660-8fedaa61d748"
+                },
+                {
+                    "description": "Reference field of TP703",
+                    "pos": {
+                        "x": 127.4,
+                        "y": 131.548
+                    },
+                    "uuid": "3789aedb-9a87-469a-8852-c0022aa7e19a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP704 on B.Silkscreen",
+                    "pos": {
+                        "x": 135.9,
+                        "y": 129.9
+                    },
+                    "uuid": "1004ca75-5862-4ec4-8802-b30d945031e7"
+                },
+                {
+                    "description": "Reference field of TP704",
+                    "pos": {
+                        "x": 135.9,
+                        "y": 131.548
+                    },
+                    "uuid": "117a2e6a-fac1-4afa-a7c7-381e1e466929"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP300",
+                    "pos": {
+                        "x": 161.9,
+                        "y": 127.548
+                    },
+                    "uuid": "d607cd59-3e66-4b2b-875a-c27bc238cf1f"
+                },
+                {
+                    "description": "Circle of TP300 on B.Silkscreen",
+                    "pos": {
+                        "x": 161.9,
+                        "y": 125.9
+                    },
+                    "uuid": "f6cab526-50f8-42c2-9bfb-af41312bcb08"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP601",
+                    "pos": {
+                        "x": 159.9,
+                        "y": 113.548
+                    },
+                    "uuid": "511bb208-2d26-4d70-b757-bbca89d639d2"
+                },
+                {
+                    "description": "Reference field of TP602",
+                    "pos": {
+                        "x": 163.9,
+                        "y": 113.548
+                    },
+                    "uuid": "e1b05630-889c-47ad-8e0c-cc56f025c70e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1374 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP601 on B.Silkscreen",
+                    "pos": {
+                        "x": 159.9,
+                        "y": 111.9
+                    },
+                    "uuid": "01813b11-83a5-408f-be6f-780bcf275cf4"
+                },
+                {
+                    "description": "Reference field of TP601",
+                    "pos": {
+                        "x": 159.9,
+                        "y": 113.548
+                    },
+                    "uuid": "511bb208-2d26-4d70-b757-bbca89d639d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0903 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP801",
+                    "pos": {
+                        "x": 143.9,
+                        "y": 111.548
+                    },
+                    "uuid": "b49cd385-e338-4018-bbe0-b8bb05e2dd66"
+                },
+                {
+                    "description": "Circle of TP801 on B.Silkscreen",
+                    "pos": {
+                        "x": 143.9,
+                        "y": 109.9
+                    },
+                    "uuid": "cee44cc3-51c6-4484-bf24-82c8dbc01b19"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0903 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP800",
+                    "pos": {
+                        "x": 143.9,
+                        "y": 107.548
+                    },
+                    "uuid": "05a94308-145f-4e80-8df8-ff1d7f52d3b4"
+                },
+                {
+                    "description": "Circle of TP800 on B.Silkscreen",
+                    "pos": {
+                        "x": 143.9,
+                        "y": 105.9
+                    },
+                    "uuid": "ad6fab8b-0127-4b1b-8088-d8dd51da9a61"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP302 on B.Silkscreen",
+                    "pos": {
+                        "x": 165.9,
+                        "y": 140.9
+                    },
+                    "uuid": "ac39aa9d-ca4b-4db9-9623-b6e9a0eab467"
+                },
+                {
+                    "description": "Reference field of TP302",
+                    "pos": {
+                        "x": 165.9,
+                        "y": 142.548
+                    },
+                    "uuid": "bdc04cd0-c232-498a-a710-6ac7b1abc9ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP302",
+                    "pos": {
+                        "x": 165.9,
+                        "y": 142.548
+                    },
+                    "uuid": "bdc04cd0-c232-498a-a710-6ac7b1abc9ec"
+                },
+                {
+                    "description": "Reference field of TP303",
+                    "pos": {
+                        "x": 169.9,
+                        "y": 142.548
+                    },
+                    "uuid": "d10a0a8d-91c8-4457-ac84-345362e2fd8f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP301 on B.Silkscreen",
+                    "pos": {
+                        "x": 161.9,
+                        "y": 129.9
+                    },
+                    "uuid": "79be261b-7693-456c-b88f-4efa6f3a0861"
+                },
+                {
+                    "description": "Reference field of TP301",
+                    "pos": {
+                        "x": 161.9,
+                        "y": 131.548
+                    },
+                    "uuid": "7e5bdb63-fc90-4729-bd85-8501aaa52721"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP304 on B.Silkscreen",
+                    "pos": {
+                        "x": 173.9,
+                        "y": 140.9
+                    },
+                    "uuid": "286fbbb3-8673-4428-ab9b-59b4ec89d5d6"
+                },
+                {
+                    "description": "Reference field of TP304",
+                    "pos": {
+                        "x": 173.9,
+                        "y": 142.548
+                    },
+                    "uuid": "d97d0c2c-147b-401f-9502-2812ab975950"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP303",
+                    "pos": {
+                        "x": 169.9,
+                        "y": 142.548
+                    },
+                    "uuid": "d10a0a8d-91c8-4457-ac84-345362e2fd8f"
+                },
+                {
+                    "description": "Reference field of TP304",
+                    "pos": {
+                        "x": 173.9,
+                        "y": 142.548
+                    },
+                    "uuid": "d97d0c2c-147b-401f-9502-2812ab975950"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP303 on B.Silkscreen",
+                    "pos": {
+                        "x": 169.9,
+                        "y": 140.9
+                    },
+                    "uuid": "0a4e4180-1503-42e2-a82f-6ad1dacc1f49"
+                },
+                {
+                    "description": "Reference field of TP303",
+                    "pos": {
+                        "x": 169.9,
+                        "y": 142.548
+                    },
+                    "uuid": "d10a0a8d-91c8-4457-ac84-345362e2fd8f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP603",
+                    "pos": {
+                        "x": 167.9,
+                        "y": 113.548
+                    },
+                    "uuid": "1581f5a4-cc87-4821-b533-77cf799ae703"
+                },
+                {
+                    "description": "Reference field of TP602",
+                    "pos": {
+                        "x": 163.9,
+                        "y": 113.548
+                    },
+                    "uuid": "e1b05630-889c-47ad-8e0c-cc56f025c70e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1374 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP602 on B.Silkscreen",
+                    "pos": {
+                        "x": 163.9,
+                        "y": 111.9
+                    },
+                    "uuid": "69328daf-40ca-4ebb-9e91-e23272f1f53c"
+                },
+                {
+                    "description": "Reference field of TP602",
+                    "pos": {
+                        "x": 163.9,
+                        "y": 113.548
+                    },
+                    "uuid": "e1b05630-889c-47ad-8e0c-cc56f025c70e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1374 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP603",
+                    "pos": {
+                        "x": 167.9,
+                        "y": 113.548
+                    },
+                    "uuid": "1581f5a4-cc87-4821-b533-77cf799ae703"
+                },
+                {
+                    "description": "Circle of TP603 on B.Silkscreen",
+                    "pos": {
+                        "x": 167.9,
+                        "y": 111.9
+                    },
+                    "uuid": "5037a7bf-33df-455e-bd37-5dab24e5bb3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0801 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP101",
+                    "pos": {
+                        "x": 177.9,
+                        "y": 100.048
+                    },
+                    "uuid": "3641094d-657c-4864-8010-66d4cbe75f96"
+                },
+                {
+                    "description": "Circle of TP101 on B.Silkscreen",
+                    "pos": {
+                        "x": 177.9,
+                        "y": 98.4
+                    },
+                    "uuid": "b8a88c71-8dd8-4746-9230-9402603e7b3b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP101",
+                    "pos": {
+                        "x": 177.9,
+                        "y": 100.048
+                    },
+                    "uuid": "3641094d-657c-4864-8010-66d4cbe75f96"
+                },
+                {
+                    "description": "Reference field of TP100",
+                    "pos": {
+                        "x": 173.9,
+                        "y": 100.048
+                    },
+                    "uuid": "ad913fa6-dc42-409b-ad3b-674cad804821"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0801 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP100 on B.Silkscreen",
+                    "pos": {
+                        "x": 173.9,
+                        "y": 98.4
+                    },
+                    "uuid": "355ffeba-3667-4160-b184-01a05ef4bb67"
+                },
+                {
+                    "description": "Reference field of TP100",
+                    "pos": {
+                        "x": 173.9,
+                        "y": 100.048
+                    },
+                    "uuid": "ad913fa6-dc42-409b-ad3b-674cad804821"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0984 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP200 on B.Silkscreen",
+                    "pos": {
+                        "x": 189.9,
+                        "y": 82.4
+                    },
+                    "uuid": "1723b2ca-ef50-4d0b-b99e-d26e0b5f0a85"
+                },
+                {
+                    "description": "Reference field of TP200",
+                    "pos": {
+                        "x": 189.9,
+                        "y": 84.048
+                    },
+                    "uuid": "aac6527b-088d-4e50-b329-67ae0b9497f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0984 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP251 on B.Silkscreen",
+                    "pos": {
+                        "x": 189.9,
+                        "y": 96.4
+                    },
+                    "uuid": "02e6d1a2-7fb6-4134-be9b-bfa3b322fbbb"
+                },
+                {
+                    "description": "Reference field of TP251",
+                    "pos": {
+                        "x": 189.9,
+                        "y": 98.048
+                    },
+                    "uuid": "cf55010a-9933-4cc7-b080-972fd9c22ec1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0984 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP250 on B.Silkscreen",
+                    "pos": {
+                        "x": 185.9,
+                        "y": 96.4
+                    },
+                    "uuid": "6e00826c-1267-481f-9aa9-559bc91492c7"
+                },
+                {
+                    "description": "Reference field of TP250",
+                    "pos": {
+                        "x": 185.9,
+                        "y": 98.048
+                    },
+                    "uuid": "c37047c8-9964-4b97-9d4e-3bda5f492176"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1204 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP504 on B.Silkscreen",
+                    "pos": {
+                        "x": 205.9,
+                        "y": 107.9
+                    },
+                    "uuid": "33c886b4-f37b-4413-be3f-90dde2aef9a3"
+                },
+                {
+                    "description": "Reference field of TP504",
+                    "pos": {
+                        "x": 205.9,
+                        "y": 109.548
+                    },
+                    "uuid": "a76bf560-1487-40e1-b334-ac263c7aa2b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP505",
+                    "pos": {
+                        "x": 209.9,
+                        "y": 109.548
+                    },
+                    "uuid": "49387c37-ebcb-4a51-9635-423fcca6c2e8"
+                },
+                {
+                    "description": "Reference field of TP504",
+                    "pos": {
+                        "x": 205.9,
+                        "y": 109.548
+                    },
+                    "uuid": "a76bf560-1487-40e1-b334-ac263c7aa2b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP500",
+                    "pos": {
+                        "x": 205.9,
+                        "y": 105.548
+                    },
+                    "uuid": "3664c2e5-0dab-44f8-972b-5103bafd010b"
+                },
+                {
+                    "description": "Circle of TP500 on B.Silkscreen",
+                    "pos": {
+                        "x": 205.9,
+                        "y": 103.9
+                    },
+                    "uuid": "ffebdf4b-57fc-45fa-b39c-cd6962209fe7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP500",
+                    "pos": {
+                        "x": 205.9,
+                        "y": 105.548
+                    },
+                    "uuid": "3664c2e5-0dab-44f8-972b-5103bafd010b"
+                },
+                {
+                    "description": "Reference field of TP501",
+                    "pos": {
+                        "x": 209.9,
+                        "y": 105.548
+                    },
+                    "uuid": "c5a2551b-c372-48eb-a96d-04e5db5665ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP250",
+                    "pos": {
+                        "x": 185.9,
+                        "y": 98.048
+                    },
+                    "uuid": "c37047c8-9964-4b97-9d4e-3bda5f492176"
+                },
+                {
+                    "description": "Reference field of TP251",
+                    "pos": {
+                        "x": 189.9,
+                        "y": 98.048
+                    },
+                    "uuid": "cf55010a-9933-4cc7-b080-972fd9c22ec1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP251",
+                    "pos": {
+                        "x": 189.9,
+                        "y": 98.048
+                    },
+                    "uuid": "cf55010a-9933-4cc7-b080-972fd9c22ec1"
+                },
+                {
+                    "description": "Reference field of TP252",
+                    "pos": {
+                        "x": 193.9,
+                        "y": 98.048
+                    },
+                    "uuid": "d1064981-faac-49ac-9190-da53f193d8a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0984 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP252 on B.Silkscreen",
+                    "pos": {
+                        "x": 193.9,
+                        "y": 96.4
+                    },
+                    "uuid": "30a9049d-9c76-4576-9c5c-6ae4870147ce"
+                },
+                {
+                    "description": "Reference field of TP252",
+                    "pos": {
+                        "x": 193.9,
+                        "y": 98.048
+                    },
+                    "uuid": "d1064981-faac-49ac-9190-da53f193d8a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1204 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP503 on B.Silkscreen",
+                    "pos": {
+                        "x": 217.9,
+                        "y": 103.9
+                    },
+                    "uuid": "2b77c92e-dab8-4664-b8d9-c2b21417248f"
+                },
+                {
+                    "description": "Reference field of TP503",
+                    "pos": {
+                        "x": 217.9,
+                        "y": 105.548
+                    },
+                    "uuid": "a6f81ccd-467f-4540-a0aa-5f6913496ecc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP502",
+                    "pos": {
+                        "x": 213.9,
+                        "y": 105.548
+                    },
+                    "uuid": "50f66d3d-33e5-4775-977a-41cc7b0c00b8"
+                },
+                {
+                    "description": "Reference field of TP503",
+                    "pos": {
+                        "x": 217.9,
+                        "y": 105.548
+                    },
+                    "uuid": "a6f81ccd-467f-4540-a0aa-5f6913496ecc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1204 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP507 on B.Silkscreen",
+                    "pos": {
+                        "x": 217.9,
+                        "y": 107.9
+                    },
+                    "uuid": "973ab8e4-a295-47bf-87bf-a59535b8d8a3"
+                },
+                {
+                    "description": "Reference field of TP507",
+                    "pos": {
+                        "x": 217.9,
+                        "y": 109.548
+                    },
+                    "uuid": "a351decc-fea6-4c8d-b26c-8d5ad065b459"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP506",
+                    "pos": {
+                        "x": 213.9,
+                        "y": 109.548
+                    },
+                    "uuid": "5fe4c56f-0ffe-48c5-8347-80ebbbe467c6"
+                },
+                {
+                    "description": "Reference field of TP507",
+                    "pos": {
+                        "x": 217.9,
+                        "y": 109.548
+                    },
+                    "uuid": "a351decc-fea6-4c8d-b26c-8d5ad065b459"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP502",
+                    "pos": {
+                        "x": 213.9,
+                        "y": 105.548
+                    },
+                    "uuid": "50f66d3d-33e5-4775-977a-41cc7b0c00b8"
+                },
+                {
+                    "description": "Circle of TP502 on B.Silkscreen",
+                    "pos": {
+                        "x": 213.9,
+                        "y": 103.9
+                    },
+                    "uuid": "f2234a7c-4556-4f18-82aa-82df8743701b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0463 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP502",
+                    "pos": {
+                        "x": 213.9,
+                        "y": 105.548
+                    },
+                    "uuid": "50f66d3d-33e5-4775-977a-41cc7b0c00b8"
+                },
+                {
+                    "description": "Reference field of TP501",
+                    "pos": {
+                        "x": 209.9,
+                        "y": 105.548
+                    },
+                    "uuid": "c5a2551b-c372-48eb-a96d-04e5db5665ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP506 on B.Silkscreen",
+                    "pos": {
+                        "x": 213.9,
+                        "y": 107.9
+                    },
+                    "uuid": "04cde982-c56f-4d30-8137-d1fe870b3557"
+                },
+                {
+                    "description": "Reference field of TP506",
+                    "pos": {
+                        "x": 213.9,
+                        "y": 109.548
+                    },
+                    "uuid": "5fe4c56f-0ffe-48c5-8347-80ebbbe467c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP505",
+                    "pos": {
+                        "x": 209.9,
+                        "y": 109.548
+                    },
+                    "uuid": "49387c37-ebcb-4a51-9635-423fcca6c2e8"
+                },
+                {
+                    "description": "Reference field of TP506",
+                    "pos": {
+                        "x": 213.9,
+                        "y": 109.548
+                    },
+                    "uuid": "5fe4c56f-0ffe-48c5-8347-80ebbbe467c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0369 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP404 on B.Silkscreen",
+                    "pos": {
+                        "x": 229.9,
+                        "y": 133.9
+                    },
+                    "uuid": "15e8fcca-1821-4a9d-b3b5-3db1479fdb8b"
+                },
+                {
+                    "description": "Reference field of TP404",
+                    "pos": {
+                        "x": 229.9,
+                        "y": 135.548
+                    },
+                    "uuid": "1ea9dca3-9f22-47c5-b3ec-a7134490919f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0369 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP403 on B.Silkscreen",
+                    "pos": {
+                        "x": 217.9,
+                        "y": 133.9
+                    },
+                    "uuid": "40e81e87-5546-42ee-9a0c-c34e7cbade88"
+                },
+                {
+                    "description": "Reference field of TP403",
+                    "pos": {
+                        "x": 217.9,
+                        "y": 135.548
+                    },
+                    "uuid": "a0b999aa-c019-4269-b82c-814fb20dfb33"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP501 on B.Silkscreen",
+                    "pos": {
+                        "x": 209.9,
+                        "y": 103.9
+                    },
+                    "uuid": "6819d549-bf9c-4484-ad9e-faa73252399c"
+                },
+                {
+                    "description": "Reference field of TP501",
+                    "pos": {
+                        "x": 209.9,
+                        "y": 105.548
+                    },
+                    "uuid": "c5a2551b-c372-48eb-a96d-04e5db5665ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0778 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP505",
+                    "pos": {
+                        "x": 209.9,
+                        "y": 109.548
+                    },
+                    "uuid": "49387c37-ebcb-4a51-9635-423fcca6c2e8"
+                },
+                {
+                    "description": "Circle of TP505 on B.Silkscreen",
+                    "pos": {
+                        "x": 209.9,
+                        "y": 107.9
+                    },
+                    "uuid": "da114906-5a11-457c-80f5-39628bb655a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0369 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP402",
+                    "pos": {
+                        "x": 211.9,
+                        "y": 130.548
+                    },
+                    "uuid": "bc09a84d-60a7-4198-899d-9cdbdf10f3c3"
+                },
+                {
+                    "description": "Circle of TP402 on B.Silkscreen",
+                    "pos": {
+                        "x": 211.9,
+                        "y": 128.9
+                    },
+                    "uuid": "ddfc8cfa-83f0-4e95-a4c6-04bafbc1f5f5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0463 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP401",
+                    "pos": {
+                        "x": 207.9,
+                        "y": 130.548
+                    },
+                    "uuid": "57e7d976-5310-40f2-a66b-be104d919333"
+                },
+                {
+                    "description": "Reference field of TP402",
+                    "pos": {
+                        "x": 211.9,
+                        "y": 130.548
+                    },
+                    "uuid": "bc09a84d-60a7-4198-899d-9cdbdf10f3c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0369 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP401 on B.Silkscreen",
+                    "pos": {
+                        "x": 207.9,
+                        "y": 128.9
+                    },
+                    "uuid": "23fad20b-3b39-4dc6-8025-f232053acb6a"
+                },
+                {
+                    "description": "Reference field of TP401",
+                    "pos": {
+                        "x": 207.9,
+                        "y": 130.548
+                    },
+                    "uuid": "57e7d976-5310-40f2-a66b-be104d919333"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP401",
+                    "pos": {
+                        "x": 207.9,
+                        "y": 130.548
+                    },
+                    "uuid": "57e7d976-5310-40f2-a66b-be104d919333"
+                },
+                {
+                    "description": "Reference field of TP400",
+                    "pos": {
+                        "x": 203.9,
+                        "y": 130.548
+                    },
+                    "uuid": "ea812811-30f7-4958-bb04-fd794f23c188"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0369 mm)",
+            "items": [
+                {
+                    "description": "Circle of TP400 on B.Silkscreen",
+                    "pos": {
+                        "x": 203.9,
+                        "y": 128.9
+                    },
+                    "uuid": "39b3e58b-367d-446d-9e26-8cf1f5b6b909"
+                },
+                {
+                    "description": "Reference field of TP400",
+                    "pos": {
+                        "x": 203.9,
+                        "y": 130.548
+                    },
+                    "uuid": "ea812811-30f7-4958-bb04-fd794f23c188"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

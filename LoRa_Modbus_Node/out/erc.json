@@ -1,0 +1,30 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-10T20:08:01+0800",
+    "kicad_version": "9.0.4",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/db7f8b40-bc69-4f7f-9a3d-8761e8ccbc76",
+            "violations": [
+                {
+                    "description": "Symbol 'SWPA4030S2R2NT' doesn't match copy in library 'LoRa_Modbus_Node'",
+                    "items": [
+                        {
+                            "description": "Symbol L1 [SWPA4030S2R2NT]",
+                            "pos": {
+                                "x": 2.5146,
+                                "y": 0.4826
+                            },
+                            "uuid": "047f33a6-299b-4c82-becb-c57c0778ba15"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        }
+    ],
+    "source": "LoRa_Modbus_Node.kicad_sch"
+}

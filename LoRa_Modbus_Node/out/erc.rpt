@@ -1,0 +1,8 @@
+ERC report (2026-12-10T20:08:01+0800, Encoding UTF8)
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'SWPA4030S2R2NT' doesn't match copy in library 'LoRa_Modbus_Node'
+    ; warning
+    @(251.46 mm, 48.26 mm): Symbol L1 [SWPA4030S2R2NT]
+
+ ** ERC messages: 1  Errors 0  Warnings 1

@@ -1,0 +1,10 @@
+{
+  "pcb": "LoRa_Modbus_Base.kicad_pcb",
+  "sha256": "ee5c0ad91fb9bc1e05d74922761c6a5d3d8c10d9fdb88245dfbf0984eadbd794",
+  "written_mtime": 1797005842.1076436,
+  "origin_mm": [
+    100.0,
+    60.0
+  ],
+  "engine": "pcbnew"
+}

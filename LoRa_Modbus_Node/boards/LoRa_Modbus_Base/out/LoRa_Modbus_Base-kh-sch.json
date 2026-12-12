@@ -1,0 +1,6849 @@
+{
+  "analyzer_type": "schematic",
+  "schema_version": "1.4.0",
+  "summary": {
+    "total_findings": 13,
+    "by_severity": {
+      "error": 0,
+      "warning": 1,
+      "info": 12
+    }
+  },
+  "trust_summary": {
+    "total_findings": 13,
+    "trust_level": "high",
+    "by_confidence": {
+      "deterministic": 11,
+      "heuristic": 2,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 10,
+      "heuristic_rule": 0,
+      "symbol_footprint": 1,
+      "bom": 2,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 76.9,
+    "bom_coverage": {
+      "total_components": 15,
+      "with_mpn": 12,
+      "with_datasheet": 6,
+      "mpn_pct": 80.0,
+      "datasheet_pct": 40.0
+    }
+  },
+  "kicad_version": "9.0",
+  "file_version": "20250114",
+  "title_block": {
+    "title": "LoRa Modbus Base (Board A) - AK-DR-103 2-Board Stack"
+  },
+  "statistics": {
+    "total_components": 26,
+    "unique_parts": 15,
+    "dnp_parts": 0,
+    "total_nets": 14,
+    "total_wires": 95,
+    "total_no_connects": 1,
+    "component_types": {
+      "connector": 4,
+      "fuse": 1,
+      "varistor": 1,
+      "capacitor": 3,
+      "test_point": 4,
+      "ic": 1,
+      "resistor": 3,
+      "jumper": 1,
+      "diode": 1,
+      "mounting_hole": 4,
+      "fiducial": 3
+    },
+    "power_rails": [
+      {
+        "name": "+3V3_SW",
+        "voltage": 3.3
+      },
+      {
+        "name": "+5V",
+        "voltage": 5.0
+      },
+      {
+        "name": "GND",
+        "voltage": null
+      },
+      {
+        "name": "PE",
+        "voltage": null
+      }
+    ],
+    "missing_mpn": [
+      "J_B2B_A",
+      "FID1",
+      "FID2",
+      "FID3"
+    ],
+    "missing_footprint": []
+  },
+  "findings": [
+    {
+      "rail": "+3V3_SW",
+      "capacitors": [
+        {
+          "ref": "C21",
+          "value": "100nF",
+          "farads": 1.0000000000000001e-07,
+          "self_resonant_hz": 15915494.0,
+          "package": "0603",
+          "esr_ohm": 0.15,
+          "dielectric": "X7R"
+        }
+      ],
+      "total_capacitance_uF": 0.1,
+      "cap_count": 1,
+      "detector": "detect_decoupling",
+      "rule_id": "DC-DET",
+      "category": "decoupling",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Decoupling on +3V3_SW",
+      "description": "Decoupling capacitors on power rail +3V3_SW",
+      "components": [
+        "C21"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Decoupling",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "decoup_cap_near_ic",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "C21"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "decoupling_analysis:9a1adf60f6b2",
+      "stages": [
+        "schematic",
+        "layout"
+      ],
+      "finding_id": "schematic:decoupling_analysis-9a1adf60f6b2"
+    },
+    {
+      "rail": "+5V",
+      "capacitors": [
+        {
+          "ref": "C3",
+          "value": "100nF",
+          "farads": 1.0000000000000001e-07,
+          "self_resonant_hz": 15915494.0,
+          "package": "0603",
+          "esr_ohm": 0.15,
+          "dielectric": "X7R"
+        },
+        {
+          "ref": "C4",
+          "value": "10uF 25V",
+          "farads": 9.999999999999999e-06,
+          "self_resonant_hz": 1591549.0,
+          "package": "0603",
+          "esr_ohm": 0.1,
+          "dielectric": "X7R",
+          "rated_voltage_V": 25.0
+        }
+      ],
+      "total_capacitance_uF": 10.1,
+      "cap_count": 2,
+      "detector": "detect_decoupling",
+      "rule_id": "DC-DET",
+      "category": "decoupling",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Decoupling on +5V",
+      "description": "Decoupling capacitors on power rail +5V",
+      "components": [
+        "C3",
+        "C4"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Decoupling",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "decoup_cap_near_ic",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "C3",
+          "C4"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "decoupling_analysis:9a1adf60f6b2",
+      "stages": [
+        "schematic",
+        "layout"
+      ],
+      "finding_id": "schematic:decoupling_analysis-9a1adf60f6b2#1"
+    },
+    {
+      "category": "decoupling_coverage",
+      "rail": "+3V3_SW",
+      "cap_count": 1,
+      "total_uF": 0.1,
+      "has_bulk": false,
+      "has_bypass": true,
+      "has_high_freq": false,
+      "detector": "detect_design_observations",
+      "rule_id": "DO-DET",
+      "severity": "info",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "summary": "Decoupling coverage on +3V3_SW",
+      "description": "Decoupling frequency coverage for rail +3V3_SW",
+      "components": [
+        "C21"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Design Observations",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "obs_topology",
+        "confidence": "heuristic",
+        "claimed_components": [
+          "C21"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:DO-DET-c21"
+    },
+    {
+      "category": "decoupling_coverage",
+      "rail": "+5V",
+      "cap_count": 2,
+      "total_uF": 10.1,
+      "has_bulk": true,
+      "has_bypass": true,
+      "has_high_freq": false,
+      "detector": "detect_design_observations",
+      "rule_id": "DO-DET",
+      "severity": "info",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "summary": "Decoupling coverage on +5V",
+      "description": "Decoupling frequency coverage for rail +5V",
+      "components": [
+        "C3",
+        "C4"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Design Observations",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "obs_topology",
+        "confidence": "heuristic",
+        "claimed_components": [
+          "C3",
+          "C4"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:DO-DET-c3"
+    },
+    {
+      "detector": "audit_datasheet_coverage",
+      "rule_id": "DS-002",
+      "severity": "warning",
+      "confidence": "deterministic",
+      "evidence_source": "bom",
+      "category": "verification",
+      "summary": "No datasheets directory found (14/15 parts have MPNs). Sync datasheets before making pin-level claims.",
+      "components": [
+        "C21",
+        "C3",
+        "C4",
+        "D7",
+        "F1",
+        "J1",
+        "J4",
+        "JP3",
+        "PS1",
+        "R12",
+        "R13",
+        "R18",
+        "RV1",
+        "U6"
+      ],
+      "nets": [],
+      "pins": [],
+      "datasheets_dir": null,
+      "datasheet_file_count": 0,
+      "bom_size": 15,
+      "mpn_coverage_percent": 93.3,
+      "recommendation": "Run datasheet sync via the digikey / mouser / lcsc / element14 skill (which one depends on the user's distributor access and API credentials). A ./datasheets/ directory with PDFs and a manifest.json enables pin-level verification in the next analyzer run.",
+      "report_context": {
+        "section": "Datasheet Coverage",
+        "impact": "Review claims must stay at consistency level until datasheets land.",
+        "standard_ref": ""
+      },
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:DS-002:c21"
+    },
+    {
+      "connector_ref": "J1",
+      "connector_value": "AC IN L/N/PE",
+      "interface_type": "generic",
+      "risk_level": "medium_risk",
+      "signal_nets": [
+        "AC_L_IN",
+        "AC_N",
+        "__unnamed_0"
+      ],
+      "protected_nets": [
+        "AC_N"
+      ],
+      "unprotected_nets": [
+        "AC_L_IN",
+        "__unnamed_0"
+      ],
+      "coverage": "partial",
+      "esd_devices": [
+        "RV1"
+      ],
+      "esd_device_details": [
+        {
+          "ref": "RV1",
+          "value": "MOV-14D471KTR",
+          "lib_id": "LoRa_Modbus_Node:MOV-14D471KTR",
+          "protection_type": "varistor"
+        }
+      ],
+      "detector": "audit_esd_protection",
+      "rule_id": "EP-AUD",
+      "category": "protection",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "ESD audit J1 (generic): partial coverage",
+      "description": "ESD protection audit for generic connector J1: partial coverage.",
+      "components": [
+        "J1",
+        "RV1"
+      ],
+      "nets": [
+        "AC_L_IN",
+        "AC_N",
+        "__unnamed_0"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "ESD Protection",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "esd_coverage_audit",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "J1"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:EP-AUD-j1"
+    },
+    {
+      "connector_ref": "J4",
+      "connector_value": "RS-485 A/B/COM/SHLD",
+      "interface_type": "rs485",
+      "risk_level": "high_risk",
+      "signal_nets": [
+        "RS485_A",
+        "RS485_B"
+      ],
+      "protected_nets": [],
+      "unprotected_nets": [
+        "RS485_A",
+        "RS485_B"
+      ],
+      "coverage": "none",
+      "esd_devices": [],
+      "esd_device_details": [],
+      "detector": "audit_esd_protection",
+      "rule_id": "EP-AUD",
+      "category": "protection",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "ESD audit J4 (rs485): none coverage",
+      "description": "ESD protection audit for rs485 connector J4: none coverage.",
+      "components": [
+        "J4"
+      ],
+      "nets": [
+        "RS485_A",
+        "RS485_B"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "ESD Protection",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "esd_coverage_audit",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "J4"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:EP-AUD-j4"
+    },
+    {
+      "connector_ref": "J_B2B_A",
+      "connector_value": "B2B_2x4_SELV",
+      "interface_type": "header",
+      "risk_level": "medium_risk",
+      "signal_nets": [
+        "RS485_DE",
+        "RS485_RX",
+        "RS485_TX"
+      ],
+      "protected_nets": [],
+      "unprotected_nets": [
+        "RS485_DE",
+        "RS485_RX",
+        "RS485_TX"
+      ],
+      "coverage": "none",
+      "esd_devices": [],
+      "esd_device_details": [],
+      "detector": "audit_esd_protection",
+      "rule_id": "EP-AUD",
+      "category": "protection",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "ESD audit J_B2B_A (header): none coverage",
+      "description": "ESD protection audit for header connector J_B2B_A: none coverage.",
+      "components": [
+        "J_B2B_A"
+      ],
+      "nets": [
+        "RS485_DE",
+        "RS485_RX",
+        "RS485_TX"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "ESD Protection",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "esd_coverage_audit",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "J_B2B_A"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:EP-AUD-j_b2b_a"
+    },
+    {
+      "connector_ref": "PS1",
+      "connector_value": "IRM-05-5",
+      "interface_type": "generic",
+      "risk_level": "medium_risk",
+      "signal_nets": [
+        "AC_L",
+        "AC_N"
+      ],
+      "protected_nets": [
+        "AC_N"
+      ],
+      "unprotected_nets": [
+        "AC_L"
+      ],
+      "coverage": "partial",
+      "esd_devices": [
+        "RV1"
+      ],
+      "esd_device_details": [
+        {
+          "ref": "RV1",
+          "value": "MOV-14D471KTR",
+          "lib_id": "LoRa_Modbus_Node:MOV-14D471KTR",
+          "protection_type": "varistor"
+        }
+      ],
+      "detector": "audit_esd_protection",
+      "rule_id": "EP-AUD",
+      "category": "protection",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "ESD audit PS1 (generic): partial coverage",
+      "description": "ESD protection audit for generic connector PS1: partial coverage.",
+      "components": [
+        "PS1",
+        "RV1"
+      ],
+      "nets": [
+        "AC_L",
+        "AC_N"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "ESD Protection",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "esd_coverage_audit",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "PS1"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:EP-AUD-ps1"
+    },
+    {
+      "ref": "RV1",
+      "value": "MOV-14D471KTR",
+      "type": "varistor",
+      "protected_net": "AC_N",
+      "clamp_net": "AC_L",
+      "detector": "detect_protection_devices",
+      "rule_id": "PD-DET",
+      "category": "protection",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Protection RV1 varistor",
+      "description": "Protection device (varistor) on AC_N",
+      "components": [
+        "RV1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Protection",
+        "impact": "",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "prot_varistor",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "RV1"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "protection_devices:9174921c778b",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:protection_devices-9174921c778b"
+    },
+    {
+      "detector": "detect_solder_jumpers",
+      "rule_id": "SJ-DET",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "symbol_footprint",
+      "category": "topology",
+      "summary": "JP3 (TERM 120R) \u2014 physical shunt (state set at assembly/board-bring-up)",
+      "reference": "JP3",
+      "value": "TERM 120R",
+      "lib_id": "LoRa_Modbus_Node:Conn_01x02",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "default_state": "switchable",
+      "nets": [
+        "RS485_B",
+        "RS485_TERM"
+      ],
+      "power_nets": [],
+      "ground_nets": [],
+      "pin_count": 2,
+      "components": [
+        "JP3"
+      ],
+      "pins": [
+        "JP3.1",
+        "JP3.2"
+      ],
+      "recommendation": "Shunt-block configuration \u2014 actual conduction depends on whether the shunt is installed.",
+      "report_context": {
+        "section": "Solder Jumpers",
+        "impact": "Runtime-configurable; state not visible in schematic.",
+        "standard_ref": ""
+      },
+      "provenance": {
+        "evidence": "sj_symbol_footprint",
+        "confidence": "deterministic",
+        "claimed_components": [
+          "JP3"
+        ],
+        "excluded_by": [],
+        "suppressed_candidates": []
+      },
+      "detection_id": "",
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:SJ-DET-jp3"
+    },
+    {
+      "detector": "audit_sourcing_gate",
+      "rule_id": "SS-003",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "bom",
+      "category": "sourcing",
+      "summary": "Sourcing nearly complete: 12/13 unique parts have MPNs (92%). Fill in remaining lines.",
+      "description": "Sourcing audit: 12 of 13 unique BOM lines (grouped by value + footprint) carry a manufacturer part number (92.3%). Pre-fab readiness requires 100% coverage; production assembly requires all parts sourceable via one of the supported distributors.",
+      "components": [
+        "J_B2B_A"
+      ],
+      "nets": [],
+      "pins": [],
+      "mpn_coverage_percent": 92.3,
+      "missing_mpn_lines": 1,
+      "missing_mpn_refs": 1,
+      "total_bom_lines": 13,
+      "recommendation": "Populate the MPN field on the listed refs (use the digikey / mouser / lcsc / element14 skill to search by value/footprint when the MPN isn't already known).",
+      "report_context": {
+        "section": "Sourcing",
+        "impact": "Pre-fab gate: board cannot be ordered until MPN coverage reaches 100%.",
+        "standard_ref": ""
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "schematic:SS-003:j_b2b_a"
+    },
+    {
+      "detector": "audit_lifecycle_skipped",
+      "rule_id": "LC-007",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "category": "lifecycle",
+      "summary": "Lifecycle audit not run \u2014 --lifecycle flag not passed",
+      "description": "Component lifecycle / obsolescence audit was not run this session. Reason: --lifecycle flag not passed (run with --lifecycle to query DigiKey / Mouser / LCSC / element14 for obsolescence + operating-temp coverage; requires network + API keys). The review cannot report active / NRND / EOL / obsolete status, last-time-buy windows, or operating-temperature coverage for any BOM part. Treat the lifecycle section of the report as 'not performed'.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Run with --lifecycle (requires DIGIKEY_CLIENT_ID / MOUSER_SEARCH_API_KEY / ELEMENT14_API_KEY env vars; LCSC needs no auth) to populate this section. If intentionally skipped, note it explicitly in the report's 'Not Performed' section.",
+      "report_context": {
+        "section": "Component Lifecycle",
+        "impact": "No obsolescence / temperature-grade evidence available.",
+        "standard_ref": ""
+      },
+      "stages": [
+        "schematic"
+      ],
+      "finding_id": "schematic:LC-007:8ddf539c9727"
+    }
+  ],
+  "assessments": [],
+  "bom": [
+    {
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "mpn": "CC0603KRX7R9BB104",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C14663",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "C3",
+        "C21"
+      ],
+      "quantity": 2,
+      "dnp": false,
+      "type": "capacitor"
+    },
+    {
+      "value": "10uF 25V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "mpn": "CL10A106MA8NRNC",
+      "manufacturer": "Samsung",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C96446",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "C4"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "capacitor"
+    },
+    {
+      "value": "PSM712",
+      "footprint": "LoRa_Modbus_Node:SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR",
+      "mpn": "PSM712-LF-T7",
+      "manufacturer": "ProTek",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C32677",
+      "element14": "",
+      "datasheet": "https://lcsc.com/product-detail/TVS_PSM712-LF-T7_C32677.html",
+      "description": "",
+      "references": [
+        "D7"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "diode"
+    },
+    {
+      "value": "PTF-77 (T1A 250VAC)",
+      "footprint": "LoRa_Modbus_Node:FUSE-TH_PTF-77_5x20mm",
+      "mpn": "PTF-77",
+      "manufacturer": "XFCN",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C717030",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "F1"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "fuse"
+    },
+    {
+      "value": "Fiducial",
+      "footprint": "Fiducial:Fiducial_1mm_Mask2mm",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "FID1",
+        "FID2",
+        "FID3"
+      ],
+      "quantity": 3,
+      "dnp": false,
+      "type": "fiducial"
+    },
+    {
+      "value": "M3_Insert_Standoff",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "quantity": 4,
+      "dnp": false,
+      "type": "mounting_hole"
+    },
+    {
+      "value": "AC IN L/N/PE",
+      "footprint": "LoRa_Modbus_Node:CONN-TH_4P-P5.08_1715747",
+      "mpn": "1715747",
+      "manufacturer": "Phoenix Contact",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C5443561",
+      "element14": "",
+      "datasheet": "https://www.lcsc.com/datasheet/C5443561.pdf",
+      "description": "",
+      "references": [
+        "J1"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector"
+    },
+    {
+      "value": "RS-485 A/B/COM/SHLD",
+      "footprint": "LoRa_Modbus_Node:CONN-TH_4P-P5.08_1715747",
+      "mpn": "1715747",
+      "manufacturer": "Phoenix Contact",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C5443561",
+      "element14": "",
+      "datasheet": "https://www.lcsc.com/datasheet/C5443561.pdf",
+      "description": "",
+      "references": [
+        "J4"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector"
+    },
+    {
+      "value": "TERM 120R",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "mpn": "PZ254V-11-02P",
+      "manufacturer": "XFCN",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C492401",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "JP3"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "jumper"
+    },
+    {
+      "value": "B2B_2x4_SELV",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "J_B2B_A"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector"
+    },
+    {
+      "value": "IRM-05-5",
+      "footprint": "LoRa_Modbus_Node:PWRM-TH_IRM-05-5",
+      "mpn": "IRM-05-5",
+      "manufacturer": "Mean Well",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C48603696",
+      "element14": "",
+      "datasheet": "https://www.lcsc.com/datasheet/C48603696.pdf",
+      "description": "",
+      "references": [
+        "PS1"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "connector"
+    },
+    {
+      "value": "680",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "0603WAF6800T5E",
+      "manufacturer": "UNI-ROYAL",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C23228",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "R12",
+        "R13"
+      ],
+      "quantity": 2,
+      "dnp": false,
+      "type": "resistor"
+    },
+    {
+      "value": "120",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "mpn": "0603WAF1200T5E",
+      "manufacturer": "UNI-ROYAL",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C22787",
+      "element14": "",
+      "datasheet": "",
+      "description": "",
+      "references": [
+        "R18"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "resistor"
+    },
+    {
+      "value": "MOV-14D471KTR",
+      "footprint": "LoRa_Modbus_Node:RES-TH_L16.5-W5.4-P7.50-D0.8-S2.80",
+      "mpn": "MOV-14D471KTR",
+      "manufacturer": "Bourns",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C2655516",
+      "element14": "",
+      "datasheet": "https://www.lcsc.com/datasheet/C2655516.pdf",
+      "description": "",
+      "references": [
+        "RV1"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "varistor"
+    },
+    {
+      "value": "SN65HVD72DR",
+      "footprint": "LoRa_Modbus_Node:SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+      "mpn": "SN65HVD72DR",
+      "manufacturer": "Texas Instruments",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C48125",
+      "element14": "",
+      "datasheet": "https://lcsc.com/product-detail/RS-485-RS-422_TI_SN65HVD72DR_SN65HVD72DR_C48125.html",
+      "description": "",
+      "references": [
+        "U6"
+      ],
+      "quantity": 1,
+      "dnp": false,
+      "type": "ic"
+    }
+  ],
+  "components": [
+    {
+      "reference": "J1",
+      "value": "AC IN L/N/PE",
+      "lib_id": "LoRa_Modbus_Node:1715747",
+      "lib_name": "",
+      "footprint": "LoRa_Modbus_Node:CONN-TH_4P-P5.08_1715747",
+      "datasheet": "https://www.lcsc.com/datasheet/C5443561.pdf",
+      "description": "",
+      "mpn": "1715747",
+      "manufacturer": "Phoenix Contact",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C5443561",
+      "element14": "",
+      "x": 27.94,
+      "y": 53.34,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": true,
+      "unit": 1,
+      "uuid": "5bd6ff3c-18d9-4559-a9da-601ac58a0b61",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "3b9bbc5c-50ca-4789-b60b-7a2d0e7f469f",
+        "2": "5728e2d1-5141-4794-a847-a42fde27671f",
+        "3": "c772fdce-7cbf-48ad-acb9-2f9a0aabe87a",
+        "4": "fb3af5cc-80b9-4835-b04c-391a550ff0c5"
+      },
+      "type": "connector",
+      "keywords": "",
+      "is_external_connector": false,
+      "connector_layout": "other",
+      "instance_path": "/5bd6ff3c-18d9-4559-a9da-601ac58a0b61",
+      "_sheet": 0,
+      "category": "connector",
+      "pin_nets": {
+        "1": "AC_L_IN",
+        "2": "AC_N",
+        "3": "__unnamed_0",
+        "4": "PE"
+      }
+    },
+    {
+      "reference": "F1",
+      "value": "PTF-77 (T1A 250VAC)",
+      "lib_id": "LoRa_Modbus_Node:Fuse",
+      "lib_name": "",
+      "footprint": "LoRa_Modbus_Node:FUSE-TH_PTF-77_5x20mm",
+      "datasheet": "",
+      "description": "",
+      "mpn": "PTF-77",
+      "manufacturer": "XFCN",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C717030",
+      "element14": "",
+      "x": 55.88,
+      "y": 49.53,
+      "angle": 90.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "6baf93e5-0df7-4173-8f7d-98525b0a7773",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "48cb7654-0f77-4902-b7b1-db872f5f2a28",
+        "2": "ce2489d1-4368-4cc5-b6b3-a3e694f36c48"
+      },
+      "type": "fuse",
+      "keywords": "fuse",
+      "instance_path": "/6baf93e5-0df7-4173-8f7d-98525b0a7773",
+      "_sheet": 0,
+      "category": "fuse",
+      "pin_nets": {
+        "1": "AC_L_IN",
+        "2": "AC_L"
+      }
+    },
+    {
+      "reference": "RV1",
+      "value": "MOV-14D471KTR",
+      "lib_id": "LoRa_Modbus_Node:MOV-14D471KTR",
+      "lib_name": "",
+      "footprint": "LoRa_Modbus_Node:RES-TH_L16.5-W5.4-P7.50-D0.8-S2.80",
+      "datasheet": "https://www.lcsc.com/datasheet/C2655516.pdf",
+      "description": "",
+      "mpn": "MOV-14D471KTR",
+      "manufacturer": "Bourns",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C2655516",
+      "element14": "",
+      "x": 78.74,
+      "y": 62.23,
+      "angle": 90.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "378bec95-9991-4ddf-85b1-5fb55e9dcd0e",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "83fc8add-2f4f-46a7-b4af-4981113e9258",
+        "2": "2d27b9de-4333-49bd-b887-b283d9c9ffdc"
+      },
+      "type": "varistor",
+      "keywords": "Varistors",
+      "instance_path": "/378bec95-9991-4ddf-85b1-5fb55e9dcd0e",
+      "_sheet": 0,
+      "category": "varistor",
+      "pin_nets": {
+        "1": "AC_N",
+        "2": "AC_L"
+      }
+    },
+    {
+      "reference": "PS1",
+      "value": "IRM-05-5",
+      "lib_id": "LoRa_Modbus_Node:IRM-05-5",
+      "lib_name": "",
+      "footprint": "LoRa_Modbus_Node:PWRM-TH_IRM-05-5",
+      "datasheet": "https://www.lcsc.com/datasheet/C48603696.pdf",
+      "description": "",
+      "mpn": "IRM-05-5",
+      "manufacturer": "Mean Well",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C48603696",
+      "element14": "",
+      "x": 111.76,
+      "y": 50.8,
+      "angle": 0.0,
+      "mirror_x": true,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "35cc0a8a-1d7b-4841-b6a2-c7b120bd7561",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "34caf33e-95ad-48d4-a492-91b0e0b28113",
+        "2": "85d64f30-9640-4b03-ab84-c41413cd4a04",
+        "3": "7230d123-500d-41bb-8c03-1e1ce8e11a20",
+        "4": "5da29ac9-64e0-42ed-a767-fe1f8096349f"
+      },
+      "type": "connector",
+      "keywords": "",
+      "is_external_connector": false,
+      "connector_layout": "other",
+      "instance_path": "/35cc0a8a-1d7b-4841-b6a2-c7b120bd7561",
+      "_sheet": 0,
+      "category": "connector",
+      "pin_nets": {
+        "2": "AC_N",
+        "1": "AC_L",
+        "3": "+5V",
+        "4": "GND"
+      }
+    },
+    {
+      "reference": "C3",
+      "value": "100nF",
+      "lib_id": "LoRa_Modbus_Base_gen:C",
+      "lib_name": "",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "datasheet": "",
+      "description": "",
+      "mpn": "CC0603KRX7R9BB104",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C14663",
+      "element14": "",
+      "x": 125.73,
+      "y": 55.88,
+      "angle": 90.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "e0d16e2f-e442-427f-956d-8266c02948b8",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "5579a1e7-78b7-4b51-a8c0-d64bbca0f77b",
+        "2": "32d15213-522c-4e3a-ac3f-d438b40f7ca8"
+      },
+      "type": "capacitor",
+      "keywords": "",
+      "instance_path": "/e0d16e2f-e442-427f-956d-8266c02948b8",
+      "_sheet": 0,
+      "category": "capacitor",
+      "parsed_value": 1.0000000000000001e-07,
+      "pin_nets": {
+        "1": "+5V",
+        "2": "GND"
+      }
+    },
+    {
+      "reference": "C4",
+      "value": "10uF 25V",
+      "lib_id": "LoRa_Modbus_Base_gen:C",
+      "lib_name": "",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "datasheet": "",
+      "description": "",
+      "mpn": "CL10A106MA8NRNC",
+      "manufacturer": "Samsung",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C96446",
+      "element14": "",
+      "x": 125.73,
+      "y": 66.04,
+      "angle": 90.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "64a250bd-bebc-41df-a033-3731220da8e9",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "5bf45872-dea1-404f-a0b1-b21c129c44b7",
+        "2": "5309f072-aafe-4a61-ba4c-ea71afaddb2d"
+      },
+      "type": "capacitor",
+      "keywords": "",
+      "instance_path": "/64a250bd-bebc-41df-a033-3731220da8e9",
+      "_sheet": 0,
+      "category": "capacitor",
+      "parsed_value": 9.999999999999999e-06,
+      "pin_nets": {
+        "1": "+5V",
+        "2": "GND"
+      }
+    },
+    {
+      "reference": "TP7",
+      "value": "+5V",
+      "lib_id": "LoRa_Modbus_Base_gen:TP",
+      "lib_name": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 157.48,
+      "y": 68.58,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "22cb598b-a8e7-4ec7-96f1-adad1aed1a70",
+      "in_bom": false,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "52b96052-0aeb-425f-84db-84b01f0a46ee"
+      },
+      "type": "test_point",
+      "keywords": "",
+      "instance_path": "/22cb598b-a8e7-4ec7-96f1-adad1aed1a70",
+      "_sheet": 0,
+      "category": "test_point",
+      "pin_nets": {
+        "1": "+5V"
+      }
+    },
+    {
+      "reference": "TP2",
+      "value": "PE",
+      "lib_id": "LoRa_Modbus_Base_gen:TP",
+      "lib_name": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 27.94,
+      "y": 83.82,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "0c2be676-17b0-4303-bf56-d3239ec6d60f",
+      "in_bom": false,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "1c0f7e44-24b2-408f-aa7e-623c0ec9c584"
+      },
+      "type": "test_point",
+      "keywords": "",
+      "instance_path": "/0c2be676-17b0-4303-bf56-d3239ec6d60f",
+      "_sheet": 0,
+      "category": "test_point",
+      "pin_nets": {
+        "1": "PE"
+      }
+    },
+    {
+      "reference": "U6",
+      "value": "SN65HVD72DR",
+      "lib_id": "LoRa_Modbus_Node:SN65HVD72DR",
+      "lib_name": "",
+      "footprint": "LoRa_Modbus_Node:SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+      "datasheet": "https://lcsc.com/product-detail/RS-485-RS-422_TI_SN65HVD72DR_SN65HVD72DR_C48125.html",
+      "description": "",
+      "mpn": "SN65HVD72DR",
+      "manufacturer": "Texas Instruments",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C48125",
+      "element14": "",
+      "x": 236.22,
+      "y": 60.96,
+      "angle": 0.0,
+      "mirror_x": true,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "d5f4376d-a36b-4035-848d-5bbe18a9f180",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "47f44b8f-cc99-4b6e-958e-bce55cf6ab6e",
+        "2": "dbebbb30-5b6c-479f-b91c-b5f8ec3bf04a",
+        "3": "7ef50e45-053f-447b-b79a-75c3a28e8446",
+        "4": "0db6047a-92f4-4e52-a6df-cd523c34ad01",
+        "5": "0273d55f-f43e-4835-9c34-5e7dfd2f1eb2",
+        "6": "e2e1cd41-d6e6-446f-bf1c-fff4c37e413e",
+        "7": "5d60b41b-4530-4844-99c6-06212528bb2f",
+        "8": "5e22e9ad-1b3e-436a-bd1a-2323be775b4b"
+      },
+      "type": "ic",
+      "keywords": "RS-485/RS-422 ICs",
+      "functional_class": "communication",
+      "instance_path": "/d5f4376d-a36b-4035-848d-5bbe18a9f180",
+      "_sheet": 0,
+      "category": "ic",
+      "pin_nets": {
+        "5": "GND",
+        "1": "RS485_RX",
+        "2": "RS485_DE",
+        "3": "RS485_DE",
+        "4": "RS485_TX",
+        "6": "RS485_A",
+        "7": "RS485_B",
+        "8": "+3V3_SW"
+      }
+    },
+    {
+      "reference": "C21",
+      "value": "100nF",
+      "lib_id": "LoRa_Modbus_Base_gen:C",
+      "lib_name": "",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "datasheet": "",
+      "description": "",
+      "mpn": "CC0603KRX7R9BB104",
+      "manufacturer": "YAGEO",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C14663",
+      "element14": "",
+      "x": 251.46,
+      "y": 68.58,
+      "angle": 90.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "b61ca4aa-2b31-49ed-90d5-01b12efc0046",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "af15db08-15bf-4895-807f-e243b3fcb8b8",
+        "2": "d1f40091-c20b-4a8e-ab50-f012a7af0588"
+      },
+      "type": "capacitor",
+      "keywords": "",
+      "instance_path": "/b61ca4aa-2b31-49ed-90d5-01b12efc0046",
+      "_sheet": 0,
+      "category": "capacitor",
+      "parsed_value": 1.0000000000000001e-07,
+      "pin_nets": {
+        "2": "GND",
+        "1": "+3V3_SW"
+      }
+    },
+    {
+      "reference": "R12",
+      "value": "680",
+      "lib_id": "LoRa_Modbus_Base_gen:R",
+      "lib_name": "",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "datasheet": "",
+      "description": "",
+      "mpn": "0603WAF6800T5E",
+      "manufacturer": "UNI-ROYAL",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C23228",
+      "element14": "",
+      "x": 271.78,
+      "y": 50.8,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "020ffa04-7c2b-4f4f-9bac-85dd49aadbe5",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "a78ff4d8-f75f-4cfa-a42e-13698b4149fd",
+        "2": "d1d005ae-09b5-4227-8aad-daa0fe38ca18"
+      },
+      "type": "resistor",
+      "keywords": "",
+      "instance_path": "/020ffa04-7c2b-4f4f-9bac-85dd49aadbe5",
+      "_sheet": 0,
+      "category": "resistor",
+      "parsed_value": 680.0,
+      "pin_nets": {
+        "2": "RS485_A",
+        "1": "+3V3_SW"
+      }
+    },
+    {
+      "reference": "TP32",
+      "value": "RS485_A",
+      "lib_id": "LoRa_Modbus_Base_gen:TP",
+      "lib_name": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 281.94,
+      "y": 54.61,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "9d1bf9e6-bf83-42eb-95f2-6061238871e6",
+      "in_bom": false,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "2f966f24-db0c-4c89-83dd-755aebd48176"
+      },
+      "type": "test_point",
+      "keywords": "",
+      "instance_path": "/9d1bf9e6-bf83-42eb-95f2-6061238871e6",
+      "_sheet": 0,
+      "category": "test_point",
+      "pin_nets": {
+        "1": "RS485_A"
+      }
+    },
+    {
+      "reference": "R13",
+      "value": "680",
+      "lib_id": "LoRa_Modbus_Base_gen:R",
+      "lib_name": "",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "datasheet": "",
+      "description": "",
+      "mpn": "0603WAF6800T5E",
+      "manufacturer": "UNI-ROYAL",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C23228",
+      "element14": "",
+      "x": 271.78,
+      "y": 91.44,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "d8b10948-1a32-416c-9e92-f18daaea9017",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "c1976855-78c7-4ed4-81d8-c7aa8825dd8c",
+        "2": "141f1828-46cb-420c-ba9a-27b18b12e37c"
+      },
+      "type": "resistor",
+      "keywords": "",
+      "instance_path": "/d8b10948-1a32-416c-9e92-f18daaea9017",
+      "_sheet": 0,
+      "category": "resistor",
+      "parsed_value": 680.0,
+      "pin_nets": {
+        "2": "GND",
+        "1": "RS485_B"
+      }
+    },
+    {
+      "reference": "TP33",
+      "value": "RS485_B",
+      "lib_id": "LoRa_Modbus_Base_gen:TP",
+      "lib_name": "",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 287.02,
+      "y": 85.09,
+      "angle": 180.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "1a913d38-9afe-4725-9f76-3873c394a33e",
+      "in_bom": false,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "04229284-6346-4c44-b30d-631ff51c1770"
+      },
+      "type": "test_point",
+      "keywords": "",
+      "instance_path": "/1a913d38-9afe-4725-9f76-3873c394a33e",
+      "_sheet": 0,
+      "category": "test_point",
+      "pin_nets": {
+        "1": "RS485_B"
+      }
+    },
+    {
+      "reference": "R18",
+      "value": "120",
+      "lib_id": "LoRa_Modbus_Base_gen:R",
+      "lib_name": "",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "datasheet": "",
+      "description": "",
+      "mpn": "0603WAF1200T5E",
+      "manufacturer": "UNI-ROYAL",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C22787",
+      "element14": "",
+      "x": 294.64,
+      "y": 68.58,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "d4a1a5dd-3e16-4ed1-8a0d-31cd59098c30",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "9b610b3e-364e-47d0-9b4a-bf4fae4f63c5",
+        "2": "8a468319-b2ff-4715-a429-9e8bdc89756c"
+      },
+      "type": "resistor",
+      "keywords": "",
+      "instance_path": "/d4a1a5dd-3e16-4ed1-8a0d-31cd59098c30",
+      "_sheet": 0,
+      "category": "resistor",
+      "parsed_value": 120.0,
+      "pin_nets": {
+        "1": "RS485_A",
+        "2": "RS485_TERM"
+      }
+    },
+    {
+      "reference": "JP3",
+      "value": "TERM 120R",
+      "lib_id": "LoRa_Modbus_Node:Conn_01x02",
+      "lib_name": "",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "datasheet": "",
+      "description": "",
+      "mpn": "PZ254V-11-02P",
+      "manufacturer": "XFCN",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C492401",
+      "element14": "",
+      "x": 302.26,
+      "y": 74.93,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "ba46e7af-6ba4-4652-97cf-39e889f17de1",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "c2479a87-1586-4ab6-b449-ac6f7ff6f854",
+        "2": "9e7b025d-d8ae-415a-bf9c-c9ff1db0eef9"
+      },
+      "type": "jumper",
+      "keywords": "connector",
+      "instance_path": "/ba46e7af-6ba4-4652-97cf-39e889f17de1",
+      "_sheet": 0,
+      "category": "jumper",
+      "pin_nets": {
+        "2": "RS485_B",
+        "1": "RS485_TERM"
+      }
+    },
+    {
+      "reference": "D7",
+      "value": "PSM712",
+      "lib_id": "LoRa_Modbus_Node:PSM712-LF-T7",
+      "lib_name": "",
+      "footprint": "LoRa_Modbus_Node:SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR",
+      "datasheet": "https://lcsc.com/product-detail/TVS_PSM712-LF-T7_C32677.html",
+      "description": "",
+      "mpn": "PSM712-LF-T7",
+      "manufacturer": "ProTek",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C32677",
+      "element14": "",
+      "x": 322.58,
+      "y": 71.12,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "a34a17ba-7b5d-4629-b1d6-3b7db910f043",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "b019255b-79f7-4683-94fc-4fefc460d286",
+        "3": "1c12152d-f2c4-4b9a-a317-ea988ee16a1b",
+        "2": "dafdf688-ec54-41cb-8d97-70a39a5ab342"
+      },
+      "type": "diode",
+      "keywords": "TVS",
+      "instance_path": "/a34a17ba-7b5d-4629-b1d6-3b7db910f043",
+      "_sheet": 0,
+      "category": "diode",
+      "pin_nets": {
+        "3": "GND",
+        "1": "RS485_A",
+        "2": "RS485_B"
+      }
+    },
+    {
+      "reference": "J4",
+      "value": "RS-485 A/B/COM/SHLD",
+      "lib_id": "LoRa_Modbus_Node:1715747",
+      "lib_name": "",
+      "footprint": "LoRa_Modbus_Node:CONN-TH_4P-P5.08_1715747",
+      "datasheet": "https://www.lcsc.com/datasheet/C5443561.pdf",
+      "description": "",
+      "mpn": "1715747",
+      "manufacturer": "Phoenix Contact",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "C5443561",
+      "element14": "",
+      "x": 363.22,
+      "y": 63.5,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "9a977e2a-affb-4b25-967a-92906ab95be9",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "9028905a-5bd6-47b9-bc88-2952cc5cf2f6",
+        "2": "85f5b3a8-7f46-486d-a342-42b7851f817b",
+        "3": "68a6121b-4989-4e4c-addf-cbbf956a1bf4",
+        "4": "81c7a5fd-948e-45eb-9c3b-c0c673b6062e"
+      },
+      "type": "connector",
+      "keywords": "",
+      "is_external_connector": false,
+      "connector_layout": "other",
+      "instance_path": "/9a977e2a-affb-4b25-967a-92906ab95be9",
+      "_sheet": 0,
+      "category": "connector",
+      "pin_nets": {
+        "4": "PE",
+        "3": "GND",
+        "1": "RS485_A",
+        "2": "RS485_B"
+      }
+    },
+    {
+      "reference": "J_B2B_A",
+      "value": "B2B_2x4_SELV",
+      "lib_id": "LoRa_Modbus_Base_gen:Conn_01x08",
+      "lib_name": "",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 60.96,
+      "y": 172.72,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "8672245b-7cf4-45cc-9acb-74dc076ac45a",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {
+        "1": "18e2fa2b-b452-4f6b-8309-958f616b2fe3",
+        "2": "5e296eea-d803-4245-9d01-913a8d2d23e8",
+        "3": "a71f6800-ad9f-4b11-96ec-046fbb11fe28",
+        "4": "273effba-e041-4db8-8638-394a15a412b5",
+        "5": "aafcce60-973a-4f70-a2c3-6f40eb2befa5",
+        "6": "6e94b552-267a-430b-99ad-7614dcc4e3e3",
+        "7": "3b30c27b-48b2-418f-9fe3-5a8abf84d786",
+        "8": "bb8d83d1-3dbf-4b5e-9589-49fdfb73b62e"
+      },
+      "type": "connector",
+      "keywords": "",
+      "is_external_connector": true,
+      "connector_layout": "single",
+      "instance_path": "/8672245b-7cf4-45cc-9acb-74dc076ac45a",
+      "_sheet": 0,
+      "category": "connector",
+      "pin_nets": {
+        "1": "+5V",
+        "2": "+5V",
+        "3": "GND",
+        "4": "GND",
+        "7": "RS485_RX",
+        "8": "RS485_DE",
+        "6": "RS485_TX",
+        "5": "+3V3_SW"
+      }
+    },
+    {
+      "reference": "H1",
+      "value": "M3_Insert_Standoff",
+      "lib_id": "LoRa_Modbus_Node:MountingHole",
+      "lib_name": "",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 182.88,
+      "y": 165.1,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "71588d67-a549-4afa-a6b1-81735f763d50",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {},
+      "type": "mounting_hole",
+      "keywords": "mounting hole",
+      "instance_path": "/71588d67-a549-4afa-a6b1-81735f763d50",
+      "_sheet": 0,
+      "category": "mounting_hole",
+      "pin_nets": {}
+    },
+    {
+      "reference": "H2",
+      "value": "M3_Insert_Standoff",
+      "lib_id": "LoRa_Modbus_Node:MountingHole",
+      "lib_name": "",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 215.9,
+      "y": 165.1,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "d7d1a583-0f0b-4596-b799-739a00ea4ac6",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {},
+      "type": "mounting_hole",
+      "keywords": "mounting hole",
+      "instance_path": "/d7d1a583-0f0b-4596-b799-739a00ea4ac6",
+      "_sheet": 0,
+      "category": "mounting_hole",
+      "pin_nets": {}
+    },
+    {
+      "reference": "H3",
+      "value": "M3_Insert_Standoff",
+      "lib_id": "LoRa_Modbus_Node:MountingHole",
+      "lib_name": "",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 248.92,
+      "y": 165.1,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "952f4b6d-03c5-4956-95c2-b266cc541912",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {},
+      "type": "mounting_hole",
+      "keywords": "mounting hole",
+      "instance_path": "/952f4b6d-03c5-4956-95c2-b266cc541912",
+      "_sheet": 0,
+      "category": "mounting_hole",
+      "pin_nets": {}
+    },
+    {
+      "reference": "H4",
+      "value": "M3_Insert_Standoff",
+      "lib_id": "LoRa_Modbus_Node:MountingHole",
+      "lib_name": "",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 281.94,
+      "y": 165.1,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "4a1d1b48-e6f8-4eb0-a16a-adbc4b2537ab",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {},
+      "type": "mounting_hole",
+      "keywords": "mounting hole",
+      "instance_path": "/4a1d1b48-e6f8-4eb0-a16a-adbc4b2537ab",
+      "_sheet": 0,
+      "category": "mounting_hole",
+      "pin_nets": {}
+    },
+    {
+      "reference": "FID1",
+      "value": "Fiducial",
+      "lib_id": "LoRa_Modbus_Node:Fiducial",
+      "lib_name": "",
+      "footprint": "Fiducial:Fiducial_1mm_Mask2mm",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 182.88,
+      "y": 198.12,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "a914e04b-e0ff-4230-9e65-01a8d595afed",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {},
+      "type": "fiducial",
+      "keywords": "fiducial marker",
+      "instance_path": "/a914e04b-e0ff-4230-9e65-01a8d595afed",
+      "_sheet": 0,
+      "category": "fiducial",
+      "pin_nets": {}
+    },
+    {
+      "reference": "FID2",
+      "value": "Fiducial",
+      "lib_id": "LoRa_Modbus_Node:Fiducial",
+      "lib_name": "",
+      "footprint": "Fiducial:Fiducial_1mm_Mask2mm",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 215.9,
+      "y": 198.12,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "8db68739-68e5-4dd2-9afc-f9124dafc921",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {},
+      "type": "fiducial",
+      "keywords": "fiducial marker",
+      "instance_path": "/8db68739-68e5-4dd2-9afc-f9124dafc921",
+      "_sheet": 0,
+      "category": "fiducial",
+      "pin_nets": {}
+    },
+    {
+      "reference": "FID3",
+      "value": "Fiducial",
+      "lib_id": "LoRa_Modbus_Node:Fiducial",
+      "lib_name": "",
+      "footprint": "Fiducial:Fiducial_1mm_Mask2mm",
+      "datasheet": "",
+      "description": "",
+      "mpn": "",
+      "manufacturer": "",
+      "digikey": "",
+      "mouser": "",
+      "lcsc": "",
+      "element14": "",
+      "x": 248.92,
+      "y": 198.12,
+      "angle": 0.0,
+      "mirror_x": false,
+      "mirror_y": false,
+      "unit": 1,
+      "uuid": "778871fd-03aa-4c0a-bb66-c731e1411474",
+      "in_bom": true,
+      "dnp": false,
+      "on_board": true,
+      "pin_uuids": {},
+      "type": "fiducial",
+      "keywords": "fiducial marker",
+      "instance_path": "/778871fd-03aa-4c0a-bb66-c731e1411474",
+      "_sheet": 0,
+      "category": "fiducial",
+      "pin_nets": {}
+    }
+  ],
+  "nets": {
+    "AC_L_IN": {
+      "name": "AC_L_IN",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "F1",
+          "pin_number": "1",
+          "pin_name": "~",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 4,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "AC_L_IN",
+          "type": "label"
+        }
+      ]
+    },
+    "AC_N": {
+      "name": "AC_N",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "2",
+          "pin_name": "2",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "RV1",
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "PS1",
+          "pin_number": "2",
+          "pin_name": "AC/N",
+          "pin_type": "unspecified"
+        }
+      ],
+      "point_count": 11,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "AC_N",
+          "type": "label"
+        }
+      ]
+    },
+    "__unnamed_0": {
+      "name": "__unnamed_0",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "3",
+          "pin_name": "3",
+          "pin_type": "unspecified"
+        }
+      ],
+      "point_count": 1,
+      "no_connect": true,
+      "has_pwr_flag": false,
+      "labels": []
+    },
+    "PE": {
+      "name": "PE",
+      "pins": [
+        {
+          "component": "J1",
+          "pin_number": "4",
+          "pin_name": "4",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "TP2",
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J4",
+          "pin_number": "4",
+          "pin_name": "4",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "#PWR005",
+          "pin_number": "1",
+          "pin_name": "PE",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR011",
+          "pin_number": "1",
+          "pin_name": "PE",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR014",
+          "pin_number": "1",
+          "pin_name": "PE",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR022",
+          "pin_number": "1",
+          "pin_name": "PE",
+          "pin_type": "power_in"
+        }
+      ],
+      "point_count": 8,
+      "no_connect": false,
+      "has_pwr_flag": true,
+      "labels": []
+    },
+    "AC_L": {
+      "name": "AC_L",
+      "pins": [
+        {
+          "component": "F1",
+          "pin_number": "2",
+          "pin_name": "~",
+          "pin_type": "passive"
+        },
+        {
+          "component": "RV1",
+          "pin_number": "2",
+          "pin_name": "2",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "PS1",
+          "pin_number": "1",
+          "pin_name": "AC/L",
+          "pin_type": "unspecified"
+        }
+      ],
+      "point_count": 7,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "AC_L",
+          "type": "label"
+        }
+      ]
+    },
+    "+5V": {
+      "name": "+5V",
+      "pins": [
+        {
+          "component": "PS1",
+          "pin_number": "3",
+          "pin_name": "V+",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "C3",
+          "pin_number": "1",
+          "pin_name": "~",
+          "pin_type": "passive"
+        },
+        {
+          "component": "C4",
+          "pin_number": "1",
+          "pin_name": "~",
+          "pin_type": "passive"
+        },
+        {
+          "component": "TP7",
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J_B2B_A",
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J_B2B_A",
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive"
+        },
+        {
+          "component": "#PWR006",
+          "pin_number": "1",
+          "pin_name": "+5V",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR010",
+          "pin_number": "1",
+          "pin_name": "+5V",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR012",
+          "pin_number": "1",
+          "pin_name": "+5V",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR023",
+          "pin_number": "1",
+          "pin_name": "+5V",
+          "pin_type": "power_in"
+        }
+      ],
+      "point_count": 14,
+      "no_connect": false,
+      "has_pwr_flag": true,
+      "labels": []
+    },
+    "GND": {
+      "name": "GND",
+      "pins": [
+        {
+          "component": "PS1",
+          "pin_number": "4",
+          "pin_name": "V-",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "C3",
+          "pin_number": "2",
+          "pin_name": "~",
+          "pin_type": "passive"
+        },
+        {
+          "component": "C4",
+          "pin_number": "2",
+          "pin_name": "~",
+          "pin_type": "passive"
+        },
+        {
+          "component": "U6",
+          "pin_number": "5",
+          "pin_name": "GND",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "C21",
+          "pin_number": "2",
+          "pin_name": "~",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R13",
+          "pin_number": "2",
+          "pin_name": "~",
+          "pin_type": "passive"
+        },
+        {
+          "component": "D7",
+          "pin_number": "3",
+          "pin_name": "K",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "J4",
+          "pin_number": "3",
+          "pin_name": "3",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "J_B2B_A",
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J_B2B_A",
+          "pin_number": "4",
+          "pin_name": "Pin_4",
+          "pin_type": "passive"
+        },
+        {
+          "component": "#PWR007",
+          "pin_number": "1",
+          "pin_name": "GND",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR008",
+          "pin_number": "1",
+          "pin_name": "GND",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR009",
+          "pin_number": "1",
+          "pin_name": "GND",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR013",
+          "pin_number": "1",
+          "pin_name": "GND",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR016",
+          "pin_number": "1",
+          "pin_name": "GND",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR017",
+          "pin_number": "1",
+          "pin_name": "GND",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR019",
+          "pin_number": "1",
+          "pin_name": "GND",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR020",
+          "pin_number": "1",
+          "pin_name": "GND",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR021",
+          "pin_number": "1",
+          "pin_name": "GND",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR024",
+          "pin_number": "1",
+          "pin_name": "GND",
+          "pin_type": "power_in"
+        }
+      ],
+      "point_count": 22,
+      "no_connect": false,
+      "has_pwr_flag": true,
+      "labels": []
+    },
+    "RS485_RX": {
+      "name": "RS485_RX",
+      "pins": [
+        {
+          "component": "U6",
+          "pin_number": "1",
+          "pin_name": "RO",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "J_B2B_A",
+          "pin_number": "7",
+          "pin_name": "Pin_7",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 4,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "RS485_RX",
+          "type": "global_label"
+        }
+      ]
+    },
+    "RS485_DE": {
+      "name": "RS485_DE",
+      "pins": [
+        {
+          "component": "U6",
+          "pin_number": "2",
+          "pin_name": "~{RE}",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "U6",
+          "pin_number": "3",
+          "pin_name": "DE",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "J_B2B_A",
+          "pin_number": "8",
+          "pin_name": "Pin_8",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 6,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "RS485_DE",
+          "type": "global_label"
+        }
+      ]
+    },
+    "RS485_TX": {
+      "name": "RS485_TX",
+      "pins": [
+        {
+          "component": "U6",
+          "pin_number": "4",
+          "pin_name": "DI",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "J_B2B_A",
+          "pin_number": "6",
+          "pin_name": "Pin_6",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 4,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "RS485_TX",
+          "type": "global_label"
+        }
+      ]
+    },
+    "RS485_A": {
+      "name": "RS485_A",
+      "pins": [
+        {
+          "component": "U6",
+          "pin_number": "6",
+          "pin_name": "A",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "R12",
+          "pin_number": "2",
+          "pin_name": "~",
+          "pin_type": "passive"
+        },
+        {
+          "component": "TP32",
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R18",
+          "pin_number": "1",
+          "pin_name": "~",
+          "pin_type": "passive"
+        },
+        {
+          "component": "D7",
+          "pin_number": "1",
+          "pin_name": "A1",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "J4",
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "unspecified"
+        }
+      ],
+      "point_count": 17,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "RS485_A",
+          "type": "label"
+        }
+      ]
+    },
+    "RS485_B": {
+      "name": "RS485_B",
+      "pins": [
+        {
+          "component": "U6",
+          "pin_number": "7",
+          "pin_name": "B",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "R13",
+          "pin_number": "1",
+          "pin_name": "~",
+          "pin_type": "passive"
+        },
+        {
+          "component": "TP33",
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "passive"
+        },
+        {
+          "component": "JP3",
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive"
+        },
+        {
+          "component": "D7",
+          "pin_number": "2",
+          "pin_name": "A1",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "J4",
+          "pin_number": "2",
+          "pin_name": "2",
+          "pin_type": "unspecified"
+        }
+      ],
+      "point_count": 20,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "RS485_B",
+          "type": "label"
+        }
+      ]
+    },
+    "+3V3_SW": {
+      "name": "+3V3_SW",
+      "pins": [
+        {
+          "component": "U6",
+          "pin_number": "8",
+          "pin_name": "VCC",
+          "pin_type": "unspecified"
+        },
+        {
+          "component": "C21",
+          "pin_number": "1",
+          "pin_name": "~",
+          "pin_type": "passive"
+        },
+        {
+          "component": "R12",
+          "pin_number": "1",
+          "pin_name": "~",
+          "pin_type": "passive"
+        },
+        {
+          "component": "J_B2B_A",
+          "pin_number": "5",
+          "pin_name": "Pin_5",
+          "pin_type": "passive"
+        },
+        {
+          "component": "#PWR015",
+          "pin_number": "1",
+          "pin_name": "+3V3_SW",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR018",
+          "pin_number": "1",
+          "pin_name": "+3V3_SW",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR025",
+          "pin_number": "1",
+          "pin_name": "+3V3_SW",
+          "pin_type": "power_in"
+        },
+        {
+          "component": "#PWR026",
+          "pin_number": "1",
+          "pin_name": "+3V3_SW",
+          "pin_type": "power_in"
+        }
+      ],
+      "point_count": 10,
+      "no_connect": false,
+      "has_pwr_flag": true,
+      "labels": []
+    },
+    "RS485_TERM": {
+      "name": "RS485_TERM",
+      "pins": [
+        {
+          "component": "R18",
+          "pin_number": "2",
+          "pin_name": "~",
+          "pin_type": "passive"
+        },
+        {
+          "component": "JP3",
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive"
+        }
+      ],
+      "point_count": 3,
+      "no_connect": false,
+      "has_pwr_flag": false,
+      "labels": [
+        {
+          "name": "RS485_TERM",
+          "type": "label"
+        }
+      ]
+    }
+  },
+  "subcircuits": [
+    {
+      "center_ic": "U6",
+      "ic_value": "SN65HVD72DR",
+      "ic_mpn": "SN65HVD72DR",
+      "ic_lib_id": "LoRa_Modbus_Node:SN65HVD72DR",
+      "neighbor_components": [
+        {
+          "ref": "D7",
+          "value": "PSM712",
+          "type": "diode"
+        },
+        {
+          "ref": "J4",
+          "value": "RS-485 A/B/COM/SHLD",
+          "type": "connector"
+        },
+        {
+          "ref": "JP3",
+          "value": "TERM 120R",
+          "type": "jumper"
+        },
+        {
+          "ref": "J_B2B_A",
+          "value": "B2B_2x4_SELV",
+          "type": "connector"
+        },
+        {
+          "ref": "R12",
+          "value": "680",
+          "type": "resistor"
+        },
+        {
+          "ref": "R13",
+          "value": "680",
+          "type": "resistor"
+        },
+        {
+          "ref": "R18",
+          "value": "120",
+          "type": "resistor"
+        },
+        {
+          "ref": "TP32",
+          "value": "RS485_A",
+          "type": "test_point"
+        },
+        {
+          "ref": "TP33",
+          "value": "RS485_B",
+          "type": "test_point"
+        }
+      ],
+      "description": ""
+    }
+  ],
+  "ic_pin_analysis": [
+    {
+      "reference": "J1",
+      "value": "AC IN L/N/PE",
+      "type": "connector",
+      "lib_id": "LoRa_Modbus_Node:1715747",
+      "mpn": "1715747",
+      "description": "",
+      "datasheet": "https://www.lcsc.com/datasheet/C5443561.pdf",
+      "function": "",
+      "total_pins": 4,
+      "unconnected_pins": 0,
+      "pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "unspecified",
+          "net": "AC_L_IN",
+          "connected_to": [
+            {
+              "ref": "F1",
+              "value": "PTF-77 (T1A 250VAC)",
+              "type": "fuse",
+              "pin": "1",
+              "pin_name": "~"
+            }
+          ]
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "2",
+          "pin_type": "unspecified",
+          "net": "AC_N",
+          "connected_to": [
+            {
+              "ref": "RV1",
+              "value": "MOV-14D471KTR",
+              "type": "varistor",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "AC/N"
+            }
+          ]
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "3",
+          "pin_type": "unspecified",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "4",
+          "pin_type": "unspecified",
+          "net": "PE",
+          "connected_to": [
+            {
+              "ref": "TP2",
+              "value": "PE",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "4"
+            }
+          ]
+        }
+      ],
+      "power_pins": [],
+      "signal_pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "unspecified",
+          "net": "AC_L_IN",
+          "connected_to": [
+            {
+              "ref": "F1",
+              "value": "PTF-77 (T1A 250VAC)",
+              "type": "fuse",
+              "pin": "1",
+              "pin_name": "~"
+            }
+          ]
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "2",
+          "pin_type": "unspecified",
+          "net": "AC_N",
+          "connected_to": [
+            {
+              "ref": "RV1",
+              "value": "MOV-14D471KTR",
+              "type": "varistor",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "AC/N"
+            }
+          ]
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "3",
+          "pin_type": "unspecified",
+          "net": "NO_CONNECT",
+          "connected_to": []
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "4",
+          "pin_type": "unspecified",
+          "net": "PE",
+          "connected_to": [
+            {
+              "ref": "TP2",
+              "value": "PE",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "4"
+            }
+          ]
+        }
+      ],
+      "decoupling_caps_by_rail": {}
+    },
+    {
+      "reference": "PS1",
+      "value": "IRM-05-5",
+      "type": "connector",
+      "lib_id": "LoRa_Modbus_Node:IRM-05-5",
+      "mpn": "IRM-05-5",
+      "description": "",
+      "datasheet": "https://www.lcsc.com/datasheet/C48603696.pdf",
+      "function": "",
+      "total_pins": 4,
+      "unconnected_pins": 0,
+      "pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "AC/L",
+          "pin_type": "unspecified",
+          "net": "AC_L",
+          "connected_to": [
+            {
+              "ref": "F1",
+              "value": "PTF-77 (T1A 250VAC)",
+              "type": "fuse",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "RV1",
+              "value": "MOV-14D471KTR",
+              "type": "varistor",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ]
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "AC/N",
+          "pin_type": "unspecified",
+          "net": "AC_N",
+          "connected_to": [
+            {
+              "ref": "J1",
+              "value": "AC IN L/N/PE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "RV1",
+              "value": "MOV-14D471KTR",
+              "type": "varistor",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "V+",
+          "pin_type": "unspecified",
+          "net": "+5V",
+          "connected_to": [
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP7",
+              "value": "+5V",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [
+            {
+              "ref": "C3",
+              "value": "100nF"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V"
+            }
+          ]
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "V-",
+          "pin_type": "unspecified",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "5",
+              "pin_name": "GND"
+            },
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "3",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "3"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "Pin_3"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "Pin_4"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        }
+      ],
+      "power_pins": [
+        {
+          "pin_number": "3",
+          "pin_name": "V+",
+          "pin_type": "unspecified",
+          "net": "+5V",
+          "connected_to": [
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP7",
+              "value": "+5V",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "Pin_1"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [
+            {
+              "ref": "C3",
+              "value": "100nF"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V"
+            }
+          ]
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "V-",
+          "pin_type": "unspecified",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "5",
+              "pin_name": "GND"
+            },
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "3",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "3"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "Pin_3"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "Pin_4"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        }
+      ],
+      "signal_pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "AC/L",
+          "pin_type": "unspecified",
+          "net": "AC_L",
+          "connected_to": [
+            {
+              "ref": "F1",
+              "value": "PTF-77 (T1A 250VAC)",
+              "type": "fuse",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "RV1",
+              "value": "MOV-14D471KTR",
+              "type": "varistor",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ]
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "AC/N",
+          "pin_type": "unspecified",
+          "net": "AC_N",
+          "connected_to": [
+            {
+              "ref": "J1",
+              "value": "AC IN L/N/PE",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "2"
+            },
+            {
+              "ref": "RV1",
+              "value": "MOV-14D471KTR",
+              "type": "varistor",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        }
+      ],
+      "decoupling_caps_by_rail": {
+        "+5V": [
+          {
+            "ref": "C3",
+            "value": "100nF"
+          },
+          {
+            "ref": "C4",
+            "value": "10uF 25V"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "U6",
+      "value": "SN65HVD72DR",
+      "type": "ic",
+      "lib_id": "LoRa_Modbus_Node:SN65HVD72DR",
+      "mpn": "SN65HVD72DR",
+      "description": "",
+      "datasheet": "https://lcsc.com/product-detail/RS-485-RS-422_TI_SN65HVD72DR_SN65HVD72DR_C48125.html",
+      "function": "RS-485 transceiver",
+      "total_pins": 8,
+      "unconnected_pins": 0,
+      "pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "RO",
+          "pin_type": "unspecified",
+          "net": "RS485_RX",
+          "connected_to": [
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "7",
+              "pin_name": "Pin_7"
+            }
+          ]
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "~{RE}",
+          "pin_type": "unspecified",
+          "net": "RS485_DE",
+          "connected_to": [
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "8",
+              "pin_name": "Pin_8"
+            }
+          ]
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "DE",
+          "pin_type": "unspecified",
+          "net": "RS485_DE",
+          "connected_to": [
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "8",
+              "pin_name": "Pin_8"
+            }
+          ]
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "DI",
+          "pin_type": "unspecified",
+          "net": "RS485_TX",
+          "connected_to": [
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "6",
+              "pin_name": "Pin_6"
+            }
+          ]
+        },
+        {
+          "pin_number": "5",
+          "pin_name": "GND",
+          "pin_type": "unspecified",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "V-"
+            },
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "3",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "3"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "Pin_3"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "Pin_4"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        },
+        {
+          "pin_number": "6",
+          "pin_name": "A",
+          "pin_type": "unspecified",
+          "net": "RS485_A",
+          "connected_to": [
+            {
+              "ref": "R12",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP32",
+              "value": "RS485_A",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "R18",
+              "value": "120",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "1",
+              "pin_name": "A1"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        },
+        {
+          "pin_number": "7",
+          "pin_name": "B",
+          "pin_type": "unspecified",
+          "net": "RS485_B",
+          "connected_to": [
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP33",
+              "value": "RS485_B",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "JP3",
+              "value": "TERM 120R",
+              "type": "jumper",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "2",
+              "pin_name": "A1"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ]
+        },
+        {
+          "pin_number": "8",
+          "pin_name": "VCC",
+          "pin_type": "unspecified",
+          "net": "+3V3_SW",
+          "connected_to": [
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R12",
+              "value": "680",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "5",
+              "pin_name": "Pin_5"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [
+            {
+              "ref": "C21",
+              "value": "100nF"
+            }
+          ]
+        }
+      ],
+      "power_pins": [
+        {
+          "pin_number": "5",
+          "pin_name": "GND",
+          "pin_type": "unspecified",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "V-"
+            },
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "3",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "3"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "Pin_3"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "Pin_4"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        },
+        {
+          "pin_number": "8",
+          "pin_name": "VCC",
+          "pin_type": "unspecified",
+          "net": "+3V3_SW",
+          "connected_to": [
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R12",
+              "value": "680",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "5",
+              "pin_name": "Pin_5"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [
+            {
+              "ref": "C21",
+              "value": "100nF"
+            }
+          ]
+        }
+      ],
+      "signal_pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "RO",
+          "pin_type": "unspecified",
+          "net": "RS485_RX",
+          "connected_to": [
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "7",
+              "pin_name": "Pin_7"
+            }
+          ]
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "~{RE}",
+          "pin_type": "unspecified",
+          "net": "RS485_DE",
+          "connected_to": [
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "8",
+              "pin_name": "Pin_8"
+            }
+          ]
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "DE",
+          "pin_type": "unspecified",
+          "net": "RS485_DE",
+          "connected_to": [
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "8",
+              "pin_name": "Pin_8"
+            }
+          ]
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "DI",
+          "pin_type": "unspecified",
+          "net": "RS485_TX",
+          "connected_to": [
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "6",
+              "pin_name": "Pin_6"
+            }
+          ]
+        },
+        {
+          "pin_number": "6",
+          "pin_name": "A",
+          "pin_type": "unspecified",
+          "net": "RS485_A",
+          "connected_to": [
+            {
+              "ref": "R12",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP32",
+              "value": "RS485_A",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "R18",
+              "value": "120",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "1",
+              "pin_name": "A1"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        },
+        {
+          "pin_number": "7",
+          "pin_name": "B",
+          "pin_type": "unspecified",
+          "net": "RS485_B",
+          "connected_to": [
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP33",
+              "value": "RS485_B",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "JP3",
+              "value": "TERM 120R",
+              "type": "jumper",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "2",
+              "pin_name": "A1"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "2",
+              "pin_name": "2"
+            }
+          ]
+        }
+      ],
+      "decoupling_caps_by_rail": {
+        "+3V3_SW": [
+          {
+            "ref": "C21",
+            "value": "100nF"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "J4",
+      "value": "RS-485 A/B/COM/SHLD",
+      "type": "connector",
+      "lib_id": "LoRa_Modbus_Node:1715747",
+      "mpn": "1715747",
+      "description": "",
+      "datasheet": "https://www.lcsc.com/datasheet/C5443561.pdf",
+      "function": "",
+      "total_pins": 4,
+      "unconnected_pins": 0,
+      "pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "unspecified",
+          "net": "RS485_A",
+          "connected_to": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "6",
+              "pin_name": "A"
+            },
+            {
+              "ref": "R12",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP32",
+              "value": "RS485_A",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "R18",
+              "value": "120",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "1",
+              "pin_name": "A1"
+            }
+          ]
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "2",
+          "pin_type": "unspecified",
+          "net": "RS485_B",
+          "connected_to": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "7",
+              "pin_name": "B"
+            },
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP33",
+              "value": "RS485_B",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "JP3",
+              "value": "TERM 120R",
+              "type": "jumper",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "2",
+              "pin_name": "A1"
+            }
+          ]
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "3",
+          "pin_type": "unspecified",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "V-"
+            },
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "5",
+              "pin_name": "GND"
+            },
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "3",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "Pin_3"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "Pin_4"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "4",
+          "pin_type": "unspecified",
+          "net": "PE",
+          "connected_to": [
+            {
+              "ref": "J1",
+              "value": "AC IN L/N/PE",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "4"
+            },
+            {
+              "ref": "TP2",
+              "value": "PE",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        }
+      ],
+      "power_pins": [
+        {
+          "pin_number": "3",
+          "pin_name": "3",
+          "pin_type": "unspecified",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "V-"
+            },
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "5",
+              "pin_name": "GND"
+            },
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "3",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "Pin_3"
+            },
+            {
+              "ref": "J_B2B_A",
+              "value": "B2B_2x4_SELV",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "Pin_4"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        }
+      ],
+      "signal_pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "1",
+          "pin_type": "unspecified",
+          "net": "RS485_A",
+          "connected_to": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "6",
+              "pin_name": "A"
+            },
+            {
+              "ref": "R12",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP32",
+              "value": "RS485_A",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "R18",
+              "value": "120",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "1",
+              "pin_name": "A1"
+            }
+          ]
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "2",
+          "pin_type": "unspecified",
+          "net": "RS485_B",
+          "connected_to": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "7",
+              "pin_name": "B"
+            },
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP33",
+              "value": "RS485_B",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            },
+            {
+              "ref": "JP3",
+              "value": "TERM 120R",
+              "type": "jumper",
+              "pin": "2",
+              "pin_name": "Pin_2"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "2",
+              "pin_name": "A1"
+            }
+          ]
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "4",
+          "pin_type": "unspecified",
+          "net": "PE",
+          "connected_to": [
+            {
+              "ref": "J1",
+              "value": "AC IN L/N/PE",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "4"
+            },
+            {
+              "ref": "TP2",
+              "value": "PE",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ]
+        }
+      ],
+      "decoupling_caps_by_rail": {}
+    },
+    {
+      "reference": "J_B2B_A",
+      "value": "B2B_2x4_SELV",
+      "type": "connector",
+      "lib_id": "LoRa_Modbus_Base_gen:Conn_01x08",
+      "mpn": "",
+      "description": "",
+      "datasheet": "",
+      "function": "",
+      "total_pins": 8,
+      "unconnected_pins": 0,
+      "pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive",
+          "net": "+5V",
+          "connected_to": [
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "V+"
+            },
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP7",
+              "value": "+5V",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [
+            {
+              "ref": "C3",
+              "value": "100nF"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V"
+            }
+          ]
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive",
+          "net": "+5V",
+          "connected_to": [
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "V+"
+            },
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP7",
+              "value": "+5V",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [
+            {
+              "ref": "C3",
+              "value": "100nF"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V"
+            }
+          ]
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "V-"
+            },
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "5",
+              "pin_name": "GND"
+            },
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "3",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "3"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "Pin_4",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "V-"
+            },
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "5",
+              "pin_name": "GND"
+            },
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "3",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "3"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        },
+        {
+          "pin_number": "5",
+          "pin_name": "Pin_5",
+          "pin_type": "passive",
+          "net": "+3V3_SW",
+          "connected_to": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "8",
+              "pin_name": "VCC"
+            },
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R12",
+              "value": "680",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": "~"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [
+            {
+              "ref": "C21",
+              "value": "100nF"
+            }
+          ]
+        },
+        {
+          "pin_number": "6",
+          "pin_name": "Pin_6",
+          "pin_type": "passive",
+          "net": "RS485_TX",
+          "connected_to": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "4",
+              "pin_name": "DI"
+            }
+          ]
+        },
+        {
+          "pin_number": "7",
+          "pin_name": "Pin_7",
+          "pin_type": "passive",
+          "net": "RS485_RX",
+          "connected_to": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "1",
+              "pin_name": "RO"
+            }
+          ]
+        },
+        {
+          "pin_number": "8",
+          "pin_name": "Pin_8",
+          "pin_type": "passive",
+          "net": "RS485_DE",
+          "connected_to": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "2",
+              "pin_name": "~{RE}"
+            },
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "3",
+              "pin_name": "DE"
+            }
+          ]
+        }
+      ],
+      "power_pins": [
+        {
+          "pin_number": "1",
+          "pin_name": "Pin_1",
+          "pin_type": "passive",
+          "net": "+5V",
+          "connected_to": [
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "V+"
+            },
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP7",
+              "value": "+5V",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [
+            {
+              "ref": "C3",
+              "value": "100nF"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V"
+            }
+          ]
+        },
+        {
+          "pin_number": "2",
+          "pin_name": "Pin_2",
+          "pin_type": "passive",
+          "net": "+5V",
+          "connected_to": [
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "V+"
+            },
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "TP7",
+              "value": "+5V",
+              "type": "test_point",
+              "pin": "1",
+              "pin_name": "1"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [
+            {
+              "ref": "C3",
+              "value": "100nF"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V"
+            }
+          ]
+        },
+        {
+          "pin_number": "3",
+          "pin_name": "Pin_3",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "V-"
+            },
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "5",
+              "pin_name": "GND"
+            },
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "3",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "3"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        },
+        {
+          "pin_number": "4",
+          "pin_name": "Pin_4",
+          "pin_type": "passive",
+          "net": "GND",
+          "connected_to": [
+            {
+              "ref": "PS1",
+              "value": "IRM-05-5",
+              "type": "connector",
+              "pin": "4",
+              "pin_name": "V-"
+            },
+            {
+              "ref": "C3",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "C4",
+              "value": "10uF 25V",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "5",
+              "pin_name": "GND"
+            },
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R13",
+              "value": "680",
+              "type": "resistor",
+              "pin": "2",
+              "pin_name": "~"
+            },
+            {
+              "ref": "D7",
+              "value": "PSM712",
+              "type": "diode",
+              "pin": "3",
+              "pin_name": "K"
+            },
+            {
+              "ref": "J4",
+              "value": "RS-485 A/B/COM/SHLD",
+              "type": "connector",
+              "pin": "3",
+              "pin_name": "3"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [],
+          "note": "Ground net \u2014 decoupling caps listed on VCC/VDD pins"
+        },
+        {
+          "pin_number": "5",
+          "pin_name": "Pin_5",
+          "pin_type": "passive",
+          "net": "+3V3_SW",
+          "connected_to": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "8",
+              "pin_name": "VCC"
+            },
+            {
+              "ref": "C21",
+              "value": "100nF",
+              "type": "capacitor",
+              "pin": "1",
+              "pin_name": "~"
+            },
+            {
+              "ref": "R12",
+              "value": "680",
+              "type": "resistor",
+              "pin": "1",
+              "pin_name": "~"
+            }
+          ],
+          "has_decoupling_cap": true,
+          "decoupling_caps": [
+            {
+              "ref": "C21",
+              "value": "100nF"
+            }
+          ]
+        }
+      ],
+      "signal_pins": [
+        {
+          "pin_number": "6",
+          "pin_name": "Pin_6",
+          "pin_type": "passive",
+          "net": "RS485_TX",
+          "connected_to": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "4",
+              "pin_name": "DI"
+            }
+          ]
+        },
+        {
+          "pin_number": "7",
+          "pin_name": "Pin_7",
+          "pin_type": "passive",
+          "net": "RS485_RX",
+          "connected_to": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "1",
+              "pin_name": "RO"
+            }
+          ]
+        },
+        {
+          "pin_number": "8",
+          "pin_name": "Pin_8",
+          "pin_type": "passive",
+          "net": "RS485_DE",
+          "connected_to": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "2",
+              "pin_name": "~{RE}"
+            },
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "type": "ic",
+              "pin": "3",
+              "pin_name": "DE"
+            }
+          ]
+        }
+      ],
+      "decoupling_caps_by_rail": {
+        "+5V": [
+          {
+            "ref": "C3",
+            "value": "100nF"
+          },
+          {
+            "ref": "C4",
+            "value": "10uF 25V"
+          }
+        ],
+        "+3V3_SW": [
+          {
+            "ref": "C21",
+            "value": "100nF"
+          }
+        ]
+      }
+    }
+  ],
+  "transistor_pin_analysis": [],
+  "design_analysis": {
+    "net_classification": {
+      "AC_L_IN": "signal",
+      "AC_N": "signal",
+      "__unnamed_0": "signal",
+      "PE": "power",
+      "AC_L": "signal",
+      "+5V": "power",
+      "GND": "ground",
+      "RS485_RX": "data",
+      "RS485_DE": "signal",
+      "RS485_TX": "data",
+      "RS485_A": "signal",
+      "RS485_B": "signal",
+      "+3V3_SW": "power",
+      "RS485_TERM": "signal"
+    },
+    "power_domains": {
+      "ic_power_rails": {
+        "U6": {
+          "value": "SN65HVD72DR",
+          "power_rails": [
+            "+3V3_SW"
+          ],
+          "io_rails": null
+        }
+      },
+      "domain_groups": {
+        "+3V3_SW": [
+          "U6"
+        ]
+      }
+    },
+    "cross_domain_signals": [],
+    "bus_analysis": {
+      "i2c": [],
+      "spi": [],
+      "uart": [
+        {
+          "net": "RS485_RX",
+          "devices": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "lib_id": "LoRa_Modbus_Node:SN65HVD72DR"
+            }
+          ],
+          "pin_count": 2
+        },
+        {
+          "net": "RS485_TX",
+          "devices": [
+            {
+              "ref": "U6",
+              "value": "SN65HVD72DR",
+              "lib_id": "LoRa_Modbus_Node:SN65HVD72DR"
+            }
+          ],
+          "pin_count": 2
+        }
+      ],
+      "can": [],
+      "rs485": [
+        {
+          "transceiver": "U6",
+          "value": "SN65HVD72DR",
+          "a_net": "RS485_A",
+          "b_net": "RS485_B",
+          "di_net": "RS485_TX",
+          "ro_net": "RS485_RX",
+          "de_net": "RS485_DE",
+          "re_net": "RS485_DE"
+        }
+      ]
+    },
+    "differential_pairs": [],
+    "erc_warnings": [
+      {
+        "type": "pin_to_pin",
+        "net": "AC_L_IN",
+        "severity": "warning",
+        "message": "Net 'AC_L_IN' connects conflicting pin types (1 pin(s))",
+        "pairs": [
+          {
+            "pins": [
+              "J1.1",
+              "F1.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "passive"
+            ],
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "type": "pin_to_pin",
+        "net": "AC_N",
+        "severity": "warning",
+        "message": "Net 'AC_N' connects conflicting pin types (2 pin(s))",
+        "pairs": [
+          {
+            "pins": [
+              "J1.2",
+              "RV1.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "unspecified"
+            ],
+            "severity": "warning"
+          },
+          {
+            "pins": [
+              "PS1.2",
+              "RV1.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "unspecified"
+            ],
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "type": "pin_to_pin",
+        "net": "PE",
+        "severity": "warning",
+        "message": "Net 'PE' connects conflicting pin types (2 pin(s))",
+        "pairs": [
+          {
+            "pins": [
+              "J1.4",
+              "#PWR005.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "power_in"
+            ],
+            "severity": "warning"
+          },
+          {
+            "pins": [
+              "J4.4",
+              "#PWR022.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "power_in"
+            ],
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "type": "pin_to_pin",
+        "net": "AC_L",
+        "severity": "warning",
+        "message": "Net 'AC_L' connects conflicting pin types (2 pin(s))",
+        "pairs": [
+          {
+            "pins": [
+              "PS1.1",
+              "RV1.2"
+            ],
+            "pin_types": [
+              "unspecified",
+              "unspecified"
+            ],
+            "severity": "warning"
+          },
+          {
+            "pins": [
+              "RV1.2",
+              "F1.2"
+            ],
+            "pin_types": [
+              "unspecified",
+              "passive"
+            ],
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "type": "pin_to_pin",
+        "net": "+5V",
+        "severity": "warning",
+        "message": "Net '+5V' connects conflicting pin types (1 pin(s))",
+        "pairs": [
+          {
+            "pins": [
+              "PS1.3",
+              "C3.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "passive"
+            ],
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "type": "pin_to_pin",
+        "net": "GND",
+        "severity": "warning",
+        "message": "Net 'GND' connects conflicting pin types (4 pin(s))",
+        "pairs": [
+          {
+            "pins": [
+              "D7.3",
+              "#PWR020.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "power_in"
+            ],
+            "severity": "warning"
+          },
+          {
+            "pins": [
+              "J4.3",
+              "#PWR021.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "power_in"
+            ],
+            "severity": "warning"
+          },
+          {
+            "pins": [
+              "PS1.4",
+              "#PWR007.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "power_in"
+            ],
+            "severity": "warning"
+          },
+          {
+            "pins": [
+              "U6.5",
+              "#PWR016.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "power_in"
+            ],
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "type": "pin_to_pin",
+        "net": "RS485_RX",
+        "severity": "warning",
+        "message": "Net 'RS485_RX' connects conflicting pin types (1 pin(s))",
+        "pairs": [
+          {
+            "pins": [
+              "U6.1",
+              "J_B2B_A.7"
+            ],
+            "pin_types": [
+              "unspecified",
+              "passive"
+            ],
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "type": "pin_to_pin",
+        "net": "RS485_DE",
+        "severity": "warning",
+        "message": "Net 'RS485_DE' connects conflicting pin types (2 pin(s))",
+        "pairs": [
+          {
+            "pins": [
+              "U6.2",
+              "U6.3"
+            ],
+            "pin_types": [
+              "unspecified",
+              "unspecified"
+            ],
+            "severity": "warning"
+          },
+          {
+            "pins": [
+              "U6.3",
+              "J_B2B_A.8"
+            ],
+            "pin_types": [
+              "unspecified",
+              "passive"
+            ],
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "type": "pin_to_pin",
+        "net": "RS485_TX",
+        "severity": "warning",
+        "message": "Net 'RS485_TX' connects conflicting pin types (1 pin(s))",
+        "pairs": [
+          {
+            "pins": [
+              "U6.4",
+              "J_B2B_A.6"
+            ],
+            "pin_types": [
+              "unspecified",
+              "passive"
+            ],
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "type": "pin_to_pin",
+        "net": "RS485_A",
+        "severity": "warning",
+        "message": "Net 'RS485_A' connects conflicting pin types (3 pin(s))",
+        "pairs": [
+          {
+            "pins": [
+              "D7.1",
+              "R18.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "passive"
+            ],
+            "severity": "warning"
+          },
+          {
+            "pins": [
+              "J4.1",
+              "R18.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "passive"
+            ],
+            "severity": "warning"
+          },
+          {
+            "pins": [
+              "U6.6",
+              "R12.2"
+            ],
+            "pin_types": [
+              "unspecified",
+              "passive"
+            ],
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "type": "pin_to_pin",
+        "net": "RS485_B",
+        "severity": "warning",
+        "message": "Net 'RS485_B' connects conflicting pin types (3 pin(s))",
+        "pairs": [
+          {
+            "pins": [
+              "D7.2",
+              "JP3.2"
+            ],
+            "pin_types": [
+              "unspecified",
+              "passive"
+            ],
+            "severity": "warning"
+          },
+          {
+            "pins": [
+              "J4.2",
+              "JP3.2"
+            ],
+            "pin_types": [
+              "unspecified",
+              "passive"
+            ],
+            "severity": "warning"
+          },
+          {
+            "pins": [
+              "U6.7",
+              "R13.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "passive"
+            ],
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "type": "pin_to_pin",
+        "net": "+3V3_SW",
+        "severity": "warning",
+        "message": "Net '+3V3_SW' connects conflicting pin types (1 pin(s))",
+        "pairs": [
+          {
+            "pins": [
+              "U6.8",
+              "C21.1"
+            ],
+            "pin_types": [
+              "unspecified",
+              "passive"
+            ],
+            "severity": "warning"
+          }
+        ]
+      }
+    ],
+    "passive_warnings": []
+  },
+  "connectivity_issues": {
+    "unconnected_pins": [],
+    "single_pin_nets": [],
+    "single_pin_net_findings": [],
+    "multi_driver_nets": [],
+    "power_net_summary": {
+      "PE": {
+        "pin_count": 3,
+        "components": [
+          "J1",
+          "J4",
+          "TP2"
+        ]
+      },
+      "+5V": {
+        "pin_count": 6,
+        "components": [
+          "C3",
+          "C4",
+          "J_B2B_A",
+          "PS1",
+          "TP7"
+        ]
+      },
+      "GND": {
+        "pin_count": 10,
+        "components": [
+          "C21",
+          "C3",
+          "C4",
+          "D7",
+          "J4",
+          "J_B2B_A",
+          "PS1",
+          "R13",
+          "U6"
+        ]
+      },
+      "+3V3_SW": {
+        "pin_count": 4,
+        "components": [
+          "C21",
+          "J_B2B_A",
+          "R12",
+          "U6"
+        ]
+      }
+    }
+  },
+  "labels": [
+    {
+      "name": "RS485_TERM",
+      "type": "label",
+      "x": 297.18,
+      "y": 74.93,
+      "angle": 180.0,
+      "_sheet": 0
+    },
+    {
+      "name": "AC_L_IN",
+      "type": "label",
+      "x": 36.83,
+      "y": 49.53,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "AC_L",
+      "type": "label",
+      "x": 62.23,
+      "y": 49.53,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "AC_N",
+      "type": "label",
+      "x": 36.83,
+      "y": 52.07,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "RS485_A",
+      "type": "label",
+      "x": 254.0,
+      "y": 59.69,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "RS485_B",
+      "type": "label",
+      "x": 251.46,
+      "y": 62.23,
+      "angle": 0.0,
+      "_sheet": 0
+    },
+    {
+      "name": "RS485_RX",
+      "type": "global_label",
+      "x": 220.98,
+      "y": 64.77,
+      "angle": 180.0,
+      "shape": "bidirectional",
+      "_sheet": 0
+    },
+    {
+      "name": "RS485_DE",
+      "type": "global_label",
+      "x": 220.98,
+      "y": 62.23,
+      "angle": 180.0,
+      "shape": "bidirectional",
+      "_sheet": 0
+    },
+    {
+      "name": "RS485_TX",
+      "type": "global_label",
+      "x": 220.98,
+      "y": 57.15,
+      "angle": 180.0,
+      "shape": "bidirectional",
+      "_sheet": 0
+    },
+    {
+      "name": "RS485_TX",
+      "type": "global_label",
+      "x": 53.34,
+      "y": 185.42,
+      "angle": 180.0,
+      "shape": "bidirectional",
+      "_sheet": 0
+    },
+    {
+      "name": "RS485_RX",
+      "type": "global_label",
+      "x": 53.34,
+      "y": 187.96,
+      "angle": 180.0,
+      "shape": "bidirectional",
+      "_sheet": 0
+    },
+    {
+      "name": "RS485_DE",
+      "type": "global_label",
+      "x": 53.34,
+      "y": 190.5,
+      "angle": 180.0,
+      "shape": "bidirectional",
+      "_sheet": 0
+    }
+  ],
+  "no_connects": [
+    {
+      "x": 31.75,
+      "y": 54.61,
+      "_sheet": 0
+    }
+  ],
+  "power_symbols": [
+    {
+      "net_name": "PWR_FLAG",
+      "x": 134.62,
+      "y": 91.44,
+      "lib_id": "LoRa_Modbus_Base_gen:PWR_FLAG",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "PWR_FLAG",
+      "x": 149.86,
+      "y": 91.44,
+      "lib_id": "LoRa_Modbus_Base_gen:PWR_FLAG",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "PWR_FLAG",
+      "x": 50.8,
+      "y": 88.9,
+      "lib_id": "LoRa_Modbus_Base_gen:PWR_FLAG",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "PWR_FLAG",
+      "x": 121.92,
+      "y": 182.88,
+      "lib_id": "LoRa_Modbus_Base_gen:PWR_FLAG",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "PE",
+      "x": 36.83,
+      "y": 57.15,
+      "lib_id": "LoRa_Modbus_Base_gen:PE",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "+5V",
+      "x": 125.73,
+      "y": 52.07,
+      "lib_id": "LoRa_Modbus_Base_gen:+5V",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "GND",
+      "x": 125.73,
+      "y": 49.53,
+      "lib_id": "LoRa_Modbus_Base_gen:GND",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "GND",
+      "x": 132.08,
+      "y": 55.88,
+      "lib_id": "LoRa_Modbus_Base_gen:GND",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "GND",
+      "x": 132.08,
+      "y": 66.04,
+      "lib_id": "LoRa_Modbus_Base_gen:GND",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "+5V",
+      "x": 157.48,
+      "y": 71.12,
+      "lib_id": "LoRa_Modbus_Base_gen:+5V",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "PE",
+      "x": 27.94,
+      "y": 86.36,
+      "lib_id": "LoRa_Modbus_Base_gen:PE",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "+5V",
+      "x": 129.54,
+      "y": 91.44,
+      "lib_id": "LoRa_Modbus_Base_gen:+5V",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "GND",
+      "x": 144.78,
+      "y": 91.44,
+      "lib_id": "LoRa_Modbus_Base_gen:GND",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "PE",
+      "x": 45.72,
+      "y": 88.9,
+      "lib_id": "LoRa_Modbus_Base_gen:PE",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "+3V3_SW",
+      "x": 251.46,
+      "y": 64.77,
+      "lib_id": "LoRa_Modbus_Base_gen:+3V3_SW",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "GND",
+      "x": 251.46,
+      "y": 57.15,
+      "lib_id": "LoRa_Modbus_Base_gen:GND",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "GND",
+      "x": 257.81,
+      "y": 68.58,
+      "lib_id": "LoRa_Modbus_Base_gen:GND",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "+3V3_SW",
+      "x": 271.78,
+      "y": 44.45,
+      "lib_id": "LoRa_Modbus_Base_gen:+3V3_SW",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "GND",
+      "x": 271.78,
+      "y": 97.79,
+      "lib_id": "LoRa_Modbus_Base_gen:GND",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "GND",
+      "x": 336.55,
+      "y": 71.12,
+      "lib_id": "LoRa_Modbus_Base_gen:GND",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "GND",
+      "x": 354.33,
+      "y": 64.77,
+      "lib_id": "LoRa_Modbus_Base_gen:GND",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "PE",
+      "x": 354.33,
+      "y": 67.31,
+      "lib_id": "LoRa_Modbus_Base_gen:PE",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "+5V",
+      "x": 53.34,
+      "y": 172.72,
+      "lib_id": "LoRa_Modbus_Base_gen:+5V",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "GND",
+      "x": 53.34,
+      "y": 177.8,
+      "lib_id": "LoRa_Modbus_Base_gen:GND",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "+3V3_SW",
+      "x": 53.34,
+      "y": 182.88,
+      "lib_id": "LoRa_Modbus_Base_gen:+3V3_SW",
+      "_sheet": 0,
+      "_power_scope": "global"
+    },
+    {
+      "net_name": "+3V3_SW",
+      "x": 116.84,
+      "y": 182.88,
+      "lib_id": "LoRa_Modbus_Base_gen:+3V3_SW",
+      "_sheet": 0,
+      "_power_scope": "global"
+    }
+  ],
+  "annotation_issues": {},
+  "label_shape_warnings": [],
+  "pwr_flag_warnings": [],
+  "footprint_filter_warnings": [],
+  "sourcing_audit": {
+    "total_bom_components": 15,
+    "mpn_coverage": "14/15",
+    "missing_mpn": [
+      "J_B2B_A"
+    ],
+    "missing_digikey": [
+      "C21",
+      "C3",
+      "C4",
+      "D7",
+      "F1",
+      "J1",
+      "J4",
+      "JP3",
+      "J_B2B_A",
+      "PS1",
+      "R12",
+      "R13",
+      "R18",
+      "RV1",
+      "U6"
+    ],
+    "missing_lcsc": [
+      "J_B2B_A"
+    ],
+    "mpn_percent": 93.3
+  },
+  "ground_domains": {
+    "ground_nets": {
+      "GND": {
+        "domain": "signal",
+        "connections": 10,
+        "components": [
+          "C21",
+          "C3",
+          "C4",
+          "D7",
+          "J4",
+          "J_B2B_A",
+          "PS1",
+          "R13",
+          "U6"
+        ]
+      }
+    },
+    "multiple_domains": false
+  },
+  "bus_topology": {
+    "bus_wire_count": 0,
+    "bus_entry_count": 0,
+    "unresolved": []
+  },
+  "wire_geometry": {
+    "total_wires": 95,
+    "total_length_mm": 659.1,
+    "avg_length_mm": 6.9
+  },
+  "simulation_readiness": {
+    "total_components": 15,
+    "likely_simulatable": 8,
+    "needs_model": 7,
+    "components_without_model": [
+      "F1",
+      "J1",
+      "J4",
+      "J_B2B_A",
+      "PS1",
+      "RV1",
+      "U6"
+    ],
+    "simulatable_percent": 53.3
+  },
+  "property_issues": {},
+  "placement_analysis": {
+    "bounding_box": {
+      "x_min": 27.9,
+      "y_min": 49.5,
+      "x_max": 363.2,
+      "y_max": 198.1,
+      "width_mm": 335.3,
+      "height_mm": 148.6
+    },
+    "clusters": [
+      {
+        "region": "row0_col0",
+        "component_count": 4,
+        "types": {
+          "connector": 1,
+          "fuse": 1,
+          "varistor": 1,
+          "test_point": 1
+        },
+        "references": [
+          "F1",
+          "J1",
+          "RV1",
+          "TP2"
+        ]
+      },
+      {
+        "region": "row0_col1",
+        "component_count": 4,
+        "types": {
+          "connector": 1,
+          "capacitor": 2,
+          "test_point": 1
+        },
+        "references": [
+          "C3",
+          "C4",
+          "PS1",
+          "TP7"
+        ]
+      },
+      {
+        "region": "row0_col2",
+        "component_count": 3,
+        "types": {
+          "ic": 1,
+          "capacitor": 1,
+          "resistor": 1
+        },
+        "references": [
+          "C21",
+          "R12",
+          "U6"
+        ]
+      },
+      {
+        "region": "row0_col3",
+        "component_count": 6,
+        "types": {
+          "test_point": 2,
+          "resistor": 1,
+          "jumper": 1,
+          "diode": 1,
+          "connector": 1
+        },
+        "references": [
+          "D7",
+          "J4",
+          "JP3",
+          "R18",
+          "TP32",
+          "TP33"
+        ]
+      },
+      {
+        "region": "row1_col2",
+        "component_count": 1,
+        "types": {
+          "resistor": 1
+        },
+        "references": [
+          "R13"
+        ]
+      },
+      {
+        "region": "row3_col0",
+        "component_count": 1,
+        "types": {
+          "connector": 1
+        },
+        "references": [
+          "J_B2B_A"
+        ]
+      },
+      {
+        "region": "row3_col1",
+        "component_count": 2,
+        "types": {
+          "mounting_hole": 1,
+          "fiducial": 1
+        },
+        "references": [
+          "FID1",
+          "H1"
+        ]
+      },
+      {
+        "region": "row3_col2",
+        "component_count": 4,
+        "types": {
+          "mounting_hole": 2,
+          "fiducial": 2
+        },
+        "references": [
+          "FID2",
+          "FID3",
+          "H2",
+          "H3"
+        ]
+      },
+      {
+        "region": "row3_col3",
+        "component_count": 1,
+        "types": {
+          "mounting_hole": 1
+        },
+        "references": [
+          "H4"
+        ]
+      }
+    ],
+    "grid_size": "4x4"
+  },
+  "hierarchical_labels": {
+    "hierarchical_label_count": 0,
+    "global_label_count": 6
+  },
+  "rail_voltages": {
+    "+5V": 5.0,
+    "GND": 0,
+    "+3V3_SW": 3.3
+  },
+  "power_sequencing_validation": {
+    "power_tree": [],
+    "provenance": {
+      "evidence": "pseq_enable_chain",
+      "confidence": "heuristic",
+      "claimed_components": [],
+      "excluded_by": [],
+      "suppressed_candidates": []
+    }
+  },
+  "text_annotations": [
+    {
+      "type": "text",
+      "text": "AC INPUT & PROTECTION  (230 VAC - HAZARDOUS)",
+      "x": 13.97,
+      "y": 16.51,
+      "angle": 0.0
+    },
+    {
+      "type": "text",
+      "text": "RS-485 MODBUS RTU  (NON-ISOLATED, SELV)",
+      "x": 194.31,
+      "y": 16.51,
+      "angle": 0.0
+    },
+    {
+      "type": "text",
+      "text": "MEZZANINE STACK INTERCONNECT (28mm SELV) & MECHANICAL",
+      "x": 13.97,
+      "y": 138.43,
+      "angle": 0.0
+    },
+    {
+      "type": "text",
+      "text": "Reinforced 230 VAC -> SELV barrier: >= 6.4 mm creepage + 2.0 mm milled\nEdge.Cuts slot at x=21.5 mm. J1.3 is NC creepage gap; AK-DR-103 Slot 5 empty.\nPE bonds only J1.4 <-> J4.4 (RS-485 shield). Board A: 46x83 mm, 2L, top SMT.",
+      "x": 17.78,
+      "y": 106.68,
+      "angle": 0.0
+    },
+    {
+      "type": "text",
+      "text": "Fit JP3 ('120R') at bus end only. J4 sits in AK-DR-103 Slots 6-9.\n+3V3_SW and RS485 TX/RX/DE cross to Mezzanine via J_B2B_A.",
+      "x": 200.66,
+      "y": 111.76,
+      "angle": 0.0
+    },
+    {
+      "type": "text",
+      "text": "J_B2B_A Pinout (2x4 2.54 mm, 28 mm stack height, 100% SELV):\n  1-2: +5V (from PS1 to Mezzanine Buck) | 3-4: GND | 5: +3V3_SW (from Mezzanine LSW to U6)\n  6: RS485_TX (DI) | 7: RS485_RX (RO) | 8: RS485_DE (DE/~RE)\nH1-H4 bolt Base into 4x M3 brass heat-set inserts in 3D-printed base; H1-H3 carry 28mm Nylon standoffs.",
+      "x": 17.78,
+      "y": 223.52,
+      "angle": 0.0
+    }
+  ],
+  "pdn_impedance": {
+    "rails": {
+      "+5V": {
+        "capacitors": [
+          {
+            "ref": "C3",
+            "value": "100nF",
+            "farads": 1.0000000000000001e-07,
+            "package": "0603",
+            "esr_ohm": 0.3162,
+            "esl_nH": 0.7,
+            "srf_hz": 19022654,
+            "srf_formatted": "19.02 MHz",
+            "type": "MLCC"
+          },
+          {
+            "ref": "C4",
+            "value": "10uF 25V",
+            "farads": 9.999999999999999e-06,
+            "package": "0603",
+            "esr_ohm": 0.0316,
+            "esl_nH": 0.7,
+            "srf_hz": 1902265,
+            "srf_formatted": "1.90 MHz",
+            "type": "MLCC"
+          }
+        ],
+        "cap_count": 2,
+        "total_capacitance_uF": 10.1,
+        "impedance_profile": [
+          {
+            "freq_hz": 1000,
+            "freq_formatted": "1.00 kHz",
+            "impedance_ohm": 15.757942
+          },
+          {
+            "freq_hz": 1259,
+            "freq_formatted": "1.26 kHz",
+            "impedance_ohm": 12.516991
+          },
+          {
+            "freq_hz": 1585,
+            "freq_formatted": "1.58 kHz",
+            "impedance_ohm": 9.942615
+          },
+          {
+            "freq_hz": 1995,
+            "freq_formatted": "2.00 kHz",
+            "impedance_ohm": 7.897719
+          },
+          {
+            "freq_hz": 2512,
+            "freq_formatted": "2.51 kHz",
+            "impedance_ohm": 6.273406
+          },
+          {
+            "freq_hz": 3162,
+            "freq_formatted": "3.16 kHz",
+            "impedance_ohm": 4.983175
+          },
+          {
+            "freq_hz": 3981,
+            "freq_formatted": "3.98 kHz",
+            "impedance_ohm": 3.958316
+          },
+          {
+            "freq_hz": 5012,
+            "freq_formatted": "5.01 kHz",
+            "impedance_ohm": 3.144251
+          },
+          {
+            "freq_hz": 6310,
+            "freq_formatted": "6.31 kHz",
+            "impedance_ohm": 2.49763
+          },
+          {
+            "freq_hz": 7943,
+            "freq_formatted": "7.94 kHz",
+            "impedance_ohm": 1.984016
+          },
+          {
+            "freq_hz": 10000,
+            "freq_formatted": "10.00 kHz",
+            "impedance_ohm": 1.576058
+          },
+          {
+            "freq_hz": 12589,
+            "freq_formatted": "12.59 kHz",
+            "impedance_ohm": 1.252032
+          },
+          {
+            "freq_hz": 15849,
+            "freq_formatted": "15.85 kHz",
+            "impedance_ohm": 0.99468
+          },
+          {
+            "freq_hz": 19953,
+            "freq_formatted": "19.95 kHz",
+            "impedance_ohm": 0.790299
+          },
+          {
+            "freq_hz": 25119,
+            "freq_formatted": "25.12 kHz",
+            "impedance_ohm": 0.628004
+          },
+          {
+            "freq_hz": 31623,
+            "freq_formatted": "31.62 kHz",
+            "impedance_ohm": 0.499152
+          },
+          {
+            "freq_hz": 39811,
+            "freq_formatted": "39.81 kHz",
+            "impedance_ohm": 0.396882
+          },
+          {
+            "freq_hz": 50119,
+            "freq_formatted": "50.12 kHz",
+            "impedance_ohm": 0.315747
+          },
+          {
+            "freq_hz": 63096,
+            "freq_formatted": "63.10 kHz",
+            "impedance_ohm": 0.251425
+          },
+          {
+            "freq_hz": 79433,
+            "freq_formatted": "79.43 kHz",
+            "impedance_ohm": 0.20049
+          },
+          {
+            "freq_hz": 100000,
+            "freq_formatted": "100.00 kHz",
+            "impedance_ohm": 0.160226
+          },
+          {
+            "freq_hz": 125893,
+            "freq_formatted": "125.89 kHz",
+            "impedance_ohm": 0.128487
+          },
+          {
+            "freq_hz": 158489,
+            "freq_formatted": "158.49 kHz",
+            "impedance_ohm": 0.103572
+          },
+          {
+            "freq_hz": 199526,
+            "freq_formatted": "199.53 kHz",
+            "impedance_ohm": 0.084138
+          },
+          {
+            "freq_hz": 251189,
+            "freq_formatted": "251.19 kHz",
+            "impedance_ohm": 0.069121
+          },
+          {
+            "freq_hz": 316228,
+            "freq_formatted": "316.23 kHz",
+            "impedance_ohm": 0.057672
+          },
+          {
+            "freq_hz": 398107,
+            "freq_formatted": "398.11 kHz",
+            "impedance_ohm": 0.049098
+          },
+          {
+            "freq_hz": 501187,
+            "freq_formatted": "501.19 kHz",
+            "impedance_ohm": 0.042826
+          },
+          {
+            "freq_hz": 630957,
+            "freq_formatted": "630.96 kHz",
+            "impedance_ohm": 0.038364
+          },
+          {
+            "freq_hz": 794328,
+            "freq_formatted": "794.33 kHz",
+            "impedance_ohm": 0.035294
+          },
+          {
+            "freq_hz": 1000000,
+            "freq_formatted": "1.00 MHz",
+            "impedance_ohm": 0.033269
+          },
+          {
+            "freq_hz": 1258925,
+            "freq_formatted": "1.26 MHz",
+            "impedance_ohm": 0.032021
+          },
+          {
+            "freq_hz": 1584893,
+            "freq_formatted": "1.58 MHz",
+            "impedance_ohm": 0.031363
+          },
+          {
+            "freq_hz": 1995262,
+            "freq_formatted": "2.00 MHz",
+            "impedance_ohm": 0.031187
+          },
+          {
+            "freq_hz": 2511886,
+            "freq_formatted": "2.51 MHz",
+            "impedance_ohm": 0.031465
+          },
+          {
+            "freq_hz": 3162278,
+            "freq_formatted": "3.16 MHz",
+            "impedance_ohm": 0.03224
+          },
+          {
+            "freq_hz": 3981072,
+            "freq_formatted": "3.98 MHz",
+            "impedance_ohm": 0.033635
+          },
+          {
+            "freq_hz": 5011872,
+            "freq_formatted": "5.01 MHz",
+            "impedance_ohm": 0.035843
+          },
+          {
+            "freq_hz": 6309573,
+            "freq_formatted": "6.31 MHz",
+            "impedance_ohm": 0.039119
+          },
+          {
+            "freq_hz": 7943282,
+            "freq_formatted": "7.94 MHz",
+            "impedance_ohm": 0.043762
+          },
+          {
+            "freq_hz": 10000000,
+            "freq_formatted": "10.00 MHz",
+            "impedance_ohm": 0.050074
+          },
+          {
+            "freq_hz": 12589254,
+            "freq_formatted": "12.59 MHz",
+            "impedance_ohm": 0.058316
+          },
+          {
+            "freq_hz": 15848932,
+            "freq_formatted": "15.85 MHz",
+            "impedance_ohm": 0.068666
+          },
+          {
+            "freq_hz": 19952623,
+            "freq_formatted": "19.95 MHz",
+            "impedance_ohm": 0.081172
+          },
+          {
+            "freq_hz": 25118864,
+            "freq_formatted": "25.12 MHz",
+            "impedance_ohm": 0.095762
+          },
+          {
+            "freq_hz": 31622777,
+            "freq_formatted": "31.62 MHz",
+            "impedance_ohm": 0.112347
+          },
+          {
+            "freq_hz": 39810717,
+            "freq_formatted": "39.81 MHz",
+            "impedance_ohm": 0.131062
+          },
+          {
+            "freq_hz": 50118723,
+            "freq_formatted": "50.12 MHz",
+            "impedance_ohm": 0.152555
+          },
+          {
+            "freq_hz": 63095734,
+            "freq_formatted": "63.10 MHz",
+            "impedance_ohm": 0.178172
+          },
+          {
+            "freq_hz": 79432823,
+            "freq_formatted": "79.43 MHz",
+            "impedance_ohm": 0.209935
+          },
+          {
+            "freq_hz": 100000000,
+            "freq_formatted": "100.00 MHz",
+            "impedance_ohm": 0.250398
+          },
+          {
+            "freq_hz": 125892541,
+            "freq_formatted": "125.89 MHz",
+            "impedance_ohm": 0.302536
+          },
+          {
+            "freq_hz": 158489319,
+            "freq_formatted": "158.49 MHz",
+            "impedance_ohm": 0.369762
+          },
+          {
+            "freq_hz": 199526231,
+            "freq_formatted": "199.53 MHz",
+            "impedance_ohm": 0.456088
+          },
+          {
+            "freq_hz": 251188643,
+            "freq_formatted": "251.19 MHz",
+            "impedance_ohm": 0.566375
+          },
+          {
+            "freq_hz": 316227766,
+            "freq_formatted": "316.23 MHz",
+            "impedance_ohm": 0.70665
+          },
+          {
+            "freq_hz": 398107171,
+            "freq_formatted": "398.11 MHz",
+            "impedance_ohm": 0.884465
+          },
+          {
+            "freq_hz": 501187234,
+            "freq_formatted": "501.19 MHz",
+            "impedance_ohm": 1.109334
+          },
+          {
+            "freq_hz": 630957344,
+            "freq_formatted": "630.96 MHz",
+            "impedance_ohm": 1.393256
+          },
+          {
+            "freq_hz": 794328235,
+            "freq_formatted": "794.33 MHz",
+            "impedance_ohm": 1.751361
+          },
+          {
+            "freq_hz": 1000000000,
+            "freq_formatted": "1.00 GHz",
+            "impedance_ohm": 2.202727
+          }
+        ],
+        "min_impedance": {
+          "freq_formatted": "2.00 MHz",
+          "impedance_ohm": 0.031187
+        }
+      },
+      "+3V3_SW": {
+        "capacitors": [
+          {
+            "ref": "C21",
+            "value": "100nF",
+            "farads": 1.0000000000000001e-07,
+            "package": "0603",
+            "esr_ohm": 0.3162,
+            "esl_nH": 0.7,
+            "srf_hz": 19022654,
+            "srf_formatted": "19.02 MHz",
+            "type": "MLCC"
+          }
+        ],
+        "cap_count": 1,
+        "total_capacitance_uF": 0.1,
+        "impedance_profile": [
+          {
+            "freq_hz": 1000,
+            "freq_formatted": "1.00 kHz",
+            "impedance_ohm": 1591.549458
+          },
+          {
+            "freq_hz": 1259,
+            "freq_formatted": "1.26 kHz",
+            "impedance_ohm": 1264.212684
+          },
+          {
+            "freq_hz": 1585,
+            "freq_formatted": "1.58 kHz",
+            "impedance_ohm": 1004.199845
+          },
+          {
+            "freq_hz": 1995,
+            "freq_formatted": "2.00 kHz",
+            "impedance_ohm": 797.66431
+          },
+          {
+            "freq_hz": 2512,
+            "freq_formatted": "2.51 kHz",
+            "impedance_ohm": 633.607309
+          },
+          {
+            "freq_hz": 3162,
+            "freq_formatted": "3.16 kHz",
+            "impedance_ohm": 503.292206
+          },
+          {
+            "freq_hz": 3981,
+            "freq_formatted": "3.98 kHz",
+            "impedance_ohm": 399.77925
+          },
+          {
+            "freq_hz": 5012,
+            "freq_formatted": "5.01 kHz",
+            "impedance_ohm": 317.555996
+          },
+          {
+            "freq_hz": 6310,
+            "freq_formatted": "6.31 kHz",
+            "impedance_ohm": 252.243756
+          },
+          {
+            "freq_hz": 7943,
+            "freq_formatted": "7.94 kHz",
+            "impedance_ohm": 200.364417
+          },
+          {
+            "freq_hz": 10000,
+            "freq_formatted": "10.00 kHz",
+            "impedance_ohm": 159.155213
+          },
+          {
+            "freq_hz": 12589,
+            "freq_formatted": "12.59 kHz",
+            "impedance_ohm": 126.421605
+          },
+          {
+            "freq_hz": 15849,
+            "freq_formatted": "15.85 kHz",
+            "impedance_ohm": 100.420408
+          },
+          {
+            "freq_hz": 19953,
+            "freq_formatted": "19.95 kHz",
+            "impedance_ohm": 79.766965
+          },
+          {
+            "freq_hz": 25119,
+            "freq_formatted": "25.12 kHz",
+            "impedance_ohm": 63.361403
+          },
+          {
+            "freq_hz": 31623,
+            "freq_formatted": "31.62 kHz",
+            "impedance_ohm": 50.330066
+          },
+          {
+            "freq_hz": 39811,
+            "freq_formatted": "39.81 kHz",
+            "impedance_ohm": 39.97899
+          },
+          {
+            "freq_hz": 50119,
+            "freq_formatted": "50.12 kHz",
+            "impedance_ohm": 31.75694
+          },
+          {
+            "freq_hz": 63096,
+            "freq_formatted": "63.10 kHz",
+            "impedance_ohm": 25.226063
+          },
+          {
+            "freq_hz": 79433,
+            "freq_formatted": "79.43 kHz",
+            "impedance_ohm": 20.038566
+          },
+          {
+            "freq_hz": 100000,
+            "freq_formatted": "100.00 kHz",
+            "impedance_ohm": 15.918195
+          },
+          {
+            "freq_hz": 125893,
+            "freq_formatted": "125.89 kHz",
+            "impedance_ohm": 12.645527
+          },
+          {
+            "freq_hz": 158489,
+            "freq_formatted": "158.49 kHz",
+            "impedance_ohm": 10.046278
+          },
+          {
+            "freq_hz": 199526,
+            "freq_formatted": "199.53 kHz",
+            "impedance_ohm": 7.98203
+          },
+          {
+            "freq_hz": 251189,
+            "freq_formatted": "251.19 kHz",
+            "impedance_ohm": 6.342854
+          },
+          {
+            "freq_hz": 316228,
+            "freq_formatted": "316.23 kHz",
+            "impedance_ohm": 5.041456
+          },
+          {
+            "freq_hz": 398107,
+            "freq_formatted": "398.11 kHz",
+            "impedance_ohm": 4.008531
+          },
+          {
+            "freq_hz": 501187,
+            "freq_formatted": "501.19 kHz",
+            "impedance_ohm": 3.189069
+          },
+          {
+            "freq_hz": 630957,
+            "freq_formatted": "630.96 kHz",
+            "impedance_ohm": 2.539424
+          },
+          {
+            "freq_hz": 794328,
+            "freq_formatted": "794.33 kHz",
+            "impedance_ohm": 2.024988
+          },
+          {
+            "freq_hz": 1000000,
+            "freq_formatted": "1.00 MHz",
+            "impedance_ohm": 1.618342
+          },
+          {
+            "freq_hz": 1258925,
+            "freq_formatted": "1.26 MHz",
+            "impedance_ohm": 1.297785
+          },
+          {
+            "freq_hz": 1584893,
+            "freq_formatted": "1.58 MHz",
+            "impedance_ohm": 1.046159
+          },
+          {
+            "freq_hz": 1995262,
+            "freq_formatted": "2.00 MHz",
+            "impedance_ohm": 0.849899
+          },
+          {
+            "freq_hz": 2511886,
+            "freq_formatted": "2.51 MHz",
+            "impedance_ohm": 0.698257
+          },
+          {
+            "freq_hz": 3162278,
+            "freq_formatted": "3.16 MHz",
+            "impedance_ohm": 0.582648
+          },
+          {
+            "freq_hz": 3981072,
+            "freq_formatted": "3.98 MHz",
+            "impedance_ohm": 0.496097
+          },
+          {
+            "freq_hz": 5011872,
+            "freq_formatted": "5.01 MHz",
+            "impedance_ohm": 0.432793
+          },
+          {
+            "freq_hz": 6309573,
+            "freq_formatted": "6.31 MHz",
+            "impedance_ohm": 0.387788
+          },
+          {
+            "freq_hz": 7943282,
+            "freq_formatted": "7.94 MHz",
+            "impedance_ohm": 0.35686
+          },
+          {
+            "freq_hz": 10000000,
+            "freq_formatted": "10.00 MHz",
+            "impedance_ohm": 0.336522
+          },
+          {
+            "freq_hz": 12589254,
+            "freq_formatted": "12.59 MHz",
+            "impedance_ohm": 0.324084
+          },
+          {
+            "freq_hz": 15848932,
+            "freq_formatted": "15.85 MHz",
+            "impedance_ohm": 0.317688
+          },
+          {
+            "freq_hz": 19952623,
+            "freq_formatted": "19.95 MHz",
+            "impedance_ohm": 0.316301
+          },
+          {
+            "freq_hz": 25118864,
+            "freq_formatted": "25.12 MHz",
+            "impedance_ohm": 0.319691
+          },
+          {
+            "freq_hz": 31622777,
+            "freq_formatted": "31.62 MHz",
+            "impedance_ohm": 0.32842
+          },
+          {
+            "freq_hz": 39810717,
+            "freq_formatted": "39.81 MHz",
+            "impedance_ohm": 0.34386
+          },
+          {
+            "freq_hz": 50118723,
+            "freq_formatted": "50.12 MHz",
+            "impedance_ohm": 0.368214
+          },
+          {
+            "freq_hz": 63095734,
+            "freq_formatted": "63.10 MHz",
+            "impedance_ohm": 0.404512
+          },
+          {
+            "freq_hz": 79432823,
+            "freq_formatted": "79.43 MHz",
+            "impedance_ohm": 0.456551
+          },
+          {
+            "freq_hz": 100000000,
+            "freq_formatted": "100.00 MHz",
+            "impedance_ohm": 0.528848
+          },
+          {
+            "freq_hz": 125892541,
+            "freq_formatted": "125.89 MHz",
+            "impedance_ohm": 0.626682
+          },
+          {
+            "freq_hz": 158489319,
+            "freq_formatted": "158.49 MHz",
+            "impedance_ohm": 0.756302
+          },
+          {
+            "freq_hz": 199526231,
+            "freq_formatted": "199.53 MHz",
+            "impedance_ohm": 0.92529
+          },
+          {
+            "freq_hz": 251188643,
+            "freq_formatted": "251.19 MHz",
+            "impedance_ohm": 1.143054
+          },
+          {
+            "freq_hz": 316227766,
+            "freq_formatted": "316.23 MHz",
+            "impedance_ohm": 1.421425
+          },
+          {
+            "freq_hz": 398107171,
+            "freq_formatted": "398.11 MHz",
+            "impedance_ohm": 1.775354
+          },
+          {
+            "freq_hz": 501187234,
+            "freq_formatted": "501.19 MHz",
+            "impedance_ohm": 2.223756
+          },
+          {
+            "freq_hz": 630957344,
+            "freq_formatted": "630.96 MHz",
+            "impedance_ohm": 2.790545
+          },
+          {
+            "freq_hz": 794328235,
+            "freq_formatted": "794.33 MHz",
+            "impedance_ohm": 3.505923
+          },
+          {
+            "freq_hz": 1000000000,
+            "freq_formatted": "1.00 GHz",
+            "impedance_ohm": 4.407994
+          }
+        ],
+        "min_impedance": {
+          "freq_formatted": "19.95 MHz",
+          "impedance_ohm": 0.316301
+        }
+      }
+    },
+    "observations": [
+      "+5V: highest SRF is 19.02 MHz \u2014 consider adding small (100pF-1nF) MLCC for >100 MHz coverage",
+      "+3V3_SW: highest SRF is 19.02 MHz \u2014 consider adding small (100pF-1nF) MLCC for >100 MHz coverage"
+    ]
+  },
+  "sleep_current_audit": {
+    "rails": {
+      "+3V3_SW": {
+        "current_paths": [
+          {
+            "ref": "R12",
+            "value": "680",
+            "type": "pull_up",
+            "resistance_ohm": 680.0,
+            "rail_voltage": 3.3,
+            "current_uA": 4852.94,
+            "note": "worst-case (signal driven low)",
+            "likely_state": "worst-case (signal driven low)",
+            "realistic_uA": 4852.94
+          }
+        ],
+        "total_uA": 4852.94,
+        "always_on_uA": 0,
+        "conditional_uA": 4852.94,
+        "realistic_uA": 4852.94
+      }
+    },
+    "total_estimated_sleep_uA": 0.0,
+    "conditional_pull_up_uA": 4852.94,
+    "realistic_total_uA": 4852.94,
+    "observations": [
+      "Always-on current: 0.0 uA (0.00 mA)",
+      "Conditional current (pull-ups, worst-case): 4852.9 uA (4.85 mA)",
+      "Realistic sleep estimate: 4852.9 uA (4.85 mA)"
+    ]
+  },
+  "power_budget": {
+    "rails": {
+      "+3V3_SW": {
+        "ic_count": 1,
+        "ics": [
+          {
+            "ref": "U6",
+            "value": "SN65HVD72DR",
+            "estimated_mA": 120
+          }
+        ],
+        "estimated_load_mA": 120
+      }
+    }
+  },
+  "bom_optimization": {
+    "unique_value_counts": {
+      "resistor": 2,
+      "capacitor": 2
+    },
+    "total_unique_footprints": 13,
+    "single_use_passive_values": 2
+  },
+  "test_coverage": {
+    "test_points": [
+      {
+        "ref": "TP7",
+        "net": "+5V",
+        "value": "+5V"
+      },
+      {
+        "ref": "TP2",
+        "net": "PE",
+        "value": "PE"
+      },
+      {
+        "ref": "TP32",
+        "net": "RS485_A",
+        "value": "RS485_A"
+      },
+      {
+        "ref": "TP33",
+        "net": "RS485_B",
+        "value": "RS485_B"
+      }
+    ],
+    "test_point_count": 4,
+    "covered_nets": [
+      "+5V",
+      "PE",
+      "RS485_A",
+      "RS485_B"
+    ],
+    "debug_connectors": [
+      {
+        "ref": "J_B2B_A",
+        "value": "B2B_2x4_SELV",
+        "interface": "uart",
+        "connected_nets": [
+          "+5V",
+          "+5V",
+          "GND",
+          "GND",
+          "RS485_RX",
+          "RS485_DE",
+          "RS485_TX",
+          "+3V3_SW"
+        ]
+      }
+    ],
+    "uncovered_key_nets": [
+      {
+        "net": "RS485_RX",
+        "category": "uart"
+      },
+      {
+        "net": "RS485_TX",
+        "category": "uart"
+      },
+      {
+        "net": "+3V3_SW",
+        "category": "power_rail"
+      }
+    ],
+    "observations": [
+      "4 test point(s) covering 4 net(s)",
+      "Key nets without test points: 1 power_rail, 2 uart"
+    ]
+  },
+  "assembly_complexity": {
+    "total_components": 26,
+    "smd_count": 26,
+    "tht_count": 0,
+    "complexity_score": 38,
+    "difficulty_breakdown": {
+      "hard": 0,
+      "medium": 24,
+      "easy": 2
+    },
+    "package_breakdown": {
+      "other_SMD": 18,
+      "0603": 6,
+      "SOIC": 1,
+      "SOT-23": 1
+    },
+    "unique_footprints": 4,
+    "observations": [
+      "Low assembly complexity (score 38/100) \u2014 hand assembly feasible"
+    ]
+  },
+  "project_settings": {
+    "symbol_libs": [
+      {
+        "name": "LoRa_Modbus_Node",
+        "type": "KiCad",
+        "uri": "${KIPRJMOD}/../../lib/LoRa_Modbus_Node.kicad_sym",
+        "descr": "Shared project symbols"
+      },
+      {
+        "name": "LoRa_Modbus_Base_gen",
+        "type": "KiCad",
+        "uri": "${KIPRJMOD}/lib/LoRa_Modbus_Base_gen.kicad_sym",
+        "descr": "Generated symbols"
+      }
+    ]
+  },
+  "missing_info": {
+    "missing_mpn": [
+      "J_B2B_A",
+      "FID1",
+      "FID2",
+      "FID3"
+    ],
+    "missing_datasheet": [
+      "C21",
+      "C3",
+      "C4",
+      "F1",
+      "JP3",
+      "R12",
+      "R13",
+      "R18"
+    ]
+  },
+  "bom_lock": {
+    "total_bom_components": 15,
+    "components_with_mpn": 14,
+    "missing_mpn": [
+      "J_B2B_A"
+    ],
+    "missing_mpn_count": 1,
+    "generic_values": [],
+    "lock_pct": 93,
+    "status": "warning"
+  },
+  "inputs": {
+    "source_files": [
+      "C:\\rms\\LoRa_Modbus_Node\\boards\\LoRa_Modbus_Base\\LoRa_Modbus_Base.kicad_sch"
+    ],
+    "source_hashes": {
+      "C:\\rms\\LoRa_Modbus_Node\\boards\\LoRa_Modbus_Base\\LoRa_Modbus_Base.kicad_sch": "d8aaa8ac06877eabfc69873a3a9047cfea46ba2547a8b31919a58cd7c4fcd3f7"
+    },
+    "run_id": "20261210T131505Z-472220",
+    "config_hash": null,
+    "upstream_artifacts": {}
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "design_intent": {
+    "product_class": "prototype",
+    "ipc_class": 2,
+    "target_market": "hobby",
+    "expected_lifetime_years": 5,
+    "operating_temp_range": [
+      -10,
+      70
+    ],
+    "preferred_passive_size": "0603",
+    "test_coverage_target": 0.85,
+    "approved_manufacturers": [],
+    "confidence": 0.3,
+    "detection_signals": [],
+    "source": {
+      "ipc_class": "auto",
+      "product_class": "auto",
+      "target_market": "auto",
+      "expected_lifetime_years": "auto",
+      "operating_temp_range": "auto",
+      "preferred_passive_size": "auto",
+      "test_coverage_target": "auto",
+      "approved_manufacturers": "auto"
+    }
+  },
+  "audience_summary": {
+    "designer": {
+      "total_findings": 13,
+      "by_severity": {
+        "error": 0,
+        "warning": 1,
+        "info": 12
+      },
+      "by_category": {
+        "decoupling": 2,
+        "decoupling_coverage": 2,
+        "verification": 1,
+        "protection": 5,
+        "topology": 1,
+        "sourcing": 1,
+        "lifecycle": 1
+      },
+      "top_issues": [
+        {
+          "detector": "audit_datasheet_coverage",
+          "rule_id": "DS-002",
+          "severity": "warning",
+          "confidence": "deterministic",
+          "evidence_source": "bom",
+          "category": "verification",
+          "summary": "No datasheets directory found (14/15 parts have MPNs). Sync datasheets before making pin-level claims.",
+          "components": [
+            "C21",
+            "C3",
+            "C4",
+            "D7",
+            "F1",
+            "J1",
+            "J4",
+            "JP3",
+            "PS1",
+            "R12",
+            "R13",
+            "R18",
+            "RV1",
+            "U6"
+          ],
+          "nets": [],
+          "pins": [],
+          "datasheets_dir": null,
+          "datasheet_file_count": 0,
+          "bom_size": 15,
+          "mpn_coverage_percent": 93.3,
+          "recommendation": "Run datasheet sync via the digikey / mouser / lcsc / element14 skill (which one depends on the user's distributor access and API credentials). A ./datasheets/ directory with PDFs and a manifest.json enables pin-level verification in the next analyzer run.",
+          "report_context": {
+            "section": "Datasheet Coverage",
+            "impact": "Review claims must stay at consistency level until datasheets land.",
+            "standard_ref": ""
+          },
+          "stages": [
+            "schematic"
+          ],
+          "finding_id": "schematic:DS-002:c21"
+        }
+      ]
+    },
+    "reviewer": {
+      "total_findings": 1,
+      "by_category": {
+        "verification": 1
+      },
+      "top_issues": [
+        {
+          "rule_id": "DS-002",
+          "severity": "warning",
+          "summary": "No datasheets directory found (14/15 parts have MPNs). Sync datasheets before making pin-level claims.",
+          "recommendation": "Run datasheet sync via the digikey / mouser / lcsc / element14 skill (which one depends on the user's distributor access and API credentials). A ./datasheets/ directory with PDFs and a manifest.json enables pin-level verification in the next analyzer run.",
+          "category": "verification"
+        }
+      ]
+    },
+    "manager": {
+      "risk_level": "low",
+      "blocker_count": 0,
+      "warning_count": 1,
+      "stage_readiness": {
+        "schematic": "needs_review",
+        "layout": "pass",
+        "pre_fab": "pass",
+        "bring_up": "pass"
+      },
+      "one_liner": "1 warning across 1 category."
+    }
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261210T131505Z-472220"
+  }
+}

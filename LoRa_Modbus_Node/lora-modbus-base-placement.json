@@ -1,0 +1,863 @@
+{
+  "project": "LoRa Modbus Base (Board A)",
+  "revision": "C-AKDR103",
+  "architecture": "lora-modbus-node-architecture.json",
+  "stack_role": "base_board",
+  "mating_board": "lora-modbus-mezzanine-placement.json",
+  "stack_offset_mm": {
+    "dx_to_mezzanine": -0.5,
+    "dy_to_mezzanine": -12.9,
+    "standoff_z_mm": 28.0
+  },
+  "board": {
+    "width": 46.0,
+    "height": 83.0,
+    "corner_radius": 1.0,
+    "layers": 2,
+    "thickness_mm": 1.6,
+    "edge_clearance_mm": 1.0,
+    "fit_mode": "enclosure",
+    "mechanical_source": "AK-DR-103_(1).dxf (internal bottom PCB cavity 46.34 x 83.31 mm)",
+    "datum": "top-left",
+    "outline": null,
+    "cutouts": []
+  },
+  "assembly": {
+    "channel": "JLCPCB assembly",
+    "smt_sides": "top",
+    "tp_side": "B",
+    "tp_min_pitch_mm": 2.54,
+    "tp_edge_clearance_mm": 3.0
+  },
+  "silkscreen": {
+    "height_mm": 0.8,
+    "width_mm": 0.7,
+    "thickness_mm": 0.15,
+    "label_height_mm": 0.9,
+    "label_width_mm": 0.7,
+    "min_height_mm": 0.8,
+    "min_width_mm": 0.6,
+    "group_bank_labels": true,
+    "keep_values_hidden": true,
+    "hide_if_blocked": true
+  },
+  "silk_labels": [
+    {
+      "text": "LoRa Modbus Base",
+      "side": "F",
+      "x": 15.0,
+      "y": 5.0,
+      "rot": 0,
+      "height_mm": 1.0,
+      "width_mm": 0.7
+    },
+    {
+      "text": "230VAC HAZARD",
+      "side": "F",
+      "x": 11.0,
+      "y": 41.0,
+      "rot": 0,
+      "height_mm": 1.0,
+      "width_mm": 0.7
+    }
+  ],
+  "mounting_holes": [
+    {
+      "id": "H1",
+      "x": 4.5,
+      "y": 17.0,
+      "drill_mm": 3.2,
+      "keepout_d_mm": 7.0,
+      "plated": false
+    },
+    {
+      "id": "H2",
+      "x": 4.5,
+      "y": 34.7,
+      "drill_mm": 3.2,
+      "keepout_d_mm": 7.0,
+      "plated": false
+    },
+    {
+      "id": "H3",
+      "x": 41.9,
+      "y": 66.5,
+      "drill_mm": 3.2,
+      "keepout_d_mm": 7.0,
+      "plated": false
+    },
+    {
+      "id": "H4",
+      "x": 41.5,
+      "y": 5.5,
+      "drill_mm": 3.2,
+      "keepout_d_mm": 7.0,
+      "plated": false
+    }
+  ],
+  "domains": [
+    {
+      "id": "mains",
+      "label": "Mains 230 VAC (HAZARD)",
+      "hazard": true
+    },
+    {
+      "id": "lv",
+      "label": "SELV 5 V / 3.3 V & RS-485",
+      "hazard": false
+    }
+  ],
+  "isolation_barriers": [
+    {
+      "from_domain": "mains",
+      "to_domain": "lv",
+      "min_creepage_mm": 6.4,
+      "note": "IEC 62368-1 reinforced 230 VAC -> SELV; 2.0 mm milled slot at x=21.5 mm + empty AK-DR-103 terminal Slot 5 + J1 Pin 3 NC",
+      "slot": {
+        "x1": 21.5,
+        "y1": 57.0,
+        "x2": 21.5,
+        "y2": 76.5,
+        "width_mm": 2.0
+      }
+    }
+  ],
+  "zones": [
+    {
+      "id": "z_mains",
+      "label": "MAINS 230 VAC (J1, F1, RV1)",
+      "category": "field",
+      "domain": "mains",
+      "x": 1.0,
+      "y": 42.5,
+      "w": 17.5,
+      "h": 39.5
+    },
+    {
+      "id": "z_acdc",
+      "label": "ISOLATED AC-DC (PS1 IRM-05-5)",
+      "category": "power",
+      "domain": "mains",
+      "x": 18.8,
+      "y": 12.0,
+      "w": 26.2,
+      "h": 46.6
+    },
+    {
+      "id": "z_selv",
+      "label": "SELV RS-485 & B2B HEADER",
+      "category": "comms",
+      "domain": "lv",
+      "x": 24.5,
+      "y": 58.5,
+      "w": 21.0,
+      "h": 24.1
+    }
+  ],
+  "keepouts": [
+    {
+      "id": "ko_top_hood",
+      "label": "TOP TERMINAL HOOD (max 10 mm Z)",
+      "kind": "height",
+      "side": "F",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 46.0,
+      "h": 11.5,
+      "max_height_mm": 10.0,
+      "allow_refs": []
+    },
+    {
+      "id": "ko_bot_hood",
+      "label": "BOTTOM TERMINAL BAY (J1/J4, max 14 mm Z)",
+      "kind": "height",
+      "side": "F",
+      "x": 0.0,
+      "y": 72.5,
+      "w": 46.0,
+      "h": 10.5,
+      "max_height_mm": 14.0,
+      "allow_refs": [
+        "J1",
+        "J4"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "ref": "J1",
+      "value": "AC IN L/N/PE",
+      "footprint": "LoRa_Modbus_Node:CONN-TH_4P-P5.08_1715747",
+      "w": 20.41,
+      "h": 9.89,
+      "body_w": 17.04,
+      "body_h": 1.8,
+      "mount": "tht",
+      "side": "F",
+      "x": 10.3,
+      "y": 77.8,
+      "rot": 0,
+      "pin1": "bl",
+      "fp_offset": [
+        0.0,
+        -0.3
+      ],
+      "block": "j_ac",
+      "category": "field",
+      "domain": "mains",
+      "role": "edge_connector",
+      "height_mm": 12.0,
+      "locked": true,
+      "edge_ok": true,
+      "pin_labels": {
+        "1": "L",
+        "2": "N",
+        "3": "NC",
+        "4": "PE"
+      },
+      "pin_label_side": "top",
+      "pin_label_layer": "both",
+      "user_label": {
+        "text": "230VAC",
+        "side": "B",
+        "x": 10.3,
+        "y": 71.0
+      },
+      "waive": "AK-DR-103 9-slot 5.08mm terminal row: J1 Pin3=NC, Pin4=PE, Slot5=empty + 2mm milled slot -> 18.5mm live AC_N to SELV J4.A creepage (plastic body gap 4.99mm)"
+    },
+    {
+      "ref": "F1",
+      "value": "PTF-77 (T1A 250VAC)",
+      "footprint": "LoRa_Modbus_Node:FUSE-TH_PTF-77_5x20mm",
+      "w": 26.79,
+      "h": 10.19,
+      "body_w": 25.9,
+      "body_h": 9.4,
+      "mount": "tht",
+      "side": "F",
+      "x": 6.3,
+      "y": 56.8,
+      "rot": 90,
+      "pin1": "tl",
+      "fp_offset": [
+        11.25,
+        0.0
+      ],
+      "block": "ac_prot",
+      "category": "field",
+      "domain": "mains",
+      "role": "protection",
+      "height_mm": 10.0,
+      "user_label": {
+        "text": "FUSE",
+        "prefer": "top"
+      }
+    },
+    {
+      "ref": "RV1",
+      "value": "MOV-14D471KTR",
+      "footprint": "LoRa_Modbus_Node:RES-TH_L16.5-W5.4-P7.50-D0.8-S2.80",
+      "w": 16.5,
+      "h": 5.4,
+      "body_w": 7.9,
+      "body_h": 2.8,
+      "mount": "tht",
+      "side": "F",
+      "x": 14.8,
+      "y": 52.0,
+      "rot": 90,
+      "pin1": "tl",
+      "block": "ac_prot",
+      "category": "field",
+      "domain": "mains",
+      "role": "protection",
+      "height_mm": 20.0
+    },
+    {
+      "ref": "PS1",
+      "value": "IRM-05-5",
+      "footprint": "LoRa_Modbus_Node:PWRM-TH_IRM-05-5",
+      "w": 45.79,
+      "h": 25.49,
+      "body_w": 39.02,
+      "body_h": 11.28,
+      "mount": "tht",
+      "side": "F",
+      "x": 31.9,
+      "y": 34.6,
+      "rot": 270,
+      "pin1": "bl",
+      "fp_offset": [
+        0.0,
+        -3.88
+      ],
+      "block": "acdc",
+      "category": "power",
+      "domain": "mains",
+      "role": "power_module",
+      "bridges_domains": [
+        "mains",
+        "lv"
+      ],
+      "height_mm": 21.5,
+      "locked": true
+    },
+    {
+      "ref": "J4",
+      "value": "RS-485 A/B/COM/SHLD",
+      "footprint": "LoRa_Modbus_Node:CONN-TH_4P-P5.08_1715747",
+      "w": 20.41,
+      "h": 9.89,
+      "body_w": 17.04,
+      "body_h": 1.8,
+      "mount": "tht",
+      "side": "F",
+      "x": 35.7,
+      "y": 77.8,
+      "rot": 0,
+      "pin1": "bl",
+      "fp_offset": [
+        0.0,
+        -0.3
+      ],
+      "block": "j_485",
+      "category": "field",
+      "domain": "lv",
+      "role": "edge_connector",
+      "height_mm": 12.0,
+      "locked": true,
+      "edge_ok": true,
+      "pin_labels": {
+        "1": "A",
+        "2": "B",
+        "3": "GND",
+        "4": "PE"
+      },
+      "pin_label_side": "top",
+      "pin_label_layer": "B",
+      "user_label": {
+        "text": "RS-485",
+        "side": "B",
+        "x": 35.7,
+        "y": 71.0
+      }
+    },
+    {
+      "ref": "J_B2B_A",
+      "value": "B2B_2x4_SELV",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical",
+      "fp_offset": [
+        1.27,
+        3.81
+      ],
+      "block": "b2b",
+      "category": "comms",
+      "domain": "lv",
+      "role": "connector",
+      "mount": "tht",
+      "side": "F",
+      "x": 35.0,
+      "y": 63.3,
+      "rot": 0,
+      "w": 6.18,
+      "h": 11.25,
+      "body_w": 5.08,
+      "body_h": 10.16,
+      "height_mm": 25.0,
+      "pin1": "tl",
+      "locked": true,
+      "user_label": {
+        "text": "B2B",
+        "prefer": "right"
+      }
+    },
+    {
+      "ref": "C3",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "w": 2.96,
+      "h": 1.46,
+      "body_w": 1.6,
+      "body_h": 0.8,
+      "mount": "smd",
+      "side": "F",
+      "x": 40.8,
+      "y": 58.65,
+      "rot": 0,
+      "pin1": "tl",
+      "block": "acdc",
+      "category": "power",
+      "domain": "lv",
+      "role": "decoupling",
+      "target": "PS1",
+      "height_mm": 0.9
+    },
+    {
+      "ref": "C4",
+      "value": "10uF 25V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "w": 2.96,
+      "h": 1.46,
+      "body_w": 1.6,
+      "body_h": 0.8,
+      "mount": "smd",
+      "side": "F",
+      "x": 40.8,
+      "y": 60.45,
+      "rot": 0,
+      "pin1": "tl",
+      "block": "acdc",
+      "category": "power",
+      "domain": "lv",
+      "role": "decoupling",
+      "target": "PS1",
+      "height_mm": 1.0
+    },
+    {
+      "ref": "D7",
+      "value": "PSM712",
+      "footprint": "LoRa_Modbus_Node:SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR",
+      "w": 3.74,
+      "h": 3.0,
+      "body_w": 3.24,
+      "body_h": 2.43,
+      "mount": "smd",
+      "side": "F",
+      "x": 29.85,
+      "y": 71.15,
+      "rot": 0,
+      "pin1": "br",
+      "block": "p_485",
+      "category": "field",
+      "domain": "lv",
+      "role": "protection",
+      "height_mm": 1.2
+    },
+    {
+      "ref": "R18",
+      "value": "120",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "w": 2.96,
+      "h": 1.46,
+      "body_w": 1.6,
+      "body_h": 0.82,
+      "mount": "smd",
+      "side": "F",
+      "x": 39.65,
+      "y": 71.5,
+      "rot": 0,
+      "pin1": "tl",
+      "block": "p_485",
+      "category": "field",
+      "domain": "lv",
+      "role": "protection",
+      "height_mm": 0.6
+    },
+    {
+      "ref": "C21",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "w": 2.96,
+      "h": 1.46,
+      "body_w": 1.6,
+      "body_h": 0.8,
+      "mount": "smd",
+      "side": "F",
+      "x": 27.6,
+      "y": 59.4,
+      "rot": 0,
+      "pin1": "tl",
+      "block": "xcvr",
+      "category": "comms",
+      "domain": "lv",
+      "role": "decoupling",
+      "target": "U6",
+      "height_mm": 0.8
+    },
+    {
+      "ref": "JP3",
+      "value": "TERM 120R",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "w": 3.63,
+      "h": 6.18,
+      "body_w": 2.54,
+      "body_h": 5.08,
+      "mount": "tht",
+      "side": "F",
+      "x": 35.0,
+      "y": 70.9,
+      "rot": 90,
+      "pin1": "tl",
+      "fp_offset": [
+        0.0,
+        1.27
+      ],
+      "block": "p_485",
+      "category": "field",
+      "domain": "lv",
+      "role": "connector",
+      "height_mm": 8.5,
+      "user_label": {
+        "text": "120R",
+        "side": "B",
+        "x": 40.5,
+        "y": 71.0,
+        "rot": 0
+      }
+    },
+    {
+      "ref": "R12",
+      "value": "680",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "w": 2.96,
+      "h": 1.46,
+      "body_w": 1.6,
+      "body_h": 0.82,
+      "mount": "smd",
+      "side": "F",
+      "x": 29.85,
+      "y": 68.85,
+      "rot": 0,
+      "pin1": "tl",
+      "block": "p_485",
+      "category": "field",
+      "domain": "lv",
+      "role": "passive",
+      "height_mm": 0.6
+    },
+    {
+      "ref": "R13",
+      "value": "680",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "w": 2.96,
+      "h": 1.46,
+      "body_w": 1.6,
+      "body_h": 0.82,
+      "mount": "smd",
+      "side": "F",
+      "x": 25.1,
+      "y": 65.0,
+      "rot": 90,
+      "pin1": "tl",
+      "block": "p_485",
+      "category": "field",
+      "domain": "lv",
+      "role": "passive",
+      "height_mm": 0.6
+    },
+    {
+      "ref": "U6",
+      "value": "SN65HVD72DR",
+      "footprint": "LoRa_Modbus_Node:SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+      "w": 5.0,
+      "h": 7.87,
+      "body_w": 4.37,
+      "body_h": 7.37,
+      "mount": "smd",
+      "side": "F",
+      "x": 28.6,
+      "y": 64.1,
+      "rot": 0,
+      "pin1": "bl",
+      "block": "xcvr",
+      "category": "comms",
+      "domain": "lv",
+      "role": "ic",
+      "height_mm": 1.8
+    },
+    {
+      "ref": "TP7",
+      "value": "+5V",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "w": 2.5,
+      "h": 2.5,
+      "body_w": 1.5,
+      "body_h": 1.5,
+      "mount": "smd",
+      "side": "B",
+      "x": 26.2,
+      "y": 61.0,
+      "rot": 0,
+      "pin1": null,
+      "block": "svc",
+      "category": "other",
+      "domain": "lv",
+      "role": "testpoint",
+      "height_mm": 0.0
+    },
+    {
+      "ref": "TP33",
+      "value": "RS485_B",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "w": 2.5,
+      "h": 2.5,
+      "body_w": 1.5,
+      "body_h": 1.5,
+      "mount": "smd",
+      "side": "B",
+      "x": 26.2,
+      "y": 64.0,
+      "rot": 0,
+      "pin1": null,
+      "block": "svc",
+      "category": "other",
+      "domain": "lv",
+      "role": "testpoint",
+      "height_mm": 0.0
+    },
+    {
+      "ref": "TP2",
+      "value": "PE",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "w": 2.5,
+      "h": 2.5,
+      "body_w": 1.5,
+      "body_h": 1.5,
+      "mount": "smd",
+      "side": "B",
+      "x": 26.2,
+      "y": 66.8,
+      "rot": 0,
+      "pin1": null,
+      "block": "svc",
+      "category": "other",
+      "domain": "lv",
+      "role": "testpoint",
+      "height_mm": 0.0
+    },
+    {
+      "ref": "TP32",
+      "value": "RS485_A",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "w": 2.5,
+      "h": 2.5,
+      "body_w": 1.5,
+      "body_h": 1.5,
+      "mount": "smd",
+      "side": "B",
+      "x": 28.5,
+      "y": 69.5,
+      "rot": 0,
+      "pin1": null,
+      "block": "svc",
+      "category": "other",
+      "domain": "lv",
+      "role": "testpoint",
+      "height_mm": 0.0
+    },
+    {
+      "ref": "FID1",
+      "value": "Fiducial",
+      "footprint": "Fiducial:Fiducial_1mm_Mask2mm",
+      "block": "dfm",
+      "category": "other",
+      "domain": "lv",
+      "role": "fiducial",
+      "mount": "smd",
+      "side": "F",
+      "x": 5.0,
+      "y": 5.0,
+      "rot": 0,
+      "w": 2.5,
+      "h": 2.5,
+      "body_w": 1.0,
+      "body_h": 1.0,
+      "height_mm": 0.0
+    },
+    {
+      "ref": "FID2",
+      "value": "Fiducial",
+      "footprint": "Fiducial:Fiducial_1mm_Mask2mm",
+      "block": "dfm",
+      "category": "other",
+      "domain": "lv",
+      "role": "fiducial",
+      "mount": "smd",
+      "side": "F",
+      "x": 34.5,
+      "y": 5.5,
+      "rot": 0,
+      "w": 2.5,
+      "h": 2.5,
+      "body_w": 1.0,
+      "body_h": 1.0,
+      "height_mm": 0.0
+    },
+    {
+      "ref": "FID3",
+      "value": "Fiducial",
+      "footprint": "Fiducial:Fiducial_1mm_Mask2mm",
+      "block": "dfm",
+      "category": "other",
+      "domain": "lv",
+      "role": "fiducial",
+      "mount": "smd",
+      "side": "F",
+      "x": 43.2,
+      "y": 71.35,
+      "rot": 0,
+      "w": 2.5,
+      "h": 2.5,
+      "body_w": 1.0,
+      "body_h": 1.0,
+      "height_mm": 0.0
+    }
+  ],
+  "protection_chains": [
+    {
+      "name": "AC Mains Entry Protection",
+      "connector": "J1",
+      "protection": [
+        "F1",
+        "RV1"
+      ],
+      "protected": "PS1",
+      "max_entry_mm": 18.0
+    },
+    {
+      "name": "RS-485 Field Entry Protection",
+      "connector": "J4",
+      "protection": [
+        "D7",
+        "R18"
+      ],
+      "protected": "U6",
+      "max_entry_mm": 12.0
+    }
+  ],
+  "nets": [
+    {
+      "name": "+3V3_SW",
+      "kind": "power",
+      "pins": [
+        "C21",
+        "J_B2B_A",
+        "R12",
+        "U6"
+      ]
+    },
+    {
+      "name": "+5V",
+      "kind": "power",
+      "pins": [
+        "C3",
+        "C4",
+        "J_B2B_A",
+        "PS1",
+        "TP7"
+      ]
+    },
+    {
+      "name": "/AC_L",
+      "kind": "power",
+      "pins": [
+        "F1",
+        "PS1",
+        "RV1"
+      ]
+    },
+    {
+      "name": "/AC_L_IN",
+      "kind": "power",
+      "pins": [
+        "F1",
+        "J1"
+      ]
+    },
+    {
+      "name": "/AC_N",
+      "kind": "power",
+      "pins": [
+        "J1",
+        "PS1",
+        "RV1"
+      ]
+    },
+    {
+      "name": "/RS485_A",
+      "kind": "signal",
+      "pins": [
+        "D7",
+        "J4",
+        "R12",
+        "R18",
+        "TP32",
+        "U6"
+      ],
+      "max_length_mm": 25.0
+    },
+    {
+      "name": "/RS485_B",
+      "kind": "signal",
+      "pins": [
+        "D7",
+        "J4",
+        "JP3",
+        "R13",
+        "TP33",
+        "U6"
+      ],
+      "max_length_mm": 25.0
+    },
+    {
+      "name": "/RS485_TERM",
+      "kind": "signal",
+      "pins": [
+        "JP3",
+        "R18"
+      ],
+      "max_length_mm": 25.0
+    },
+    {
+      "name": "GND",
+      "kind": "power",
+      "pins": [
+        "C21",
+        "C3",
+        "C4",
+        "D7",
+        "J4",
+        "J_B2B_A",
+        "PS1",
+        "R13",
+        "U6"
+      ]
+    },
+    {
+      "name": "PE",
+      "kind": "power",
+      "pins": [
+        "J1",
+        "J4",
+        "TP2"
+      ]
+    },
+    {
+      "name": "RS485_DE",
+      "kind": "signal",
+      "pins": [
+        "J_B2B_A",
+        "U6"
+      ],
+      "max_length_mm": 25.0
+    },
+    {
+      "name": "RS485_RX",
+      "kind": "signal",
+      "pins": [
+        "J_B2B_A",
+        "U6"
+      ],
+      "max_length_mm": 25.0
+    },
+    {
+      "name": "RS485_TX",
+      "kind": "signal",
+      "pins": [
+        "J_B2B_A",
+        "U6"
+      ],
+      "max_length_mm": 25.0
+    }
+  ]
+}

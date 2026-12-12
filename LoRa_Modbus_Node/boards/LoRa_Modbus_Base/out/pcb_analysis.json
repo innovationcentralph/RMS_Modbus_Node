@@ -1,0 +1,5323 @@
+{
+  "analyzer_type": "pcb",
+  "schema_version": "1.4.0",
+  "kicad_version": "9.0",
+  "file_version": "20241229",
+  "statistics": {
+    "footprint_count": 26,
+    "front_side": 22,
+    "back_side": 4,
+    "smd_count": 11,
+    "tht_count": 7,
+    "copper_layers_used": 2,
+    "copper_layer_names": [
+      "B.Cu",
+      "F.Cu"
+    ],
+    "track_segments": 105,
+    "via_count": 20,
+    "zone_count": 2,
+    "total_track_length_mm": 352.95,
+    "board_width_mm": 46.0,
+    "board_height_mm": 83.0,
+    "board_area_mm2": 3818.0,
+    "net_count": 13,
+    "routing_complete": true,
+    "unrouted_net_count": 0
+  },
+  "layers": [
+    {
+      "number": 0,
+      "name": "F.Cu",
+      "type": "signal",
+      "alias": null
+    },
+    {
+      "number": 2,
+      "name": "B.Cu",
+      "type": "signal",
+      "alias": null
+    },
+    {
+      "number": 9,
+      "name": "F.Adhes",
+      "type": "user",
+      "alias": "F.Adhesive"
+    },
+    {
+      "number": 11,
+      "name": "B.Adhes",
+      "type": "user",
+      "alias": "B.Adhesive"
+    },
+    {
+      "number": 13,
+      "name": "F.Paste",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 15,
+      "name": "B.Paste",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 5,
+      "name": "F.SilkS",
+      "type": "user",
+      "alias": "F.Silkscreen"
+    },
+    {
+      "number": 7,
+      "name": "B.SilkS",
+      "type": "user",
+      "alias": "B.Silkscreen"
+    },
+    {
+      "number": 1,
+      "name": "F.Mask",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 3,
+      "name": "B.Mask",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 17,
+      "name": "Dwgs.User",
+      "type": "user",
+      "alias": "User.Drawings"
+    },
+    {
+      "number": 19,
+      "name": "Cmts.User",
+      "type": "user",
+      "alias": "User.Comments"
+    },
+    {
+      "number": 21,
+      "name": "Eco1.User",
+      "type": "user",
+      "alias": "User.Eco1"
+    },
+    {
+      "number": 23,
+      "name": "Eco2.User",
+      "type": "user",
+      "alias": "User.Eco2"
+    },
+    {
+      "number": 25,
+      "name": "Edge.Cuts",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 27,
+      "name": "Margin",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 31,
+      "name": "F.CrtYd",
+      "type": "user",
+      "alias": "F.Courtyard"
+    },
+    {
+      "number": 29,
+      "name": "B.CrtYd",
+      "type": "user",
+      "alias": "B.Courtyard"
+    },
+    {
+      "number": 35,
+      "name": "F.Fab",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 33,
+      "name": "B.Fab",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 39,
+      "name": "User.1",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 41,
+      "name": "User.2",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 43,
+      "name": "User.3",
+      "type": "user",
+      "alias": null
+    },
+    {
+      "number": 45,
+      "name": "User.4",
+      "type": "user",
+      "alias": null
+    }
+  ],
+  "setup": {
+    "board_thickness_mm": 1.6,
+    "pad_to_mask_clearance": 0.0,
+    "legacy_teardrops": "no",
+    "allow_soldermask_bridges": "no",
+    "stackup_source": "inferred"
+  },
+  "nets": {
+    "1": "/AC_N",
+    "2": "/AC_L_IN",
+    "3": "PE",
+    "4": "/AC_L",
+    "5": "+5V",
+    "6": "GND",
+    "7": "/RS485_B",
+    "8": "/RS485_A",
+    "9": "+3V3_SW",
+    "10": "RS485_TX",
+    "11": "RS485_RX",
+    "12": "RS485_DE",
+    "13": "/RS485_TERM"
+  },
+  "net_name_to_id": {
+    "/AC_N": 1,
+    "/AC_L_IN": 2,
+    "PE": 3,
+    "/AC_L": 4,
+    "+5V": 5,
+    "GND": 6,
+    "/RS485_B": 7,
+    "/RS485_A": 8,
+    "+3V3_SW": 9,
+    "RS485_TX": 10,
+    "RS485_RX": 11,
+    "RS485_DE": 12,
+    "/RS485_TERM": 13
+  },
+  "board_outline": {
+    "edge_count": 12,
+    "edges": [
+      {
+        "type": "line",
+        "start": [
+          122.5,
+          136.5
+        ],
+        "end": [
+          122.5,
+          117.0
+        ]
+      },
+      {
+        "type": "line",
+        "start": [
+          145.0,
+          143.0
+        ],
+        "end": [
+          101.0,
+          143.0
+        ]
+      },
+      {
+        "type": "line",
+        "start": [
+          100.0,
+          142.0
+        ],
+        "end": [
+          100.0,
+          61.0
+        ]
+      },
+      {
+        "type": "line",
+        "start": [
+          101.0,
+          60.0
+        ],
+        "end": [
+          145.0,
+          60.0
+        ]
+      },
+      {
+        "type": "line",
+        "start": [
+          120.5,
+          117.0
+        ],
+        "end": [
+          120.5,
+          136.5
+        ]
+      },
+      {
+        "type": "line",
+        "start": [
+          146.0,
+          61.0
+        ],
+        "end": [
+          146.0,
+          142.0
+        ]
+      },
+      {
+        "type": "arc",
+        "start": [
+          100.0,
+          61.0
+        ],
+        "mid": [
+          100.292893,
+          60.292893
+        ],
+        "end": [
+          101.0,
+          60.0
+        ]
+      },
+      {
+        "type": "arc",
+        "start": [
+          145.0,
+          60.0
+        ],
+        "mid": [
+          145.707106,
+          60.292893
+        ],
+        "end": [
+          146.0,
+          61.0
+        ]
+      },
+      {
+        "type": "arc",
+        "start": [
+          120.5,
+          117.0
+        ],
+        "mid": [
+          121.5,
+          116.0
+        ],
+        "end": [
+          122.5,
+          117.0
+        ]
+      },
+      {
+        "type": "arc",
+        "start": [
+          146.0,
+          142.0
+        ],
+        "mid": [
+          145.707106,
+          142.707106
+        ],
+        "end": [
+          145.0,
+          143.0
+        ]
+      },
+      {
+        "type": "arc",
+        "start": [
+          122.5,
+          136.5
+        ],
+        "mid": [
+          121.5,
+          137.5
+        ],
+        "end": [
+          120.5,
+          136.5
+        ]
+      },
+      {
+        "type": "arc",
+        "start": [
+          101.0,
+          143.0
+        ],
+        "mid": [
+          100.292893,
+          142.707106
+        ],
+        "end": [
+          100.0,
+          142.0
+        ]
+      }
+    ],
+    "bounding_box": {
+      "min_x": 99.99999999999972,
+      "min_y": 60.0,
+      "max_x": 146.0,
+      "max_y": 143.0,
+      "width": 46.0,
+      "height": 83.0
+    },
+    "width_mm": 46.0,
+    "height_mm": 83.0
+  },
+  "component_groups": {
+    "C": {
+      "count": 3,
+      "references": [
+        "C21",
+        "C3",
+        "C4"
+      ]
+    },
+    "D": {
+      "count": 1,
+      "references": [
+        "D7"
+      ]
+    },
+    "F": {
+      "count": 1,
+      "references": [
+        "F1"
+      ]
+    },
+    "FID": {
+      "count": 3,
+      "references": [
+        "FID1",
+        "FID2",
+        "FID3"
+      ]
+    },
+    "H": {
+      "count": 4,
+      "references": [
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ]
+    },
+    "J": {
+      "count": 3,
+      "references": [
+        "J1",
+        "J4",
+        "J_B2B_A"
+      ]
+    },
+    "JP": {
+      "count": 1,
+      "references": [
+        "JP3"
+      ]
+    },
+    "PS": {
+      "count": 1,
+      "references": [
+        "PS1"
+      ]
+    },
+    "R": {
+      "count": 3,
+      "references": [
+        "R12",
+        "R13",
+        "R18"
+      ]
+    },
+    "RV": {
+      "count": 1,
+      "references": [
+        "RV1"
+      ]
+    },
+    "TP": {
+      "count": 4,
+      "references": [
+        "TP2",
+        "TP32",
+        "TP33",
+        "TP7"
+      ]
+    },
+    "U": {
+      "count": 1,
+      "references": [
+        "U6"
+      ]
+    }
+  },
+  "footprints": [
+    {
+      "library": "CONN-TH_4P-P5.08_1715747",
+      "reference": "J1",
+      "value": "AC IN L/N/PE",
+      "mpn": "",
+      "x": 110.3,
+      "y": 138.1,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "through_hole",
+      "pad_count": 4,
+      "models_3d": [
+        "${KIPRJMOD}/../../lib/LoRa_Modbus_Node.3dshapes/CONN-TH_4P-P5.08_1715747.wrl"
+      ],
+      "courtyard": {
+        "min_x": 100.14,
+        "min_y": 132.9,
+        "max_x": 120.46,
+        "max_y": 142.7
+      },
+      "courtyard_poly": [
+        [
+          [
+            120.46,
+            142.7
+          ],
+          [
+            100.14,
+            142.7
+          ],
+          [
+            100.14,
+            132.9
+          ],
+          [
+            120.46,
+            132.9
+          ]
+        ]
+      ],
+      "footprint": "CONN-TH_4P-P5.08_1715747",
+      "pad_nets": {
+        "1": {
+          "net": "/AC_L_IN"
+        },
+        "2": {
+          "net": "/AC_N"
+        },
+        "4": {
+          "net": "PE"
+        }
+      },
+      "connected_nets": [
+        "/AC_L_IN",
+        "/AC_N",
+        "PE"
+      ]
+    },
+    {
+      "library": "MountingHole_3.2mm_M3",
+      "reference": "H3",
+      "value": "M3_Insert_Standoff",
+      "mpn": "",
+      "x": 141.9,
+      "y": 126.5,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 138.45,
+        "min_y": 123.05,
+        "max_x": 145.35,
+        "max_y": 129.95
+      },
+      "courtyard_poly": [
+        [
+          [
+            145.35,
+            126.5
+          ],
+          [
+            145.284,
+            127.173
+          ],
+          [
+            145.087,
+            127.82
+          ],
+          [
+            144.769,
+            128.417
+          ],
+          [
+            144.34,
+            128.94
+          ],
+          [
+            143.817,
+            129.369
+          ],
+          [
+            143.22,
+            129.687
+          ],
+          [
+            142.573,
+            129.884
+          ],
+          [
+            141.9,
+            129.95
+          ],
+          [
+            141.227,
+            129.884
+          ],
+          [
+            140.58,
+            129.687
+          ],
+          [
+            139.983,
+            129.369
+          ],
+          [
+            139.46,
+            128.94
+          ],
+          [
+            139.031,
+            128.417
+          ],
+          [
+            138.713,
+            127.82
+          ],
+          [
+            138.516,
+            127.173
+          ],
+          [
+            138.45,
+            126.5
+          ],
+          [
+            138.516,
+            125.827
+          ],
+          [
+            138.713,
+            125.18
+          ],
+          [
+            139.031,
+            124.583
+          ],
+          [
+            139.46,
+            124.06
+          ],
+          [
+            139.983,
+            123.631
+          ],
+          [
+            140.58,
+            123.313
+          ],
+          [
+            141.227,
+            123.116
+          ],
+          [
+            141.9,
+            123.05
+          ],
+          [
+            142.573,
+            123.116
+          ],
+          [
+            143.22,
+            123.313
+          ],
+          [
+            143.817,
+            123.631
+          ],
+          [
+            144.34,
+            124.06
+          ],
+          [
+            144.769,
+            124.583
+          ],
+          [
+            145.087,
+            125.18
+          ],
+          [
+            145.284,
+            125.827
+          ]
+        ]
+      ],
+      "footprint": "MountingHole_3.2mm_M3",
+      "pad_nets": {},
+      "connected_nets": []
+    },
+    {
+      "library": "MountingHole_3.2mm_M3",
+      "reference": "H1",
+      "value": "M3_Insert_Standoff",
+      "mpn": "",
+      "x": 104.5,
+      "y": 77.0,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 101.05,
+        "min_y": 73.55,
+        "max_x": 107.95,
+        "max_y": 80.45
+      },
+      "courtyard_poly": [
+        [
+          [
+            107.95,
+            77.0
+          ],
+          [
+            107.884,
+            77.673
+          ],
+          [
+            107.687,
+            78.32
+          ],
+          [
+            107.369,
+            78.917
+          ],
+          [
+            106.94,
+            79.44
+          ],
+          [
+            106.417,
+            79.869
+          ],
+          [
+            105.82,
+            80.187
+          ],
+          [
+            105.173,
+            80.384
+          ],
+          [
+            104.5,
+            80.45
+          ],
+          [
+            103.827,
+            80.384
+          ],
+          [
+            103.18,
+            80.187
+          ],
+          [
+            102.583,
+            79.869
+          ],
+          [
+            102.06,
+            79.44
+          ],
+          [
+            101.631,
+            78.917
+          ],
+          [
+            101.313,
+            78.32
+          ],
+          [
+            101.116,
+            77.673
+          ],
+          [
+            101.05,
+            77.0
+          ],
+          [
+            101.116,
+            76.327
+          ],
+          [
+            101.313,
+            75.68
+          ],
+          [
+            101.631,
+            75.083
+          ],
+          [
+            102.06,
+            74.56
+          ],
+          [
+            102.583,
+            74.131
+          ],
+          [
+            103.18,
+            73.813
+          ],
+          [
+            103.827,
+            73.616
+          ],
+          [
+            104.5,
+            73.55
+          ],
+          [
+            105.173,
+            73.616
+          ],
+          [
+            105.82,
+            73.813
+          ],
+          [
+            106.417,
+            74.131
+          ],
+          [
+            106.94,
+            74.56
+          ],
+          [
+            107.369,
+            75.083
+          ],
+          [
+            107.687,
+            75.68
+          ],
+          [
+            107.884,
+            76.327
+          ]
+        ]
+      ],
+      "footprint": "MountingHole_3.2mm_M3",
+      "pad_nets": {},
+      "connected_nets": []
+    },
+    {
+      "library": "C_0603_1608Metric",
+      "reference": "C3",
+      "value": "100nF",
+      "mpn": "",
+      "x": 140.8,
+      "y": 118.65,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "models_3d": [
+        "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 139.32,
+        "min_y": 117.92,
+        "max_x": 142.28,
+        "max_y": 119.38
+      },
+      "courtyard_poly": [
+        [
+          [
+            142.28,
+            119.38
+          ],
+          [
+            139.32,
+            119.38
+          ],
+          [
+            139.32,
+            117.92
+          ],
+          [
+            142.28,
+            117.92
+          ]
+        ]
+      ],
+      "footprint": "C_0603_1608Metric",
+      "pad_nets": {
+        "1": {
+          "net": "+5V"
+        },
+        "2": {
+          "net": "GND"
+        }
+      },
+      "connected_nets": [
+        "+5V",
+        "GND"
+      ]
+    },
+    {
+      "library": "PinHeader_1x02_P2.54mm_Vertical",
+      "reference": "JP3",
+      "value": "TERM 120R",
+      "mpn": "",
+      "x": 133.729999,
+      "y": 130.9,
+      "angle": 90.0,
+      "layer": "F.Cu",
+      "type": "through_hole",
+      "pad_count": 2,
+      "models_3d": [
+        "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
+      ],
+      "courtyard": {
+        "min_x": 131.96,
+        "min_y": 129.13,
+        "max_x": 138.05,
+        "max_y": 132.67
+      },
+      "courtyard_poly": [
+        [
+          [
+            138.05,
+            132.67
+          ],
+          [
+            138.05,
+            129.13
+          ],
+          [
+            131.96,
+            129.13
+          ],
+          [
+            131.96,
+            132.67
+          ]
+        ]
+      ],
+      "footprint": "PinHeader_1x02_P2.54mm_Vertical",
+      "pad_nets": {
+        "1": {
+          "net": "/RS485_TERM"
+        },
+        "2": {
+          "net": "/RS485_B"
+        }
+      },
+      "connected_nets": [
+        "/RS485_B",
+        "/RS485_TERM"
+      ]
+    },
+    {
+      "library": "PinHeader_2x04_P2.54mm_Vertical",
+      "reference": "J_B2B_A",
+      "value": "B2B_2x4_SELV",
+      "mpn": "",
+      "x": 133.729999,
+      "y": 119.49,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "through_hole",
+      "pad_count": 8,
+      "models_3d": [
+        "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x04_P2.54mm_Vertical.step"
+      ],
+      "courtyard": {
+        "min_x": 131.96,
+        "min_y": 117.72,
+        "max_x": 138.05,
+        "max_y": 128.88
+      },
+      "courtyard_poly": [
+        [
+          [
+            138.05,
+            128.88
+          ],
+          [
+            138.05,
+            117.72
+          ],
+          [
+            131.96,
+            117.72
+          ],
+          [
+            131.96,
+            128.88
+          ]
+        ]
+      ],
+      "footprint": "PinHeader_2x04_P2.54mm_Vertical",
+      "pad_nets": {
+        "1": {
+          "net": "+5V"
+        },
+        "2": {
+          "net": "+5V"
+        },
+        "3": {
+          "net": "GND"
+        },
+        "4": {
+          "net": "GND"
+        },
+        "5": {
+          "net": "+3V3_SW"
+        },
+        "6": {
+          "net": "RS485_TX"
+        },
+        "7": {
+          "net": "RS485_RX"
+        },
+        "8": {
+          "net": "RS485_DE"
+        }
+      },
+      "connected_nets": [
+        "+3V3_SW",
+        "+5V",
+        "GND",
+        "RS485_DE",
+        "RS485_RX",
+        "RS485_TX"
+      ]
+    },
+    {
+      "library": "R_0603_1608Metric",
+      "reference": "R18",
+      "value": "120",
+      "mpn": "",
+      "x": 139.65,
+      "y": 131.5,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "models_3d": [
+        "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 138.17,
+        "min_y": 130.77,
+        "max_x": 141.13,
+        "max_y": 132.23
+      },
+      "courtyard_poly": [
+        [
+          [
+            141.13,
+            132.23
+          ],
+          [
+            138.17,
+            132.23
+          ],
+          [
+            138.17,
+            130.77
+          ],
+          [
+            141.13,
+            130.77
+          ]
+        ]
+      ],
+      "footprint": "R_0603_1608Metric",
+      "pad_nets": {
+        "1": {
+          "net": "/RS485_A"
+        },
+        "2": {
+          "net": "/RS485_TERM"
+        }
+      },
+      "connected_nets": [
+        "/RS485_A",
+        "/RS485_TERM"
+      ]
+    },
+    {
+      "library": "FUSE-TH_PTF-77_5x20mm",
+      "reference": "F1",
+      "value": "PTF-77 (T1A 250VAC)",
+      "mpn": "",
+      "x": 106.3,
+      "y": 128.05,
+      "angle": 90.0,
+      "layer": "F.Cu",
+      "type": "through_hole",
+      "pad_count": 2,
+      "models_3d": [
+        "${KICAD9_3DMODEL_DIR}/Fuse.3dshapes/Fuseholder_Cylinder-5x20mm_Stelvio-Kontek_PTF78_Horizontal_Open.step"
+      ],
+      "courtyard": {
+        "min_x": 101.25,
+        "min_y": 103.45,
+        "max_x": 111.35,
+        "max_y": 130.15
+      },
+      "courtyard_poly": [
+        [
+          [
+            111.35,
+            130.15
+          ],
+          [
+            101.25,
+            130.15
+          ],
+          [
+            101.25,
+            103.45
+          ],
+          [
+            111.35,
+            103.45
+          ]
+        ]
+      ],
+      "footprint": "FUSE-TH_PTF-77_5x20mm",
+      "pad_nets": {
+        "1": {
+          "net": "/AC_L_IN"
+        },
+        "2": {
+          "net": "/AC_L"
+        }
+      },
+      "connected_nets": [
+        "/AC_L",
+        "/AC_L_IN"
+      ]
+    },
+    {
+      "library": "Fiducial_1mm_Mask2mm",
+      "reference": "FID3",
+      "value": "Fiducial",
+      "mpn": "",
+      "x": 143.2,
+      "y": 131.35,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 1,
+      "exclude_from_bom": true,
+      "courtyard": {
+        "min_x": 141.95,
+        "min_y": 130.1,
+        "max_x": 144.45,
+        "max_y": 132.6
+      },
+      "courtyard_poly": [
+        [
+          [
+            144.45,
+            131.35
+          ],
+          [
+            144.426,
+            131.594
+          ],
+          [
+            144.355,
+            131.828
+          ],
+          [
+            144.239,
+            132.044
+          ],
+          [
+            144.084,
+            132.234
+          ],
+          [
+            143.894,
+            132.389
+          ],
+          [
+            143.678,
+            132.505
+          ],
+          [
+            143.444,
+            132.576
+          ],
+          [
+            143.2,
+            132.6
+          ],
+          [
+            142.956,
+            132.576
+          ],
+          [
+            142.722,
+            132.505
+          ],
+          [
+            142.506,
+            132.389
+          ],
+          [
+            142.316,
+            132.234
+          ],
+          [
+            142.161,
+            132.044
+          ],
+          [
+            142.045,
+            131.828
+          ],
+          [
+            141.974,
+            131.594
+          ],
+          [
+            141.95,
+            131.35
+          ],
+          [
+            141.974,
+            131.106
+          ],
+          [
+            142.045,
+            130.872
+          ],
+          [
+            142.161,
+            130.656
+          ],
+          [
+            142.316,
+            130.466
+          ],
+          [
+            142.506,
+            130.311
+          ],
+          [
+            142.722,
+            130.195
+          ],
+          [
+            142.956,
+            130.124
+          ],
+          [
+            143.2,
+            130.1
+          ],
+          [
+            143.444,
+            130.124
+          ],
+          [
+            143.678,
+            130.195
+          ],
+          [
+            143.894,
+            130.311
+          ],
+          [
+            144.084,
+            130.466
+          ],
+          [
+            144.239,
+            130.656
+          ],
+          [
+            144.355,
+            130.872
+          ],
+          [
+            144.426,
+            131.106
+          ]
+        ]
+      ],
+      "footprint": "Fiducial_1mm_Mask2mm",
+      "pad_nets": {},
+      "connected_nets": []
+    },
+    {
+      "library": "MountingHole_3.2mm_M3",
+      "reference": "H2",
+      "value": "M3_Insert_Standoff",
+      "mpn": "",
+      "x": 104.5,
+      "y": 94.7,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 101.05,
+        "min_y": 91.25,
+        "max_x": 107.95,
+        "max_y": 98.15
+      },
+      "courtyard_poly": [
+        [
+          [
+            107.95,
+            94.7
+          ],
+          [
+            107.884,
+            95.373
+          ],
+          [
+            107.687,
+            96.02
+          ],
+          [
+            107.369,
+            96.617
+          ],
+          [
+            106.94,
+            97.14
+          ],
+          [
+            106.417,
+            97.569
+          ],
+          [
+            105.82,
+            97.887
+          ],
+          [
+            105.173,
+            98.084
+          ],
+          [
+            104.5,
+            98.15
+          ],
+          [
+            103.827,
+            98.084
+          ],
+          [
+            103.18,
+            97.887
+          ],
+          [
+            102.583,
+            97.569
+          ],
+          [
+            102.06,
+            97.14
+          ],
+          [
+            101.631,
+            96.617
+          ],
+          [
+            101.313,
+            96.02
+          ],
+          [
+            101.116,
+            95.373
+          ],
+          [
+            101.05,
+            94.7
+          ],
+          [
+            101.116,
+            94.027
+          ],
+          [
+            101.313,
+            93.38
+          ],
+          [
+            101.631,
+            92.783
+          ],
+          [
+            102.06,
+            92.26
+          ],
+          [
+            102.583,
+            91.831
+          ],
+          [
+            103.18,
+            91.513
+          ],
+          [
+            103.827,
+            91.316
+          ],
+          [
+            104.5,
+            91.25
+          ],
+          [
+            105.173,
+            91.316
+          ],
+          [
+            105.82,
+            91.513
+          ],
+          [
+            106.417,
+            91.831
+          ],
+          [
+            106.94,
+            92.26
+          ],
+          [
+            107.369,
+            92.783
+          ],
+          [
+            107.687,
+            93.38
+          ],
+          [
+            107.884,
+            94.027
+          ]
+        ]
+      ],
+      "footprint": "MountingHole_3.2mm_M3",
+      "pad_nets": {},
+      "connected_nets": []
+    },
+    {
+      "library": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+      "reference": "U6",
+      "value": "SN65HVD72DR",
+      "mpn": "",
+      "x": 128.6,
+      "y": 124.1,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 8,
+      "models_3d": [
+        "${KIPRJMOD}/../../lib/LoRa_Modbus_Node.3dshapes/SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL.wrl"
+      ],
+      "courtyard": {
+        "min_x": 126.1,
+        "min_y": 122.1,
+        "max_x": 131.1,
+        "max_y": 126.1
+      },
+      "courtyard_poly": [
+        [
+          [
+            131.1,
+            126.1
+          ],
+          [
+            126.1,
+            126.1
+          ],
+          [
+            126.1,
+            122.1
+          ],
+          [
+            131.1,
+            122.1
+          ]
+        ]
+      ],
+      "footprint": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+      "pad_nets": {
+        "1": {
+          "net": "RS485_RX"
+        },
+        "2": {
+          "net": "RS485_DE"
+        },
+        "3": {
+          "net": "RS485_DE"
+        },
+        "4": {
+          "net": "RS485_TX"
+        },
+        "5": {
+          "net": "GND"
+        },
+        "6": {
+          "net": "/RS485_A"
+        },
+        "7": {
+          "net": "/RS485_B"
+        },
+        "8": {
+          "net": "+3V3_SW"
+        }
+      },
+      "connected_nets": [
+        "+3V3_SW",
+        "/RS485_A",
+        "/RS485_B",
+        "GND",
+        "RS485_DE",
+        "RS485_RX",
+        "RS485_TX"
+      ]
+    },
+    {
+      "library": "SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR",
+      "reference": "D7",
+      "value": "PSM712",
+      "mpn": "",
+      "x": 129.85,
+      "y": 131.15,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 3,
+      "models_3d": [
+        "${KIPRJMOD}/../../lib/LoRa_Modbus_Node.3dshapes/SOT-23-3L_L2.9-W1.6-H1.1-LS2.8-P0.95.wrl"
+      ],
+      "courtyard": {
+        "min_x": 129.0,
+        "min_y": 129.65,
+        "max_x": 130.7,
+        "max_y": 132.65
+      },
+      "courtyard_poly": [
+        [
+          [
+            130.7,
+            132.65
+          ],
+          [
+            129.0,
+            132.65
+          ],
+          [
+            129.0,
+            129.65
+          ],
+          [
+            130.7,
+            129.65
+          ]
+        ]
+      ],
+      "footprint": "SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR",
+      "pad_nets": {
+        "1": {
+          "net": "/RS485_A"
+        },
+        "2": {
+          "net": "/RS485_B"
+        },
+        "3": {
+          "net": "GND"
+        }
+      },
+      "connected_nets": [
+        "/RS485_A",
+        "/RS485_B",
+        "GND"
+      ]
+    },
+    {
+      "library": "C_0603_1608Metric",
+      "reference": "C4",
+      "value": "10uF 25V",
+      "mpn": "",
+      "x": 140.8,
+      "y": 120.45,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "models_3d": [
+        "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 139.32,
+        "min_y": 119.72,
+        "max_x": 142.28,
+        "max_y": 121.18
+      },
+      "courtyard_poly": [
+        [
+          [
+            142.28,
+            121.18
+          ],
+          [
+            139.32,
+            121.18
+          ],
+          [
+            139.32,
+            119.72
+          ],
+          [
+            142.28,
+            119.72
+          ]
+        ]
+      ],
+      "footprint": "C_0603_1608Metric",
+      "pad_nets": {
+        "1": {
+          "net": "+5V"
+        },
+        "2": {
+          "net": "GND"
+        }
+      },
+      "connected_nets": [
+        "+5V",
+        "GND"
+      ]
+    },
+    {
+      "library": "PWRM-TH_IRM-05-5",
+      "reference": "PS1",
+      "value": "IRM-05-5",
+      "mpn": "",
+      "x": 128.02,
+      "y": 94.6,
+      "angle": -90.0,
+      "layer": "F.Cu",
+      "type": "through_hole",
+      "pad_count": 4,
+      "models_3d": [
+        "${KIPRJMOD}/../../lib/LoRa_Modbus_Node.3dshapes/PWRM-TH_IRM-05-5.wrl"
+      ],
+      "courtyard": {
+        "min_x": 119.2,
+        "min_y": 71.75,
+        "max_x": 144.6,
+        "max_y": 117.45
+      },
+      "courtyard_poly": [
+        [
+          [
+            144.6,
+            117.45
+          ],
+          [
+            144.6,
+            71.75
+          ],
+          [
+            119.2,
+            71.75
+          ],
+          [
+            119.2,
+            117.45
+          ]
+        ]
+      ],
+      "footprint": "PWRM-TH_IRM-05-5",
+      "pad_nets": {
+        "1": {
+          "net": "/AC_L"
+        },
+        "2": {
+          "net": "/AC_N"
+        },
+        "3": {
+          "net": "+5V"
+        },
+        "4": {
+          "net": "GND"
+        }
+      },
+      "connected_nets": [
+        "+5V",
+        "/AC_L",
+        "/AC_N",
+        "GND"
+      ]
+    },
+    {
+      "library": "MountingHole_3.2mm_M3",
+      "reference": "H4",
+      "value": "M3_Insert_Standoff",
+      "mpn": "",
+      "x": 141.5,
+      "y": 65.5,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 138.05,
+        "min_y": 62.05,
+        "max_x": 144.95,
+        "max_y": 68.95
+      },
+      "courtyard_poly": [
+        [
+          [
+            144.95,
+            65.5
+          ],
+          [
+            144.884,
+            66.173
+          ],
+          [
+            144.687,
+            66.82
+          ],
+          [
+            144.369,
+            67.417
+          ],
+          [
+            143.94,
+            67.94
+          ],
+          [
+            143.417,
+            68.369
+          ],
+          [
+            142.82,
+            68.687
+          ],
+          [
+            142.173,
+            68.884
+          ],
+          [
+            141.5,
+            68.95
+          ],
+          [
+            140.827,
+            68.884
+          ],
+          [
+            140.18,
+            68.687
+          ],
+          [
+            139.583,
+            68.369
+          ],
+          [
+            139.06,
+            67.94
+          ],
+          [
+            138.631,
+            67.417
+          ],
+          [
+            138.313,
+            66.82
+          ],
+          [
+            138.116,
+            66.173
+          ],
+          [
+            138.05,
+            65.5
+          ],
+          [
+            138.116,
+            64.827
+          ],
+          [
+            138.313,
+            64.18
+          ],
+          [
+            138.631,
+            63.583
+          ],
+          [
+            139.06,
+            63.06
+          ],
+          [
+            139.583,
+            62.631
+          ],
+          [
+            140.18,
+            62.313
+          ],
+          [
+            140.827,
+            62.116
+          ],
+          [
+            141.5,
+            62.05
+          ],
+          [
+            142.173,
+            62.116
+          ],
+          [
+            142.82,
+            62.313
+          ],
+          [
+            143.417,
+            62.631
+          ],
+          [
+            143.94,
+            63.06
+          ],
+          [
+            144.369,
+            63.583
+          ],
+          [
+            144.687,
+            64.18
+          ],
+          [
+            144.884,
+            64.827
+          ]
+        ]
+      ],
+      "footprint": "MountingHole_3.2mm_M3",
+      "pad_nets": {},
+      "connected_nets": []
+    },
+    {
+      "library": "R_0603_1608Metric",
+      "reference": "R13",
+      "value": "680",
+      "mpn": "",
+      "x": 125.1,
+      "y": 125.0,
+      "angle": 90.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "models_3d": [
+        "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 124.37,
+        "min_y": 123.52,
+        "max_x": 125.83,
+        "max_y": 126.48
+      },
+      "courtyard_poly": [
+        [
+          [
+            125.83,
+            126.48
+          ],
+          [
+            124.37,
+            126.48
+          ],
+          [
+            124.37,
+            123.52
+          ],
+          [
+            125.83,
+            123.52
+          ]
+        ]
+      ],
+      "footprint": "R_0603_1608Metric",
+      "pad_nets": {
+        "1": {
+          "net": "/RS485_B"
+        },
+        "2": {
+          "net": "GND"
+        }
+      },
+      "connected_nets": [
+        "/RS485_B",
+        "GND"
+      ]
+    },
+    {
+      "library": "CONN-TH_4P-P5.08_1715747",
+      "reference": "J4",
+      "value": "RS-485 A/B/COM/SHLD",
+      "mpn": "",
+      "x": 135.7,
+      "y": 138.1,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "through_hole",
+      "pad_count": 4,
+      "models_3d": [
+        "${KIPRJMOD}/../../lib/LoRa_Modbus_Node.3dshapes/CONN-TH_4P-P5.08_1715747.wrl"
+      ],
+      "courtyard": {
+        "min_x": 125.54,
+        "min_y": 132.9,
+        "max_x": 145.86,
+        "max_y": 142.7
+      },
+      "courtyard_poly": [
+        [
+          [
+            145.86,
+            142.7
+          ],
+          [
+            125.54,
+            142.7
+          ],
+          [
+            125.54,
+            132.9
+          ],
+          [
+            145.86,
+            132.9
+          ]
+        ]
+      ],
+      "footprint": "CONN-TH_4P-P5.08_1715747",
+      "pad_nets": {
+        "1": {
+          "net": "/RS485_A"
+        },
+        "2": {
+          "net": "/RS485_B"
+        },
+        "3": {
+          "net": "GND"
+        },
+        "4": {
+          "net": "PE"
+        }
+      },
+      "connected_nets": [
+        "/RS485_A",
+        "/RS485_B",
+        "GND",
+        "PE"
+      ]
+    },
+    {
+      "library": "RES-TH_L16.5-W5.4-P7.50-D0.8-S2.80",
+      "reference": "RV1",
+      "value": "MOV-14D471KTR",
+      "mpn": "",
+      "x": 114.8,
+      "y": 112.0,
+      "angle": 90.0,
+      "layer": "F.Cu",
+      "type": "through_hole",
+      "pad_count": 2,
+      "models_3d": [
+        "${KIPRJMOD}/../../lib/LoRa_Modbus_Node.3dshapes/RES-TH_L16.5-W5.4-H20.0-P7.50-D0.8-S2.80.wrl"
+      ],
+      "courtyard": {
+        "min_x": 112.1,
+        "min_y": 103.75,
+        "max_x": 117.5,
+        "max_y": 120.25
+      },
+      "courtyard_poly": [
+        [
+          [
+            117.5,
+            120.25
+          ],
+          [
+            112.1,
+            120.25
+          ],
+          [
+            112.1,
+            103.75
+          ],
+          [
+            117.5,
+            103.75
+          ]
+        ]
+      ],
+      "footprint": "RES-TH_L16.5-W5.4-P7.50-D0.8-S2.80",
+      "pad_nets": {
+        "1": {
+          "net": "/AC_N"
+        },
+        "2": {
+          "net": "/AC_L"
+        }
+      },
+      "connected_nets": [
+        "/AC_L",
+        "/AC_N"
+      ]
+    },
+    {
+      "library": "R_0603_1608Metric",
+      "reference": "R12",
+      "value": "680",
+      "mpn": "",
+      "x": 129.85,
+      "y": 128.85,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "models_3d": [
+        "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 128.37,
+        "min_y": 128.12,
+        "max_x": 131.33,
+        "max_y": 129.58
+      },
+      "courtyard_poly": [
+        [
+          [
+            131.33,
+            129.58
+          ],
+          [
+            128.37,
+            129.58
+          ],
+          [
+            128.37,
+            128.12
+          ],
+          [
+            131.33,
+            128.12
+          ]
+        ]
+      ],
+      "footprint": "R_0603_1608Metric",
+      "pad_nets": {
+        "1": {
+          "net": "+3V3_SW"
+        },
+        "2": {
+          "net": "/RS485_A"
+        }
+      },
+      "connected_nets": [
+        "+3V3_SW",
+        "/RS485_A"
+      ]
+    },
+    {
+      "library": "Fiducial_1mm_Mask2mm",
+      "reference": "FID2",
+      "value": "Fiducial",
+      "mpn": "",
+      "x": 134.5,
+      "y": 65.5,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 1,
+      "exclude_from_bom": true,
+      "courtyard": {
+        "min_x": 133.25,
+        "min_y": 64.25,
+        "max_x": 135.75,
+        "max_y": 66.75
+      },
+      "courtyard_poly": [
+        [
+          [
+            135.75,
+            65.5
+          ],
+          [
+            135.726,
+            65.744
+          ],
+          [
+            135.655,
+            65.978
+          ],
+          [
+            135.539,
+            66.194
+          ],
+          [
+            135.384,
+            66.384
+          ],
+          [
+            135.194,
+            66.539
+          ],
+          [
+            134.978,
+            66.655
+          ],
+          [
+            134.744,
+            66.726
+          ],
+          [
+            134.5,
+            66.75
+          ],
+          [
+            134.256,
+            66.726
+          ],
+          [
+            134.022,
+            66.655
+          ],
+          [
+            133.806,
+            66.539
+          ],
+          [
+            133.616,
+            66.384
+          ],
+          [
+            133.461,
+            66.194
+          ],
+          [
+            133.345,
+            65.978
+          ],
+          [
+            133.274,
+            65.744
+          ],
+          [
+            133.25,
+            65.5
+          ],
+          [
+            133.274,
+            65.256
+          ],
+          [
+            133.345,
+            65.022
+          ],
+          [
+            133.461,
+            64.806
+          ],
+          [
+            133.616,
+            64.616
+          ],
+          [
+            133.806,
+            64.461
+          ],
+          [
+            134.022,
+            64.345
+          ],
+          [
+            134.256,
+            64.274
+          ],
+          [
+            134.5,
+            64.25
+          ],
+          [
+            134.744,
+            64.274
+          ],
+          [
+            134.978,
+            64.345
+          ],
+          [
+            135.194,
+            64.461
+          ],
+          [
+            135.384,
+            64.616
+          ],
+          [
+            135.539,
+            64.806
+          ],
+          [
+            135.655,
+            65.022
+          ],
+          [
+            135.726,
+            65.256
+          ]
+        ]
+      ],
+      "footprint": "Fiducial_1mm_Mask2mm",
+      "pad_nets": {},
+      "connected_nets": []
+    },
+    {
+      "library": "C_0603_1608Metric",
+      "reference": "C21",
+      "value": "100nF",
+      "mpn": "",
+      "x": 127.6,
+      "y": 119.4,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 2,
+      "models_3d": [
+        "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+      ],
+      "courtyard": {
+        "min_x": 126.12,
+        "min_y": 118.67,
+        "max_x": 129.08,
+        "max_y": 120.13
+      },
+      "courtyard_poly": [
+        [
+          [
+            129.08,
+            120.13
+          ],
+          [
+            126.12,
+            120.13
+          ],
+          [
+            126.12,
+            118.67
+          ],
+          [
+            129.08,
+            118.67
+          ]
+        ]
+      ],
+      "footprint": "C_0603_1608Metric",
+      "pad_nets": {
+        "1": {
+          "net": "+3V3_SW"
+        },
+        "2": {
+          "net": "GND"
+        }
+      },
+      "connected_nets": [
+        "+3V3_SW",
+        "GND"
+      ]
+    },
+    {
+      "library": "Fiducial_1mm_Mask2mm",
+      "reference": "FID1",
+      "value": "Fiducial",
+      "mpn": "",
+      "x": 105.0,
+      "y": 65.0,
+      "angle": 0.0,
+      "layer": "F.Cu",
+      "type": "smd",
+      "pad_count": 1,
+      "exclude_from_bom": true,
+      "courtyard": {
+        "min_x": 103.75,
+        "min_y": 63.75,
+        "max_x": 106.25,
+        "max_y": 66.25
+      },
+      "courtyard_poly": [
+        [
+          [
+            106.25,
+            65.0
+          ],
+          [
+            106.226,
+            65.244
+          ],
+          [
+            106.155,
+            65.478
+          ],
+          [
+            106.039,
+            65.694
+          ],
+          [
+            105.884,
+            65.884
+          ],
+          [
+            105.694,
+            66.039
+          ],
+          [
+            105.478,
+            66.155
+          ],
+          [
+            105.244,
+            66.226
+          ],
+          [
+            105.0,
+            66.25
+          ],
+          [
+            104.756,
+            66.226
+          ],
+          [
+            104.522,
+            66.155
+          ],
+          [
+            104.306,
+            66.039
+          ],
+          [
+            104.116,
+            65.884
+          ],
+          [
+            103.961,
+            65.694
+          ],
+          [
+            103.845,
+            65.478
+          ],
+          [
+            103.774,
+            65.244
+          ],
+          [
+            103.75,
+            65.0
+          ],
+          [
+            103.774,
+            64.756
+          ],
+          [
+            103.845,
+            64.522
+          ],
+          [
+            103.961,
+            64.306
+          ],
+          [
+            104.116,
+            64.116
+          ],
+          [
+            104.306,
+            63.961
+          ],
+          [
+            104.522,
+            63.845
+          ],
+          [
+            104.756,
+            63.774
+          ],
+          [
+            105.0,
+            63.75
+          ],
+          [
+            105.244,
+            63.774
+          ],
+          [
+            105.478,
+            63.845
+          ],
+          [
+            105.694,
+            63.961
+          ],
+          [
+            105.884,
+            64.116
+          ],
+          [
+            106.039,
+            64.306
+          ],
+          [
+            106.155,
+            64.522
+          ],
+          [
+            106.226,
+            64.756
+          ]
+        ]
+      ],
+      "footprint": "Fiducial_1mm_Mask2mm",
+      "pad_nets": {},
+      "connected_nets": []
+    },
+    {
+      "library": "TestPoint_Pad_D1.5mm",
+      "reference": "TP32",
+      "value": "RS485_A",
+      "mpn": "",
+      "x": 128.5,
+      "y": 129.5,
+      "angle": 0.0,
+      "layer": "B.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 127.25,
+        "min_y": 128.25,
+        "max_x": 129.75,
+        "max_y": 130.75
+      },
+      "courtyard_poly": [
+        [
+          [
+            129.75,
+            129.5
+          ],
+          [
+            129.726,
+            129.744
+          ],
+          [
+            129.655,
+            129.978
+          ],
+          [
+            129.539,
+            130.194
+          ],
+          [
+            129.384,
+            130.384
+          ],
+          [
+            129.194,
+            130.539
+          ],
+          [
+            128.978,
+            130.655
+          ],
+          [
+            128.744,
+            130.726
+          ],
+          [
+            128.5,
+            130.75
+          ],
+          [
+            128.256,
+            130.726
+          ],
+          [
+            128.022,
+            130.655
+          ],
+          [
+            127.806,
+            130.539
+          ],
+          [
+            127.616,
+            130.384
+          ],
+          [
+            127.461,
+            130.194
+          ],
+          [
+            127.345,
+            129.978
+          ],
+          [
+            127.274,
+            129.744
+          ],
+          [
+            127.25,
+            129.5
+          ],
+          [
+            127.274,
+            129.256
+          ],
+          [
+            127.345,
+            129.022
+          ],
+          [
+            127.461,
+            128.806
+          ],
+          [
+            127.616,
+            128.616
+          ],
+          [
+            127.806,
+            128.461
+          ],
+          [
+            128.022,
+            128.345
+          ],
+          [
+            128.256,
+            128.274
+          ],
+          [
+            128.5,
+            128.25
+          ],
+          [
+            128.744,
+            128.274
+          ],
+          [
+            128.978,
+            128.345
+          ],
+          [
+            129.194,
+            128.461
+          ],
+          [
+            129.384,
+            128.616
+          ],
+          [
+            129.539,
+            128.806
+          ],
+          [
+            129.655,
+            129.022
+          ],
+          [
+            129.726,
+            129.256
+          ]
+        ]
+      ],
+      "footprint": "TestPoint_Pad_D1.5mm",
+      "pad_nets": {
+        "1": {
+          "net": "/RS485_A"
+        }
+      },
+      "connected_nets": [
+        "/RS485_A"
+      ]
+    },
+    {
+      "library": "TestPoint_Pad_D1.5mm",
+      "reference": "TP2",
+      "value": "PE",
+      "mpn": "",
+      "x": 143.0,
+      "y": 134.199999,
+      "angle": 0.0,
+      "layer": "B.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 141.75,
+        "min_y": 132.95,
+        "max_x": 144.25,
+        "max_y": 135.45
+      },
+      "courtyard_poly": [
+        [
+          [
+            144.25,
+            134.2
+          ],
+          [
+            144.226,
+            134.444
+          ],
+          [
+            144.155,
+            134.678
+          ],
+          [
+            144.039,
+            134.894
+          ],
+          [
+            143.884,
+            135.084
+          ],
+          [
+            143.694,
+            135.239
+          ],
+          [
+            143.478,
+            135.355
+          ],
+          [
+            143.244,
+            135.426
+          ],
+          [
+            143.0,
+            135.45
+          ],
+          [
+            142.756,
+            135.426
+          ],
+          [
+            142.522,
+            135.355
+          ],
+          [
+            142.306,
+            135.239
+          ],
+          [
+            142.116,
+            135.084
+          ],
+          [
+            141.961,
+            134.894
+          ],
+          [
+            141.845,
+            134.678
+          ],
+          [
+            141.774,
+            134.444
+          ],
+          [
+            141.75,
+            134.2
+          ],
+          [
+            141.774,
+            133.956
+          ],
+          [
+            141.845,
+            133.722
+          ],
+          [
+            141.961,
+            133.506
+          ],
+          [
+            142.116,
+            133.316
+          ],
+          [
+            142.306,
+            133.161
+          ],
+          [
+            142.522,
+            133.045
+          ],
+          [
+            142.756,
+            132.974
+          ],
+          [
+            143.0,
+            132.95
+          ],
+          [
+            143.244,
+            132.974
+          ],
+          [
+            143.478,
+            133.045
+          ],
+          [
+            143.694,
+            133.161
+          ],
+          [
+            143.884,
+            133.316
+          ],
+          [
+            144.039,
+            133.506
+          ],
+          [
+            144.155,
+            133.722
+          ],
+          [
+            144.226,
+            133.956
+          ]
+        ]
+      ],
+      "footprint": "TestPoint_Pad_D1.5mm",
+      "pad_nets": {
+        "1": {
+          "net": "PE"
+        }
+      },
+      "connected_nets": [
+        "PE"
+      ]
+    },
+    {
+      "library": "TestPoint_Pad_D1.5mm",
+      "reference": "TP33",
+      "value": "RS485_B",
+      "mpn": "",
+      "x": 126.2,
+      "y": 124.0,
+      "angle": 0.0,
+      "layer": "B.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 124.95,
+        "min_y": 122.75,
+        "max_x": 127.45,
+        "max_y": 125.25
+      },
+      "courtyard_poly": [
+        [
+          [
+            127.45,
+            124.0
+          ],
+          [
+            127.426,
+            124.244
+          ],
+          [
+            127.355,
+            124.478
+          ],
+          [
+            127.239,
+            124.694
+          ],
+          [
+            127.084,
+            124.884
+          ],
+          [
+            126.894,
+            125.039
+          ],
+          [
+            126.678,
+            125.155
+          ],
+          [
+            126.444,
+            125.226
+          ],
+          [
+            126.2,
+            125.25
+          ],
+          [
+            125.956,
+            125.226
+          ],
+          [
+            125.722,
+            125.155
+          ],
+          [
+            125.506,
+            125.039
+          ],
+          [
+            125.316,
+            124.884
+          ],
+          [
+            125.161,
+            124.694
+          ],
+          [
+            125.045,
+            124.478
+          ],
+          [
+            124.974,
+            124.244
+          ],
+          [
+            124.95,
+            124.0
+          ],
+          [
+            124.974,
+            123.756
+          ],
+          [
+            125.045,
+            123.522
+          ],
+          [
+            125.161,
+            123.306
+          ],
+          [
+            125.316,
+            123.116
+          ],
+          [
+            125.506,
+            122.961
+          ],
+          [
+            125.722,
+            122.845
+          ],
+          [
+            125.956,
+            122.774
+          ],
+          [
+            126.2,
+            122.75
+          ],
+          [
+            126.444,
+            122.774
+          ],
+          [
+            126.678,
+            122.845
+          ],
+          [
+            126.894,
+            122.961
+          ],
+          [
+            127.084,
+            123.116
+          ],
+          [
+            127.239,
+            123.306
+          ],
+          [
+            127.355,
+            123.522
+          ],
+          [
+            127.426,
+            123.756
+          ]
+        ]
+      ],
+      "footprint": "TestPoint_Pad_D1.5mm",
+      "pad_nets": {
+        "1": {
+          "net": "/RS485_B"
+        }
+      },
+      "connected_nets": [
+        "/RS485_B"
+      ]
+    },
+    {
+      "library": "TestPoint_Pad_D1.5mm",
+      "reference": "TP7",
+      "value": "+5V",
+      "mpn": "",
+      "x": 126.2,
+      "y": 121.0,
+      "angle": 0.0,
+      "layer": "B.Cu",
+      "type": "unspecified",
+      "pad_count": 1,
+      "exclude_from_bom": true,
+      "exclude_from_pos": true,
+      "courtyard": {
+        "min_x": 124.95,
+        "min_y": 119.75,
+        "max_x": 127.45,
+        "max_y": 122.25
+      },
+      "courtyard_poly": [
+        [
+          [
+            127.45,
+            121.0
+          ],
+          [
+            127.426,
+            121.244
+          ],
+          [
+            127.355,
+            121.478
+          ],
+          [
+            127.239,
+            121.694
+          ],
+          [
+            127.084,
+            121.884
+          ],
+          [
+            126.894,
+            122.039
+          ],
+          [
+            126.678,
+            122.155
+          ],
+          [
+            126.444,
+            122.226
+          ],
+          [
+            126.2,
+            122.25
+          ],
+          [
+            125.956,
+            122.226
+          ],
+          [
+            125.722,
+            122.155
+          ],
+          [
+            125.506,
+            122.039
+          ],
+          [
+            125.316,
+            121.884
+          ],
+          [
+            125.161,
+            121.694
+          ],
+          [
+            125.045,
+            121.478
+          ],
+          [
+            124.974,
+            121.244
+          ],
+          [
+            124.95,
+            121.0
+          ],
+          [
+            124.974,
+            120.756
+          ],
+          [
+            125.045,
+            120.522
+          ],
+          [
+            125.161,
+            120.306
+          ],
+          [
+            125.316,
+            120.116
+          ],
+          [
+            125.506,
+            119.961
+          ],
+          [
+            125.722,
+            119.845
+          ],
+          [
+            125.956,
+            119.774
+          ],
+          [
+            126.2,
+            119.75
+          ],
+          [
+            126.444,
+            119.774
+          ],
+          [
+            126.678,
+            119.845
+          ],
+          [
+            126.894,
+            119.961
+          ],
+          [
+            127.084,
+            120.116
+          ],
+          [
+            127.239,
+            120.306
+          ],
+          [
+            127.355,
+            120.522
+          ],
+          [
+            127.426,
+            120.756
+          ]
+        ]
+      ],
+      "footprint": "TestPoint_Pad_D1.5mm",
+      "pad_nets": {
+        "1": {
+          "net": "+5V"
+        }
+      },
+      "connected_nets": [
+        "+5V"
+      ]
+    }
+  ],
+  "tracks": {
+    "segment_count": 105,
+    "arc_count": 0,
+    "width_distribution": {
+      "1.5": 13,
+      "1.0": 8,
+      "0.25": 52,
+      "0.5": 3,
+      "0.35": 15,
+      "0.22": 14
+    },
+    "layer_distribution": {
+      "B.Cu": 39,
+      "F.Cu": 66
+    }
+  },
+  "vias": {
+    "count": 20,
+    "size_distribution": {
+      "0.6/0.3": 20
+    },
+    "via_analysis": {
+      "type_breakdown": {
+        "through": {
+          "count": 20,
+          "size_distribution": {
+            "0.6/0.3": 20
+          }
+        }
+      },
+      "annular_ring": {
+        "min_mm": 0.15,
+        "max_mm": 0.15,
+        "distribution": {
+          "0.15": 20
+        }
+      },
+      "current_capacity": {
+        "drill_size_distribution": {
+          "0.3": 20
+        },
+        "min_drill_mm": 0.3,
+        "max_drill_mm": 0.3,
+        "total_vias": 20,
+        "ratings": [
+          {
+            "drill_mm": 0.3,
+            "count": 20,
+            "plating_area_mm2": 0.0236,
+            "approx_current_A": 7.9
+          }
+        ],
+        "min_pad_drill_mm": 1.0
+      }
+    }
+  },
+  "zones": [
+    {
+      "net": 6,
+      "net_name": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "clearance": 0.25,
+      "min_thickness": 0.2,
+      "thermal_gap": 0.25,
+      "thermal_bridge_width": 0.22,
+      "outline_points": 6,
+      "outline_area_mm2": 669.84,
+      "is_filled": true,
+      "outline_bbox": [
+        121.8,
+        112.7,
+        145.5,
+        142.5
+      ],
+      "name": "HW_GND_F_Cu",
+      "filled_area_mm2": 456.68,
+      "fill_region_count": 2,
+      "filled_bbox": [
+        122.265,
+        112.7,
+        145.5,
+        142.5
+      ],
+      "fill_ratio": 0.682
+    },
+    {
+      "net": 6,
+      "net_name": "GND",
+      "layers": [
+        "B.Cu"
+      ],
+      "clearance": 0.25,
+      "min_thickness": 0.2,
+      "thermal_gap": 0.25,
+      "thermal_bridge_width": 0.22,
+      "outline_points": 6,
+      "outline_area_mm2": 669.84,
+      "is_filled": true,
+      "outline_bbox": [
+        121.8,
+        112.7,
+        145.5,
+        142.5
+      ],
+      "name": "HW_GND_B_Cu",
+      "filled_area_mm2": 441.75,
+      "fill_region_count": 1,
+      "filled_bbox": [
+        122.265,
+        112.7,
+        145.5,
+        139.399
+      ],
+      "fill_ratio": 0.659
+    }
+  ],
+  "keepout_zones": [],
+  "connectivity": {
+    "total_nets_with_pads": 13,
+    "routed_nets": 13,
+    "unrouted_count": 0,
+    "routing_complete": true
+  },
+  "net_lengths": [
+    {
+      "net": "/AC_N",
+      "net_number": 1,
+      "total_length_mm": 75.193,
+      "segment_count": 7,
+      "via_count": 0,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 75.193,
+          "segments": 7
+        }
+      }
+    },
+    {
+      "net": "/AC_L",
+      "net_number": 4,
+      "total_length_mm": 46.469,
+      "segment_count": 4,
+      "via_count": 0,
+      "layers": {
+        "F.Cu": {
+          "length_mm": 46.469,
+          "segments": 4
+        }
+      }
+    },
+    {
+      "net": "/RS485_A",
+      "net_number": 8,
+      "total_length_mm": 38.244,
+      "segment_count": 20,
+      "via_count": 1,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 4.05,
+          "segments": 1
+        },
+        "F.Cu": {
+          "length_mm": 34.194,
+          "segments": 19
+        }
+      }
+    },
+    {
+      "net": "PE",
+      "net_number": 3,
+      "total_length_mm": 36.033,
+      "segment_count": 5,
+      "via_count": 0,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 36.033,
+          "segments": 5
+        }
+      }
+    },
+    {
+      "net": "/RS485_B",
+      "net_number": 7,
+      "total_length_mm": 35.622,
+      "segment_count": 17,
+      "via_count": 3,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 31.792,
+          "segments": 14
+        },
+        "F.Cu": {
+          "length_mm": 3.83,
+          "segments": 3
+        }
+      }
+    },
+    {
+      "net": "+3V3_SW",
+      "net_number": 9,
+      "total_length_mm": 32.761,
+      "segment_count": 13,
+      "via_count": 0,
+      "layers": {
+        "F.Cu": {
+          "length_mm": 32.761,
+          "segments": 13
+        }
+      }
+    },
+    {
+      "net": "+5V",
+      "net_number": 5,
+      "total_length_mm": 24.885,
+      "segment_count": 10,
+      "via_count": 0,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 8.989,
+          "segments": 2
+        },
+        "F.Cu": {
+          "length_mm": 15.896,
+          "segments": 8
+        }
+      }
+    },
+    {
+      "net": "RS485_DE",
+      "net_number": 12,
+      "total_length_mm": 12.777,
+      "segment_count": 7,
+      "via_count": 1,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 7.997,
+          "segments": 3
+        },
+        "F.Cu": {
+          "length_mm": 4.78,
+          "segments": 4
+        }
+      }
+    },
+    {
+      "net": "/RS485_TERM",
+      "net_number": 13,
+      "total_length_mm": 11.661,
+      "segment_count": 5,
+      "via_count": 0,
+      "layers": {
+        "F.Cu": {
+          "length_mm": 11.661,
+          "segments": 5
+        }
+      }
+    },
+    {
+      "net": "/AC_L_IN",
+      "net_number": 2,
+      "total_length_mm": 11.549,
+      "segment_count": 2,
+      "via_count": 0,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 11.549,
+          "segments": 2
+        }
+      }
+    },
+    {
+      "net": "RS485_TX",
+      "net_number": 10,
+      "total_length_mm": 9.601,
+      "segment_count": 4,
+      "via_count": 1,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 6.441,
+          "segments": 3
+        },
+        "F.Cu": {
+          "length_mm": 3.16,
+          "segments": 1
+        }
+      }
+    },
+    {
+      "net": "RS485_RX",
+      "net_number": 11,
+      "total_length_mm": 9.219,
+      "segment_count": 3,
+      "via_count": 1,
+      "layers": {
+        "B.Cu": {
+          "length_mm": 7.759,
+          "segments": 2
+        },
+        "F.Cu": {
+          "length_mm": 1.46,
+          "segments": 1
+        }
+      }
+    },
+    {
+      "net": "GND",
+      "net_number": 6,
+      "total_length_mm": 8.936,
+      "segment_count": 8,
+      "via_count": 13,
+      "layers": {
+        "F.Cu": {
+          "length_mm": 8.936,
+          "segments": 8
+        }
+      }
+    }
+  ],
+  "power_net_routing": [
+    {
+      "net": "+3V3_SW",
+      "track_count": 13,
+      "total_length_mm": 32.76,
+      "min_width_mm": 0.25,
+      "max_width_mm": 0.35,
+      "widths_used": [
+        0.25,
+        0.35
+      ]
+    },
+    {
+      "net": "+5V",
+      "track_count": 10,
+      "total_length_mm": 24.88,
+      "min_width_mm": 0.25,
+      "max_width_mm": 1.0,
+      "widths_used": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "net": "GND",
+      "track_count": 8,
+      "total_length_mm": 8.94,
+      "min_width_mm": 0.25,
+      "max_width_mm": 0.35,
+      "widths_used": [
+        0.25,
+        0.35
+      ]
+    }
+  ],
+  "power_net_resolution": {
+    "power": [
+      "+3V3_SW",
+      "+5V",
+      "GND"
+    ],
+    "ground": [
+      "GND"
+    ],
+    "source": "heuristic"
+  },
+  "decoupling_placement": [
+    {
+      "ic": "U6",
+      "value": "SN65HVD72DR",
+      "layer": "F.Cu",
+      "nearby_caps": [
+        {
+          "cap": "C21",
+          "value": "100nF",
+          "distance_mm": 1.99,
+          "shared_nets": [
+            "+3V3_SW"
+          ],
+          "same_side": true
+        }
+      ],
+      "closest_cap_mm": 1.99,
+      "gnd_only_caps": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "decoupling_proximity": [
+    {
+      "ic_ref": "U6",
+      "cap_ref": "C21",
+      "distance_mm": 1.99,
+      "cap_value": "100nF",
+      "same_side": true,
+      "shared_nets": [
+        "+3V3_SW"
+      ]
+    }
+  ],
+  "ground_domains": {
+    "domain_count": 1,
+    "domains": [
+      {
+        "net": "GND",
+        "net_number": 6,
+        "component_count": 9,
+        "components": [
+          "C21",
+          "C3",
+          "C4",
+          "D7",
+          "J4",
+          "J_B2B_A",
+          "PS1",
+          "R13",
+          "U6"
+        ],
+        "has_zone": true,
+        "zone_layers": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      }
+    ],
+    "multi_domain_components": []
+  },
+  "layer_transitions": [
+    {
+      "net": "/RS485_B",
+      "net_number": 7,
+      "copper_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "layer_count": 2,
+      "via_count": 3,
+      "via_positions": [
+        {
+          "x": 127.97,
+          "y": 123.3,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "x": 125.1,
+          "y": 127.0,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        },
+        {
+          "x": 131.7,
+          "y": 130.2,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "/RS485_A",
+      "net_number": 8,
+      "copper_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "layer_count": 2,
+      "via_count": 1,
+      "via_positions": [
+        {
+          "x": 132.55,
+          "y": 129.5,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "RS485_TX",
+      "net_number": 10,
+      "copper_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "layer_count": 2,
+      "via_count": 1,
+      "via_positions": [
+        {
+          "x": 130.5,
+          "y": 123.65,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "RS485_RX",
+      "net_number": 11,
+      "copper_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "layer_count": 2,
+      "via_count": 1,
+      "via_positions": [
+        {
+          "x": 126.7,
+          "y": 125.35,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    },
+    {
+      "net": "RS485_DE",
+      "net_number": 12,
+      "copper_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "layer_count": 2,
+      "via_count": 1,
+      "via_positions": [
+        {
+          "x": 129.23,
+          "y": 124.8,
+          "layers": [
+            "F.Cu",
+            "B.Cu"
+          ]
+        }
+      ]
+    }
+  ],
+  "silkscreen": {
+    "board_text_count": 19,
+    "refs_visible_on_silk": 25,
+    "refs_hidden_on_silk": 1,
+    "board_texts": [
+      {
+        "text": "FUSE",
+        "layer": "F.SilkS",
+        "x": 106.3,
+        "y": 102.72
+      },
+      {
+        "text": "N",
+        "layer": "F.SilkS",
+        "x": 107.76,
+        "y": 131.32
+      },
+      {
+        "text": "B2B",
+        "layer": "F.SilkS",
+        "x": 138.96,
+        "y": 123.3
+      },
+      {
+        "text": "L",
+        "layer": "F.SilkS",
+        "x": 102.68,
+        "y": 131.32
+      },
+      {
+        "text": "230VAC HAZARD",
+        "layer": "F.SilkS",
+        "x": 111.0,
+        "y": 100.5
+      },
+      {
+        "text": "NC",
+        "layer": "F.SilkS",
+        "x": 112.84,
+        "y": 131.32
+      },
+      {
+        "text": "PE",
+        "layer": "F.SilkS",
+        "x": 117.92,
+        "y": 131.32
+      },
+      {
+        "text": "LoRa Modbus Base",
+        "layer": "F.SilkS",
+        "x": 115.0,
+        "y": 65.0
+      },
+      {
+        "text": "GND",
+        "layer": "B.SilkS",
+        "x": 139.14,
+        "y": 132.12
+      },
+      {
+        "text": "230VAC",
+        "layer": "B.SilkS",
+        "x": 110.3,
+        "y": 131.0
+      },
+      {
+        "text": "NC",
+        "layer": "B.SilkS",
+        "x": 112.84,
+        "y": 132.12
+      },
+      {
+        "text": "PE",
+        "layer": "B.SilkS",
+        "x": 117.92,
+        "y": 132.12
+      },
+      {
+        "text": "RS-485",
+        "layer": "B.SilkS",
+        "x": 132.9,
+        "y": 133.8
+      },
+      {
+        "text": "A",
+        "layer": "B.SilkS",
+        "x": 128.08,
+        "y": 132.12
+      },
+      {
+        "text": "PE",
+        "layer": "B.SilkS",
+        "x": 143.32,
+        "y": 132.12
+      },
+      {
+        "text": "B",
+        "layer": "B.SilkS",
+        "x": 133.16,
+        "y": 135.7
+      },
+      {
+        "text": "120R",
+        "layer": "B.SilkS",
+        "x": 140.5,
+        "y": 130.0
+      },
+      {
+        "text": "L",
+        "layer": "B.SilkS",
+        "x": 102.68,
+        "y": 132.12
+      },
+      {
+        "text": "N",
+        "layer": "B.SilkS",
+        "x": 107.76,
+        "y": 132.12
+      }
+    ],
+    "hidden_refs": [
+      "R12"
+    ],
+    "user_silk_texts": [
+      {
+        "footprint": "PS1",
+        "text": "+V"
+      },
+      {
+        "footprint": "PS1",
+        "text": "AC/L"
+      },
+      {
+        "footprint": "PS1",
+        "text": "AC/N"
+      },
+      {
+        "footprint": "PS1",
+        "text": "-V"
+      }
+    ],
+    "documentation_warnings": [
+      {
+        "type": "missing_revision",
+        "severity": "warning",
+        "message": "No revision marking found in silkscreen. Add a revision label (e.g., 'Rev A', 'V1.0') to track board versions."
+      },
+      {
+        "type": "missing_connector_labels",
+        "severity": "suggestion",
+        "components": [
+          "J1",
+          "J_B2B_A",
+          "J4"
+        ],
+        "message": "Connectors (3+ pins) without silkscreen labels: ['J1', 'J_B2B_A', 'J4']. Consider adding pin names, signal names, or connector function labels."
+      }
+    ],
+    "fab_notes_completeness": {
+      "checks": {
+        "ipc_class": false,
+        "surface_finish": false,
+        "board_thickness": false,
+        "copper_weight": false,
+        "solder_mask": false,
+        "material": false
+      },
+      "missing": [
+        "ipc class",
+        "surface finish",
+        "board thickness",
+        "copper weight",
+        "solder mask",
+        "material"
+      ],
+      "completeness_pct": 0,
+      "status": "warning"
+    },
+    "silkscreen_completeness": {
+      "checks": {
+        "revision_marking": false,
+        "board_name": true,
+        "ref_designators_visible": true,
+        "connector_labels": false,
+        "polarity_markers": true
+      },
+      "missing": [
+        "revision marking",
+        "connector labels"
+      ],
+      "completeness_pct": 60,
+      "status": "warning"
+    }
+  },
+  "board_metadata": {
+    "paper": "A4"
+  },
+  "net_classes": [
+    {
+      "name": "Default",
+      "clearance": 0.2,
+      "track_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3,
+      "diff_pair_width": 0.2,
+      "diff_pair_gap": 0.25
+    },
+    {
+      "name": "Analog",
+      "clearance": 0.22,
+      "track_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3,
+      "diff_pair_width": 0.2,
+      "diff_pair_gap": 0.25,
+      "nets": [
+        "*_FB",
+        "*ADC_*",
+        "*VREF*",
+        "*SENSE*"
+      ]
+    },
+    {
+      "name": "Clock",
+      "clearance": 0.2,
+      "track_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3,
+      "diff_pair_width": 0.2,
+      "diff_pair_gap": 0.25,
+      "nets": [
+        "*HSE_*",
+        "*LSE_*",
+        "*XTAL*",
+        "*_SCK",
+        "*SWCLK*"
+      ]
+    },
+    {
+      "name": "Diff_RS485",
+      "clearance": 0.2,
+      "track_width": 0.25,
+      "via_diameter": 0.6,
+      "via_drill": 0.3,
+      "diff_pair_width": 0.25,
+      "diff_pair_gap": 0.25,
+      "nets": [
+        "*RS485_A*",
+        "*RS485_B*",
+        "*CAN_H*",
+        "*CAN_L*"
+      ]
+    },
+    {
+      "name": "Diff_USB",
+      "clearance": 0.2,
+      "track_width": 0.2,
+      "via_diameter": 0.6,
+      "via_drill": 0.3,
+      "diff_pair_width": 0.2,
+      "diff_pair_gap": 0.15,
+      "nets": [
+        "*USB_D*",
+        "*USB_P*",
+        "*USB_N*"
+      ]
+    },
+    {
+      "name": "Mains_HV",
+      "clearance": 2.5,
+      "track_width": 1.0,
+      "via_diameter": 1.2,
+      "via_drill": 0.6,
+      "diff_pair_width": 0.2,
+      "diff_pair_gap": 0.25,
+      "nets": [
+        "/AC_L",
+        "/AC_L_IN",
+        "/AC_N",
+        "*AC_L*",
+        "*AC_N*",
+        "*MAINS_*",
+        "*HV_*"
+      ]
+    },
+    {
+      "name": "PE_Earth",
+      "clearance": 1.5,
+      "track_width": 1.0,
+      "via_diameter": 1.2,
+      "via_drill": 0.6,
+      "diff_pair_width": 0.2,
+      "diff_pair_gap": 0.25,
+      "nets": [
+        "PE",
+        "*EARTH*",
+        "*SHIELD*"
+      ]
+    },
+    {
+      "name": "Power_LV",
+      "clearance": 0.2,
+      "track_width": 0.98,
+      "via_diameter": 0.7,
+      "via_drill": 0.35,
+      "diff_pair_width": 0.2,
+      "diff_pair_gap": 0.25,
+      "nets": [
+        "GND",
+        "GNDA",
+        "+3V3*",
+        "+5V*",
+        "+12V*",
+        "+24V*",
+        "VIN*",
+        "VBUS*",
+        "VBAT*"
+      ]
+    },
+    {
+      "name": "Power_SW",
+      "clearance": 0.3,
+      "track_width": 0.98,
+      "via_diameter": 0.7,
+      "via_drill": 0.35,
+      "diff_pair_width": 0.2,
+      "diff_pair_gap": 0.25,
+      "nets": [
+        "*BUCK_SW*",
+        "*_SW_NODE*",
+        "*_LX"
+      ]
+    },
+    {
+      "name": "RF_50R",
+      "clearance": 0.35,
+      "track_width": 0.33,
+      "via_diameter": 0.6,
+      "via_drill": 0.3,
+      "diff_pair_width": 0.2,
+      "diff_pair_gap": 0.25,
+      "nets": [
+        "*RF_OUT*",
+        "*RF_IN*",
+        "*ANT_RF*"
+      ]
+    }
+  ],
+  "project_settings": {
+    "source": "LoRa_Modbus_Base.kicad_pro",
+    "net_classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25
+      },
+      {
+        "name": "Analog",
+        "clearance": 0.22,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "nets": [
+          "*_FB",
+          "*ADC_*",
+          "*VREF*",
+          "*SENSE*"
+        ]
+      },
+      {
+        "name": "Clock",
+        "clearance": 0.2,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "nets": [
+          "*HSE_*",
+          "*LSE_*",
+          "*XTAL*",
+          "*_SCK",
+          "*SWCLK*"
+        ]
+      },
+      {
+        "name": "Diff_RS485",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.25,
+        "diff_pair_gap": 0.25,
+        "nets": [
+          "*RS485_A*",
+          "*RS485_B*",
+          "*CAN_H*",
+          "*CAN_L*"
+        ]
+      },
+      {
+        "name": "Diff_USB",
+        "clearance": 0.2,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.15,
+        "nets": [
+          "*USB_D*",
+          "*USB_P*",
+          "*USB_N*"
+        ]
+      },
+      {
+        "name": "Mains_HV",
+        "clearance": 2.5,
+        "track_width": 1.0,
+        "via_diameter": 1.2,
+        "via_drill": 0.6,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "nets": [
+          "/AC_L",
+          "/AC_L_IN",
+          "/AC_N",
+          "*AC_L*",
+          "*AC_N*",
+          "*MAINS_*",
+          "*HV_*"
+        ]
+      },
+      {
+        "name": "PE_Earth",
+        "clearance": 1.5,
+        "track_width": 1.0,
+        "via_diameter": 1.2,
+        "via_drill": 0.6,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "nets": [
+          "PE",
+          "*EARTH*",
+          "*SHIELD*"
+        ]
+      },
+      {
+        "name": "Power_LV",
+        "clearance": 0.2,
+        "track_width": 0.98,
+        "via_diameter": 0.7,
+        "via_drill": 0.35,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "nets": [
+          "GND",
+          "GNDA",
+          "+3V3*",
+          "+5V*",
+          "+12V*",
+          "+24V*",
+          "VIN*",
+          "VBUS*",
+          "VBAT*"
+        ]
+      },
+      {
+        "name": "Power_SW",
+        "clearance": 0.3,
+        "track_width": 0.98,
+        "via_diameter": 0.7,
+        "via_drill": 0.35,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "nets": [
+          "*BUCK_SW*",
+          "*_SW_NODE*",
+          "*_LX"
+        ]
+      },
+      {
+        "name": "RF_50R",
+        "clearance": 0.35,
+        "track_width": 0.33,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "nets": [
+          "*RF_OUT*",
+          "*RF_IN*",
+          "*ANT_RF*"
+        ]
+      }
+    ],
+    "design_rules": {
+      "min_clearance": 0.15,
+      "min_connection": 0.0,
+      "min_copper_edge_clearance": 0.5,
+      "min_groove_width": 0.0,
+      "min_hole_clearance": 0.25,
+      "min_hole_to_hole": 0.254,
+      "min_microvia_diameter": 0.2,
+      "min_microvia_drill": 0.1,
+      "min_resolved_spokes": 2,
+      "min_silk_clearance": 0.15,
+      "min_text_height": 0.8,
+      "min_text_thickness": 0.15,
+      "min_through_hole_diameter": 0.3,
+      "min_track_width": 0.15,
+      "min_via_annular_width": 0.125,
+      "min_via_diameter": 0.5
+    },
+    "custom_rules": [
+      {
+        "name": "JLCPCB_Basic_Min_Track_Width",
+        "constraints": [
+          {
+            "type": "track_width",
+            "min": 0.15
+          }
+        ]
+      },
+      {
+        "name": "JLCPCB_Basic_Min_Via_Drill_And_Annular",
+        "condition": "A.Type == 'Via'",
+        "constraints": [
+          {
+            "type": "hole_size",
+            "min": 0.2
+          },
+          {
+            "type": "annular_width",
+            "min": 0.125
+          }
+        ]
+      },
+      {
+        "name": "JLCPCB_Basic_Board_Edge_Clearance",
+        "constraints": [
+          {
+            "type": "edge_clearance",
+            "min": 0.5
+          }
+        ]
+      },
+      {
+        "name": "JLCPCB_Basic_NPTH_Hole_Clearance",
+        "condition": "A.Pad_Type == 'NPTH'",
+        "constraints": [
+          {
+            "type": "hole_clearance",
+            "min": 0.5
+          }
+        ]
+      },
+      {
+        "name": "Clock_And_Analog_Track_Spacing",
+        "condition": "A.Type == 'Track' && B.Type == 'Track' && (A.NetClass == 'Clock' || A.NetClass == 'Analog')",
+        "constraints": [
+          {
+            "type": "clearance",
+            "min": 0.22
+          }
+        ]
+      },
+      {
+        "name": "Power_SW_Track_Clearance",
+        "condition": "A.Type == 'Track' && B.Type == 'Track' && A.NetClass == 'Power_SW'",
+        "constraints": [
+          {
+            "type": "clearance",
+            "min": 0.3
+          }
+        ]
+      },
+      {
+        "name": "RF_50R_Track_Clearance",
+        "condition": "A.Type == 'Track' && B.Type == 'Track' && A.NetClass == 'RF_50R'",
+        "constraints": [
+          {
+            "type": "clearance",
+            "min": 0.35
+          }
+        ]
+      },
+      {
+        "name": "Mains_HV_To_SELV_Reinforced_Isolation",
+        "condition": "A.NetClass == 'Mains_HV' && B.NetName != '' && B.NetClass != 'Mains_HV' && B.NetClass != 'PE_Earth'",
+        "constraints": [
+          {
+            "type": "clearance",
+            "min": 6.4
+          }
+        ]
+      },
+      {
+        "name": "Mains_HV_Line_To_Neutral_And_PE",
+        "condition": "A.NetClass == 'Mains_HV' && (B.NetClass == 'Mains_HV' || B.NetClass == 'PE_Earth')",
+        "constraints": [
+          {
+            "type": "clearance",
+            "min": 2.5
+          }
+        ]
+      },
+      {
+        "name": "Mains_HV_Min_Track_Width",
+        "condition": "A.NetClass == 'Mains_HV'",
+        "constraints": [
+          {
+            "type": "track_width",
+            "min": 0.8
+          }
+        ]
+      }
+    ],
+    "footprint_libs": [
+      {
+        "name": "LoRa_Modbus_Node",
+        "type": "KiCad",
+        "uri": "${KIPRJMOD}/../../lib/LoRa_Modbus_Node.pretty",
+        "descr": "Shared project footprints"
+      }
+    ]
+  },
+  "design_rule_compliance": {
+    "compliant": true,
+    "rules_checked": 4,
+    "rules_source": "LoRa_Modbus_Base.kicad_pro",
+    "net_class_summary": [
+      {
+        "name": "Analog",
+        "track_width_mm": 0.2,
+        "clearance_mm": 0.22,
+        "diff_pair_width_mm": 0.2,
+        "diff_pair_gap_mm": 0.25,
+        "nets_matched": 4
+      },
+      {
+        "name": "Clock",
+        "track_width_mm": 0.2,
+        "clearance_mm": 0.2,
+        "diff_pair_width_mm": 0.2,
+        "diff_pair_gap_mm": 0.25,
+        "nets_matched": 5
+      },
+      {
+        "name": "Diff_RS485",
+        "track_width_mm": 0.25,
+        "clearance_mm": 0.2,
+        "diff_pair_width_mm": 0.25,
+        "diff_pair_gap_mm": 0.25,
+        "nets_matched": 4
+      },
+      {
+        "name": "Diff_USB",
+        "track_width_mm": 0.2,
+        "clearance_mm": 0.2,
+        "diff_pair_width_mm": 0.2,
+        "diff_pair_gap_mm": 0.15,
+        "nets_matched": 3
+      },
+      {
+        "name": "Mains_HV",
+        "track_width_mm": 1.0,
+        "clearance_mm": 2.5,
+        "diff_pair_width_mm": 0.2,
+        "diff_pair_gap_mm": 0.25,
+        "nets_matched": 7
+      },
+      {
+        "name": "PE_Earth",
+        "track_width_mm": 1.0,
+        "clearance_mm": 1.5,
+        "diff_pair_width_mm": 0.2,
+        "diff_pair_gap_mm": 0.25,
+        "nets_matched": 3
+      },
+      {
+        "name": "Power_LV",
+        "track_width_mm": 0.98,
+        "clearance_mm": 0.2,
+        "diff_pair_width_mm": 0.2,
+        "diff_pair_gap_mm": 0.25,
+        "nets_matched": 9
+      },
+      {
+        "name": "Power_SW",
+        "track_width_mm": 0.98,
+        "clearance_mm": 0.3,
+        "diff_pair_width_mm": 0.2,
+        "diff_pair_gap_mm": 0.25,
+        "nets_matched": 3
+      },
+      {
+        "name": "RF_50R",
+        "track_width_mm": 0.33,
+        "clearance_mm": 0.35,
+        "diff_pair_width_mm": 0.2,
+        "diff_pair_gap_mm": 0.25,
+        "nets_matched": 3
+      }
+    ],
+    "custom_rules_count": 10,
+    "conditional_rules_skipped": [
+      "Clock_And_Analog_Track_Spacing",
+      "JLCPCB_Basic_Min_Via_Drill_And_Annular",
+      "JLCPCB_Basic_NPTH_Hole_Clearance",
+      "Mains_HV_Line_To_Neutral_And_PE",
+      "Mains_HV_Min_Track_Width",
+      "Mains_HV_To_SELV_Reinforced_Isolation",
+      "Power_SW_Track_Clearance",
+      "RF_50R_Track_Clearance"
+    ],
+    "conditional_rules_skipped_count": 8,
+    "conditional_rules_note": "8 conditional rules not evaluated (condition support: none) \u2014 not applied board-wide"
+  },
+  "dfm_summary": {
+    "dfm_tier": "standard",
+    "metrics": {
+      "min_track_width_mm": 0.22,
+      "approx_min_spacing_mm": 0.8069,
+      "min_drill_mm": 0.3,
+      "min_annular_ring_mm": 0.15,
+      "board_width_mm": 46.0,
+      "board_height_mm": 83.0
+    },
+    "violation_count": 0
+  },
+  "placement_density": {
+    "board_area_cm2": 38.18,
+    "front_density_per_cm2": 0.6,
+    "back_density_per_cm2": 0.1
+  },
+  "board_thickness_mm": 1.6,
+  "copper_presence_summary": [
+    {
+      "opposite_layer_nets": "GND",
+      "component_count": 12,
+      "components": [
+        "C21",
+        "C3",
+        "C4",
+        "D7",
+        "FID3",
+        "R12",
+        "R13",
+        "R18",
+        "TP2",
+        "TP32",
+        "TP33",
+        "U6"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "net": "+3V3_SW",
+      "net_number": 9,
+      "min_track_width_mm": 0.25,
+      "max_track_width_mm": 0.35,
+      "track_widths_used": [
+        0.25,
+        0.35
+      ],
+      "copper_layers": [
+        "F.Cu"
+      ],
+      "segment_count": 13,
+      "via_count": 0,
+      "detector": "analyze_current_capacity",
+      "rule_id": "CC-DET",
+      "category": "current_capacity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Power net +3V3_SW: 0.25mm min trace",
+      "description": "Power/ground net +3V3_SW: min trace 0.25mm, max 0.35mm, 13 segments.",
+      "components": [],
+      "nets": [
+        "+3V3_SW"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Current Capacity",
+        "impact": "Power delivery",
+        "standard_ref": "IPC-2221"
+      },
+      "stages": [
+        "layout",
+        "pre_fab"
+      ],
+      "finding_id": "pcb:CC-DET-+3v3_sw"
+    },
+    {
+      "net": "+5V",
+      "net_number": 5,
+      "min_track_width_mm": 0.25,
+      "max_track_width_mm": 1.0,
+      "track_widths_used": [
+        0.25,
+        0.5,
+        1.0
+      ],
+      "copper_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "segment_count": 10,
+      "via_count": 0,
+      "detector": "analyze_current_capacity",
+      "rule_id": "CC-DET",
+      "category": "current_capacity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Power net +5V: 0.25mm min trace",
+      "description": "Power/ground net +5V: min trace 0.25mm, max 1.0mm, 10 segments.",
+      "components": [],
+      "nets": [
+        "+5V"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Current Capacity",
+        "impact": "Power delivery",
+        "standard_ref": "IPC-2221"
+      },
+      "stages": [
+        "layout",
+        "pre_fab"
+      ],
+      "finding_id": "pcb:CC-DET-+5v"
+    },
+    {
+      "net": "GND",
+      "net_number": 6,
+      "min_track_width_mm": 0.25,
+      "max_track_width_mm": 0.35,
+      "track_widths_used": [
+        0.25,
+        0.35
+      ],
+      "copper_layers": [
+        "F.Cu"
+      ],
+      "segment_count": 8,
+      "via_count": 13,
+      "via_drill_sizes_mm": [
+        0.3
+      ],
+      "zones": [
+        {
+          "layers": [
+            "F.Cu"
+          ],
+          "filled_area_mm2": 456.68,
+          "min_thickness": 0.2
+        },
+        {
+          "layers": [
+            "B.Cu"
+          ],
+          "filled_area_mm2": 441.75,
+          "min_thickness": 0.2
+        }
+      ],
+      "detector": "analyze_current_capacity",
+      "rule_id": "CC-DET",
+      "category": "current_capacity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Power net GND: 0.25mm min trace",
+      "description": "Power/ground net GND: min trace 0.25mm, max 0.35mm, 8 segments.",
+      "components": [],
+      "nets": [
+        "GND"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Current Capacity",
+        "impact": "Power delivery",
+        "standard_ref": "IPC-2221"
+      },
+      "stages": [
+        "layout",
+        "pre_fab"
+      ],
+      "finding_id": "pcb:CC-DET-gnd"
+    },
+    {
+      "component": "F1",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under F1",
+      "description": "Component F1 has no copper zone on the opposite layer.",
+      "components": [
+        "F1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:f1"
+    },
+    {
+      "component": "FID1",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under FID1",
+      "description": "Component FID1 has no copper zone on the opposite layer.",
+      "components": [
+        "FID1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:fid1"
+    },
+    {
+      "component": "FID2",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under FID2",
+      "description": "Component FID2 has no copper zone on the opposite layer.",
+      "components": [
+        "FID2"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:fid2"
+    },
+    {
+      "component": "H1",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under H1",
+      "description": "Component H1 has no copper zone on the opposite layer.",
+      "components": [
+        "H1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:h1"
+    },
+    {
+      "component": "H2",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under H2",
+      "description": "Component H2 has no copper zone on the opposite layer.",
+      "components": [
+        "H2"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:h2"
+    },
+    {
+      "component": "H3",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under H3",
+      "description": "Component H3 has no copper zone on the opposite layer.",
+      "components": [
+        "H3"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:h3"
+    },
+    {
+      "component": "H4",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under H4",
+      "description": "Component H4 has no copper zone on the opposite layer.",
+      "components": [
+        "H4"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:h4"
+    },
+    {
+      "component": "J1",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under J1",
+      "description": "Component J1 has no copper zone on the opposite layer.",
+      "components": [
+        "J1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:j1"
+    },
+    {
+      "component": "J4",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under J4",
+      "description": "Component J4 has no copper zone on the opposite layer.",
+      "components": [
+        "J4"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:j4"
+    },
+    {
+      "component": "JP3",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under JP3",
+      "description": "Component JP3 has no copper zone on the opposite layer.",
+      "components": [
+        "JP3"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:jp3"
+    },
+    {
+      "component": "J_B2B_A",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under J_B2B_A",
+      "description": "Component J_B2B_A has no copper zone on the opposite layer.",
+      "components": [
+        "J_B2B_A"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:j_b2b_a"
+    },
+    {
+      "component": "PS1",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under PS1",
+      "description": "Component PS1 has no copper zone on the opposite layer.",
+      "components": [
+        "PS1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:ps1"
+    },
+    {
+      "component": "RV1",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under RV1",
+      "description": "Component RV1 has no copper zone on the opposite layer.",
+      "components": [
+        "RV1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:rv1"
+    },
+    {
+      "component": "TP7",
+      "detector": "analyze_copper_presence",
+      "rule_id": "CP-002",
+      "category": "copper_integrity",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "geometry",
+      "summary": "No opposite-layer copper under TP7",
+      "description": "Component TP7 has no copper zone on the opposite layer.",
+      "components": [
+        "TP7"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Copper Integrity",
+        "impact": "Return path / shielding",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:CP-002:tp7"
+    },
+    {
+      "side": "B.Cu",
+      "fiducial_count": 0,
+      "fiducial_refs": [],
+      "smd_component_count": 4,
+      "finest_smd_pad_dim_mm": 1.5,
+      "detector": "analyze_fiducials",
+      "rule_id": "FD-001",
+      "category": "assembly",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "No fiducials on B.Cu (4 SMD components) (finest pad dim 1.50mm \u2014 coarse pitch only)",
+      "description": "B.Cu has 0 fiducial(s) but 4 SMD components. Assembly machines need >= 3 fiducials for accurate placement.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Add fiducial markers for pick-and-place alignment (3 per side with SMD).",
+      "report_context": {
+        "section": "Assembly",
+        "impact": "Pick-and-place alignment",
+        "standard_ref": "IPC-7351"
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "pcb:FD-001:e10029d6a07d"
+    },
+    {
+      "side": "F.Cu",
+      "total_passives": 7,
+      "majority_angle": 0,
+      "majority_count": 5,
+      "deviator_count": 2,
+      "deviator_refs": [
+        "R13",
+        "RV1"
+      ],
+      "detector": "analyze_orientation_consistency",
+      "rule_id": "OR-001",
+      "category": "assembly",
+      "severity": "info",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "summary": "Orientation: 2 passives on F.Cu deviate from 0 deg majority",
+      "description": "2 of 7 passives on F.Cu are not at the majority 0 deg orientation.",
+      "components": [
+        "R13",
+        "RV1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Align passive component orientations for consistent pick-and-place.",
+      "report_context": {
+        "section": "Assembly",
+        "impact": "Pick-and-place efficiency",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:OR-001:r13"
+    },
+    {
+      "component": "H3",
+      "layer": "F.Cu",
+      "edge_clearance_mm": 0.65,
+      "detector": "analyze_placement",
+      "rule_id": "PM-002",
+      "category": "placement",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "H3 is 0.65mm from board edge (edge-mount footprint \u2014 by-design at board edge)",
+      "description": "Component H3 on F.Cu is only 0.65mm from the board edge, risking damage during depaneling or handling.",
+      "components": [
+        "H3"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Move H3 further from board edge (currently 0.65mm, recommend >= 1.0mm)",
+      "report_context": {
+        "section": "Placement",
+        "impact": "manufacturability",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:PM-002:h3"
+    },
+    {
+      "component": "J1",
+      "layer": "F.Cu",
+      "edge_clearance_mm": -0.11,
+      "detector": "analyze_placement",
+      "rule_id": "PM-002",
+      "category": "placement",
+      "severity": "error",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "J1 courtyard overhangs board edge by 0.11mm",
+      "description": "Component J1 on F.Cu has a courtyard extending 0.11mm past the board outline. If not intentional (castellated or edge-mount part), it will collide with the edge.",
+      "components": [
+        "J1"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Verify the overhang on J1 is intentional; if not, place it inside the outline.",
+      "report_context": {
+        "section": "Placement",
+        "impact": "manufacturability",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:PM-002:j1"
+    },
+    {
+      "component": "J4",
+      "layer": "F.Cu",
+      "edge_clearance_mm": -0.11,
+      "detector": "analyze_placement",
+      "rule_id": "PM-002",
+      "category": "placement",
+      "severity": "error",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "J4 courtyard overhangs board edge by 0.11mm",
+      "description": "Component J4 on F.Cu has a courtyard extending 0.11mm past the board outline. If not intentional (castellated or edge-mount part), it will collide with the edge.",
+      "components": [
+        "J4"
+      ],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Verify the overhang on J4 is intentional; if not, place it inside the outline.",
+      "report_context": {
+        "section": "Placement",
+        "impact": "manufacturability",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:PM-002:j4"
+    },
+    {
+      "total_signal_nets": 10,
+      "nets_with_test_points": 3,
+      "coverage_pct": 30.0,
+      "test_point_count": 4,
+      "detector": "analyze_test_point_coverage",
+      "rule_id": "TE-001",
+      "category": "testability",
+      "severity": "warning",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Test point coverage: 3/10 nets (30%)",
+      "description": "3 of 10 signal nets have test points (30% coverage).",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Add test points to improve ICT/flying probe coverage.",
+      "report_context": {
+        "section": "Testability",
+        "impact": "ICT accessibility",
+        "standard_ref": ""
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "pcb:TE-001:f0dfdb48a359"
+    },
+    {
+      "net": "GND",
+      "zone_layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "zone_area_mm2": 1339.7,
+      "via_count": 13,
+      "via_density_per_cm2": 1.0,
+      "drill_sizes_mm": [
+        0.3
+      ],
+      "detector": "analyze_thermal_vias",
+      "rule_id": "TS-DET",
+      "category": "thermal",
+      "severity": "info",
+      "confidence": "deterministic",
+      "evidence_source": "topology",
+      "summary": "Zone stitching: GND 13 vias",
+      "description": "Zone stitching on net GND: 13 vias across layers ['B.Cu', 'F.Cu'].",
+      "components": [],
+      "nets": [
+        "GND"
+      ],
+      "pins": [],
+      "recommendation": "",
+      "report_context": {
+        "section": "Thermal",
+        "impact": "Thermal/ground plane connectivity",
+        "standard_ref": ""
+      },
+      "stages": [
+        "layout"
+      ],
+      "finding_id": "pcb:TS-DET-gnd"
+    }
+  ],
+  "assessments": [],
+  "trust_summary": {
+    "total_findings": 24,
+    "trust_level": "high",
+    "by_confidence": {
+      "deterministic": 23,
+      "heuristic": 1,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 10,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 14,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 0.0
+  },
+  "summary": {
+    "total_findings": 24,
+    "by_severity": {
+      "error": 2,
+      "warning": 1,
+      "info": 21
+    }
+  },
+  "inputs": {
+    "source_files": [
+      "C:\\rms\\LoRa_Modbus_Node\\boards\\LoRa_Modbus_Base\\LoRa_Modbus_Base.kicad_pcb"
+    ],
+    "source_hashes": {
+      "C:\\rms\\LoRa_Modbus_Node\\boards\\LoRa_Modbus_Base\\LoRa_Modbus_Base.kicad_pcb": "824c5788af1b1bffc08a09e8009da0069e004d9554ee238d0c07faa8c2bb1267"
+    },
+    "run_id": "20261210T131505Z-472220",
+    "config_hash": null,
+    "upstream_artifacts": {}
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "design_intent": {
+    "product_class": "production",
+    "ipc_class": 2,
+    "target_market": "consumer",
+    "expected_lifetime_years": 5,
+    "operating_temp_range": [
+      -10,
+      70
+    ],
+    "preferred_passive_size": "0603",
+    "test_coverage_target": 0.85,
+    "approved_manufacturers": [],
+    "confidence": 0.6,
+    "detection_signals": [
+      "controlled impedance net classes present",
+      "4 test points (TP*) detected",
+      "3 fiducials detected"
+    ],
+    "source": {
+      "ipc_class": "auto",
+      "product_class": "auto",
+      "target_market": "auto",
+      "expected_lifetime_years": "auto",
+      "operating_temp_range": "auto",
+      "preferred_passive_size": "auto",
+      "test_coverage_target": "auto",
+      "approved_manufacturers": "auto"
+    }
+  },
+  "audience_summary": {
+    "designer": {
+      "total_findings": 24,
+      "by_severity": {
+        "error": 2,
+        "warning": 1,
+        "info": 21
+      },
+      "by_category": {
+        "current_capacity": 3,
+        "copper_integrity": 14,
+        "assembly": 2,
+        "placement": 3,
+        "testability": 1,
+        "thermal": 1
+      },
+      "top_issues": [
+        {
+          "component": "J1",
+          "layer": "F.Cu",
+          "edge_clearance_mm": -0.11,
+          "detector": "analyze_placement",
+          "rule_id": "PM-002",
+          "category": "placement",
+          "severity": "error",
+          "confidence": "deterministic",
+          "evidence_source": "topology",
+          "summary": "J1 courtyard overhangs board edge by 0.11mm",
+          "description": "Component J1 on F.Cu has a courtyard extending 0.11mm past the board outline. If not intentional (castellated or edge-mount part), it will collide with the edge.",
+          "components": [
+            "J1"
+          ],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Verify the overhang on J1 is intentional; if not, place it inside the outline.",
+          "report_context": {
+            "section": "Placement",
+            "impact": "manufacturability",
+            "standard_ref": ""
+          },
+          "stages": [
+            "layout"
+          ],
+          "finding_id": "pcb:PM-002:j1"
+        },
+        {
+          "component": "J4",
+          "layer": "F.Cu",
+          "edge_clearance_mm": -0.11,
+          "detector": "analyze_placement",
+          "rule_id": "PM-002",
+          "category": "placement",
+          "severity": "error",
+          "confidence": "deterministic",
+          "evidence_source": "topology",
+          "summary": "J4 courtyard overhangs board edge by 0.11mm",
+          "description": "Component J4 on F.Cu has a courtyard extending 0.11mm past the board outline. If not intentional (castellated or edge-mount part), it will collide with the edge.",
+          "components": [
+            "J4"
+          ],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Verify the overhang on J4 is intentional; if not, place it inside the outline.",
+          "report_context": {
+            "section": "Placement",
+            "impact": "manufacturability",
+            "standard_ref": ""
+          },
+          "stages": [
+            "layout"
+          ],
+          "finding_id": "pcb:PM-002:j4"
+        },
+        {
+          "total_signal_nets": 10,
+          "nets_with_test_points": 3,
+          "coverage_pct": 30.0,
+          "test_point_count": 4,
+          "detector": "analyze_test_point_coverage",
+          "rule_id": "TE-001",
+          "category": "testability",
+          "severity": "warning",
+          "confidence": "deterministic",
+          "evidence_source": "topology",
+          "summary": "Test point coverage: 3/10 nets (30%)",
+          "description": "3 of 10 signal nets have test points (30% coverage).",
+          "components": [],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Add test points to improve ICT/flying probe coverage.",
+          "report_context": {
+            "section": "Testability",
+            "impact": "ICT accessibility",
+            "standard_ref": ""
+          },
+          "stages": [
+            "pre_fab"
+          ],
+          "finding_id": "pcb:TE-001:f0dfdb48a359"
+        }
+      ]
+    },
+    "reviewer": {
+      "total_findings": 3,
+      "by_category": {
+        "placement": 2,
+        "testability": 1
+      },
+      "top_issues": [
+        {
+          "rule_id": "PM-002",
+          "severity": "error",
+          "summary": "J1 courtyard overhangs board edge by 0.11mm",
+          "recommendation": "Verify the overhang on J1 is intentional; if not, place it inside the outline.",
+          "category": "placement"
+        },
+        {
+          "rule_id": "PM-002",
+          "severity": "error",
+          "summary": "J4 courtyard overhangs board edge by 0.11mm",
+          "recommendation": "Verify the overhang on J4 is intentional; if not, place it inside the outline.",
+          "category": "placement"
+        },
+        {
+          "rule_id": "TE-001",
+          "severity": "warning",
+          "summary": "Test point coverage: 3/10 nets (30%)",
+          "recommendation": "Add test points to improve ICT/flying probe coverage.",
+          "category": "testability"
+        }
+      ]
+    },
+    "manager": {
+      "risk_level": "moderate",
+      "blocker_count": 2,
+      "warning_count": 1,
+      "stage_readiness": {
+        "schematic": "pass",
+        "layout": "needs_work",
+        "pre_fab": "needs_review",
+        "bring_up": "pass"
+      },
+      "one_liner": "2 errors, 1 warning across 2 categories. Layout stage has blockers."
+    }
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261210T131505Z-472220"
+  }
+}

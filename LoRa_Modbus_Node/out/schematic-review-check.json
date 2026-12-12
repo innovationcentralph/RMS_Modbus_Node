@@ -1,0 +1,375 @@
+{
+  "schematic": "C:\\rms\\LoRa_Modbus_Node\\LoRa_Modbus_Node.kicad_sch",
+  "mode": "pipeline",
+  "verdict": "PASS WITH WARNINGS",
+  "counts": {
+    "BLOCKER": 0,
+    "WARNING": 9,
+    "INFO": 1,
+    "UNVERIFIED": 0,
+    "WAIVED": 0,
+    "SKIPPED": 0
+  },
+  "inputs": {
+    "net": "C:\\rms\\LoRa_Modbus_Node\\out/LoRa_Modbus_Node.net",
+    "erc": "C:\\rms\\LoRa_Modbus_Node\\out/erc.json",
+    "bom": "C:\\rms\\LoRa_Modbus_Node\\out/bom.csv",
+    "kicad_happy": "C:\\rms\\LoRa_Modbus_Node\\out/kicad-happy.json",
+    "arch": "C:\\rms\\LoRa_Modbus_Node\\lora-modbus-node-architecture.json",
+    "drawio": "C:\\rms\\LoRa_Modbus_Node\\lora-modbus-node-block-diagram.drawio",
+    "pins": null,
+    "sourcing": null,
+    "house_rules": null
+  },
+  "stats": {
+    "sheets": 1,
+    "is_hierarchical": false,
+    "paper": "A2",
+    "kicad_version": "20250114",
+    "total_components": 114,
+    "dnp_components": 0,
+    "total_nets": 56,
+    "pwr_flags": 5,
+    "test_points": 39
+  },
+  "erc": {
+    "path": "C:\\rms\\LoRa_Modbus_Node\\out\\erc.json",
+    "errors": 0,
+    "warnings": 1,
+    "kicad_version": "9.0.4"
+  },
+  "kicad_happy": {
+    "path": "C:\\rms\\LoRa_Modbus_Node\\out\\kicad-happy.json",
+    "errors": 0,
+    "warnings": 4,
+    "info": 41
+  },
+  "active_ics": [
+    {
+      "ref": "PS1",
+      "value": "IRM-05-5",
+      "mpn": "IRM-05-5",
+      "lcsc": "C48603696",
+      "footprint": "LoRa_Modbus_Node:PWRM-TH_IRM-05-5"
+    },
+    {
+      "ref": "U1",
+      "value": "TPL5010DDCR",
+      "mpn": "TPL5010DDCR",
+      "lcsc": "C473912",
+      "footprint": "LoRa_Modbus_Node:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+    },
+    {
+      "ref": "U2",
+      "value": "W25Q32JVSNIQ",
+      "mpn": "W25Q32JVSNIQ",
+      "lcsc": "C5355146",
+      "footprint": "LoRa_Modbus_Node:SOP-8_L4.9-W3.9-P1.27-LS6.0-BL"
+    },
+    {
+      "ref": "U3",
+      "value": "TLV62569DBVR",
+      "mpn": "TLV62569DBVR",
+      "lcsc": "C141836",
+      "footprint": "LoRa_Modbus_Node:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
+    },
+    {
+      "ref": "U4",
+      "value": "STM32F103CBT6",
+      "mpn": "STM32F103CBT6",
+      "lcsc": "C8304",
+      "footprint": "LoRa_Modbus_Node:LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL"
+    },
+    {
+      "ref": "U5",
+      "value": "TPS22918DBVR",
+      "mpn": "TPS22918DBVR",
+      "lcsc": "C131941",
+      "footprint": "LoRa_Modbus_Node:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+    },
+    {
+      "ref": "U6",
+      "value": "SN65HVD72DR",
+      "mpn": "SN65HVD72DR",
+      "lcsc": "C48125",
+      "footprint": "LoRa_Modbus_Node:SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL"
+    },
+    {
+      "ref": "U7",
+      "value": "SX1262 module (Innov)",
+      "mpn": "",
+      "lcsc": "",
+      "footprint": "LoRa_Modbus_Node:SX12XX"
+    }
+  ],
+  "block_trace": [
+    {
+      "id": "j_ac",
+      "name": "AC input terminal",
+      "expected_part": "Phoenix 1715747 (4P 5.08)",
+      "matched_refs": [
+        "J1",
+        "J4"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "ac_prot",
+      "name": "Mains protection",
+      "expected_part": "XFCN PTF-77 (5\u00d720 holder) + Bourns MOV-14D471KTR",
+      "matched_refs": [
+        "F1",
+        "RV1"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "acdc",
+      "name": "Isolated AC-DC 5 V",
+      "expected_part": "Mean Well IRM-05-5",
+      "matched_refs": [
+        "PS1"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "buck",
+      "name": "3.3 V buck (+3V3_AO)",
+      "expected_part": "TI TLV62569DBVR",
+      "matched_refs": [
+        "U3"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "lsw",
+      "name": "3.3 V load switch (+3V3_SW)",
+      "expected_part": "TI TPS22918DBVR",
+      "matched_refs": [
+        "U5"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "j_485",
+      "name": "RS-485 terminal",
+      "expected_part": "Phoenix 1715747 (4P 5.08)",
+      "matched_refs": [
+        "J1",
+        "J4"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "p_485",
+      "name": "RS-485 protection",
+      "expected_part": "ProTek PSM712-LF-T7 (basic)",
+      "matched_refs": [
+        "D7"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "xcvr",
+      "name": "RS-485 transceiver",
+      "expected_part": "TI SN65HVD72DR",
+      "matched_refs": [
+        "U6"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "mcu",
+      "name": "MCU",
+      "expected_part": "STM32F103CBT6",
+      "matched_refs": [
+        "U4"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "lora",
+      "name": "LoRa radio module",
+      "expected_part": "SX1262 module (Innov)",
+      "matched_refs": [
+        "U7"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "ant",
+      "name": "Antenna path",
+      "expected_part": "u.FL \u2192 SMA bulkhead pigtail",
+      "matched_refs": [],
+      "status": "MATCH"
+    },
+    {
+      "id": "tpl",
+      "name": "Hang timer (power-cycle watchdog)",
+      "expected_part": "TI TPL5010DDCR",
+      "matched_refs": [
+        "U1"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "clocks",
+      "name": "Clocks",
+      "expected_part": "HD 7B008000I01 (8 MHz) + Epson 32.768 kHz",
+      "matched_refs": [
+        "Y2"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "flash",
+      "name": "Data buffer flash",
+      "expected_part": "Winbond W25Q32JVSNIQ",
+      "matched_refs": [
+        "U2"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "svc",
+      "name": "Service, debug & FTDI headers",
+      "expected_part": "J3 (FTSH-105-01-L-DV-K) + J2 (4P FTDI)",
+      "matched_refs": [
+        "J3"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "leds",
+      "name": "Indicators",
+      "expected_part": "Lite-On LTST-C191KRKT \u00d75",
+      "matched_refs": [
+        "D1",
+        "D3",
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "id": "button",
+      "name": "Buttons",
+      "expected_part": "C&K KSC221JLFS \u00d72",
+      "matched_refs": [
+        "SW1",
+        "SW2"
+      ],
+      "status": "MATCH"
+    }
+  ],
+  "firmware_pin_trace": [],
+  "dft": {
+    "tp_count": 39,
+    "covered_rails": [
+      "+3V3_AO",
+      "+3V3_SW",
+      "+5V",
+      "GND",
+      "PE"
+    ],
+    "missing_rails": [],
+    "debug_covered": [],
+    "debug_missing": []
+  },
+  "findings": [
+    {
+      "rule_id": "ELEC-001",
+      "pass": "Pass 2",
+      "severity": "WARNING",
+      "target": "kicad-happy:DS-002",
+      "summary": "kicad-happy warning: No datasheets directory found (74/75 parts have MPNs). Sync datasheets before making pin-level claims.",
+      "checked_against": "kicad-happy.json",
+      "fix": "Triage in Pass 2: either fix in schematic or log technical justification in False Positives."
+    },
+    {
+      "rule_id": "ELEC-001",
+      "pass": "Pass 2",
+      "severity": "WARNING",
+      "target": "kicad-happy:PU-001",
+      "summary": "kicad-happy warning: U1 pin DELAY/M_RST (WDT_MRST) missing pull-up resistor",
+      "checked_against": "kicad-happy.json",
+      "fix": "Triage in Pass 2: either fix in schematic or log technical justification in False Positives."
+    },
+    {
+      "rule_id": "ELEC-001",
+      "pass": "Pass 2",
+      "severity": "WARNING",
+      "target": "kicad-happy:PU-001",
+      "summary": "kicad-happy warning: U1 pin RSTn (WDT_RSTN) missing pull-up resistor",
+      "checked_against": "kicad-happy.json",
+      "fix": "Triage in Pass 2: either fix in schematic or log technical justification in False Positives."
+    },
+    {
+      "rule_id": "ELEC-001",
+      "pass": "Pass 2",
+      "severity": "WARNING",
+      "target": "kicad-happy:PU-001",
+      "summary": "kicad-happy warning: U4 pin NRST (NRST) missing pull-up resistor",
+      "checked_against": "kicad-happy.json",
+      "fix": "Triage in Pass 2: either fix in schematic or log technical justification in False Positives."
+    },
+    {
+      "rule_id": "HR-002",
+      "pass": "Pass 3",
+      "severity": "WARNING",
+      "target": "U7",
+      "summary": "1 BOM part(s) missing LCSC field.",
+      "checked_against": "house-rules.md (HR-002)",
+      "fix": "Populate LCSC field (or mark custom/reused modules clearly)."
+    },
+    {
+      "rule_id": "HR-002",
+      "pass": "Pass 3",
+      "severity": "WARNING",
+      "target": "U7",
+      "summary": "1 BOM part(s) missing MPN field.",
+      "checked_against": "house-rules.md (HR-002)",
+      "fix": "Populate exact Manufacturer Part Number (MPN) on every BOM part."
+    },
+    {
+      "rule_id": "HR-002",
+      "pass": "Pass 3",
+      "severity": "WARNING",
+      "target": "U7",
+      "summary": "1 BOM part(s) missing Manufacturer field.",
+      "checked_against": "house-rules.md (HR-002)",
+      "fix": "Populate Manufacturer field on BOM parts."
+    },
+    {
+      "rule_id": "HR-004",
+      "pass": "Pass 3",
+      "severity": "WARNING",
+      "target": "Bourns MOV-14D471KTR (RV1)",
+      "summary": "Sourcing stock is THIN (LCSC: C2655516, cover: 3.5x).",
+      "checked_against": "architecture.json sourcing[]",
+      "fix": "Verify live stock or qualify a second-source part before ordering."
+    },
+    {
+      "rule_id": "HR-004",
+      "pass": "Pass 3",
+      "severity": "WARNING",
+      "target": "Phoenix 1715747 4P x2 (J1,J4)",
+      "summary": "Sourcing stock is THIN (LCSC: C5443561, cover: 3.2x).",
+      "checked_against": "architecture.json sourcing[]",
+      "fix": "Verify live stock or qualify a second-source part before ordering."
+    },
+    {
+      "rule_id": "ELEC-001",
+      "pass": "Pass 2",
+      "severity": "INFO",
+      "target": "ERC:lib_symbol_mismatch (Symbol L1 [SWPA4030S2R2NT])",
+      "summary": "KiCad 9 ERC warning (often benign EasyEDA arc redraw): Symbol 'SWPA4030S2R2NT' doesn't match copy in library 'LoRa_Modbus_Node'",
+      "checked_against": "erc.json",
+      "fix": "Run Tools -> Update Symbols from Library in KiCad if unintended, or log as False Positive."
+    }
+  ],
+  "waived": [],
+  "unverified": [],
+  "skipped": []
+}

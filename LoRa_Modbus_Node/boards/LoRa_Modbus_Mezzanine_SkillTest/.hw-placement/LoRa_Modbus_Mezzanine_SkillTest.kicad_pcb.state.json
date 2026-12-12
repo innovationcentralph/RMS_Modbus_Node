@@ -1,0 +1,10 @@
+{
+  "pcb": "LoRa_Modbus_Mezzanine_SkillTest.kicad_pcb",
+  "sha256": "cc593f641699c574dd734dba408b61368e5f4d6ca08ee860a403946bac870022",
+  "written_mtime": 1797050642.3733137,
+  "origin_mm": [
+    100.0,
+    60.0
+  ],
+  "engine": "pcbnew"
+}

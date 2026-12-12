@@ -1,0 +1,50 @@
+{
+  "stats": {
+    "layers": 4,
+    "oz": 1.0,
+    "jlc_min_track_mm": 0.127,
+    "segments": 656,
+    "total_length_mm": 1272.0,
+    "vias": 137,
+    "gnd_vias": 84,
+    "min_via_drill_mm": 0.3,
+    "min_via_pad_mm": 0.55,
+    "gnd_zones": 3,
+    "gnd_zones_filled": 3,
+    "errors": 0,
+    "warnings": 6,
+    "verdict": "WARN"
+  },
+  "findings": [
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/LSE_IN' within 0.30 mm of '/LSE_OUT' on F.Cu (aim >= 0.45 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/LSE_OUT' within 0.30 mm of '/HSE_IN' on F.Cu (aim >= 0.45 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/LSE_OUT' within 0.30 mm of '/LSE_IN' on F.Cu (aim >= 0.45 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/HSE_IN' within 0.30 mm of '/LSE_OUT' on F.Cu (aim >= 0.45 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/HSE_IN' within 0.30 mm of '/HSE_OUT' on F.Cu (aim >= 0.45 mm)"
+    },
+    {
+      "severity": "WARN",
+      "rule": "SI-002",
+      "message": "Sensitive net '/HSE_OUT' within 0.30 mm of '/HSE_IN' on F.Cu (aim >= 0.45 mm)"
+    }
+  ]
+}

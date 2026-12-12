@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "LoRa_Modbus_Node")(type "KiCad")(uri "${KIPRJMOD}/../../lib/LoRa_Modbus_Node.kicad_sym")(options "")(descr "Shared project symbols"))
+  (lib (name "LoRa_Modbus_Base_gen")(type "KiCad")(uri "${KIPRJMOD}/lib/LoRa_Modbus_Base_gen.kicad_sym")(options "")(descr "Generated symbols"))
+)
